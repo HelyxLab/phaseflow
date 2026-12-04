@@ -1,0 +1,18 @@
+/* Complete selected windows are arranged into natural-height SVG bands. */
+#visual-tracks .phaseflow-evidence-timeline{display:block;max-inline-size:100%;block-size:auto}
+.phaseflow-evidence-timeline .base-band{fill:#111e29}
+.phaseflow-evidence-timeline .alt-band{fill:#132430}
+.phaseflow-evidence-timeline .region-band{fill:#233943;stroke:#88aaa8;stroke-dasharray:5 3}
+.phaseflow-evidence-timeline .unloaded-break{stroke:#91aab0;stroke-width:2;stroke-dasharray:4 5}
+.phaseflow-evidence-timeline .column-status{fill:#b8d4d8;font:12px system-ui}
+.visual-evidence-nav{display:flex;align-items:center;gap:.45rem;flex-wrap:wrap;margin:.6rem 0}
+.visual-evidence-nav .visual-region-note{flex:1 0 100%;margin:.1rem 0 .35rem}
+.historical-workspace{border:1px solid var(--line);border-radius:10px;padding:.8rem 1rem;margin:0 0 1rem;background:#111e29}
+.historical-workspace-links,.historical-crosslinks{display:flex;flex-wrap:wrap;gap:.45rem .9rem;align-items:center}
+.historical-workspace-links a{border:1px solid transparent;border-radius:6px;padding:.35rem .55rem;color:#b8dfda;text-underline-offset:.23em}
+.historical-workspace-links [aria-current=location]{border-color:#659791;background:#1b343a;color:#e6fffa;text-decoration:none}
+.historical-scope-line{margin:.35rem 0 0;color:#b5cbd1;font-variant-numeric:tabular-nums}
+.historical-crosslinks{margin:.6rem 0 1rem}
+.historical-crosslinks a{color:#a5dddb;text-underline-offset:.23em}
+.historical-workspace-links a:focus-visible,.historical-crosslinks a:focus-visible{outline:2px solid #c5f5e8;outline-offset:2px}
+#historical-overview,#historical-reports,#visual-exploration,#historical-heatmap{scroll-margin-block-start:.75rem}

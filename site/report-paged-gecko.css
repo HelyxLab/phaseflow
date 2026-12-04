@@ -1,0 +1,18 @@
+/* Apply only to the Dark document. Gecko clips the root canvas to the
+   @page content area, so reserve the inset on each fragment of the main. */
+@supports (-moz-appearance:none) {
+  @page {margin:0}
+  @page phaseflow-dark {margin:0}
+  @media print {
+    html:has(body.pf-paper-dark),html:has(#report-print.pf-paper-dark > main) {
+      page:phaseflow-dark;
+    }
+    .pf-paper.pf-paper-dark,.pf-paper-dark .pf-paper-cover {page:auto}
+    .pf-paper-dark meter {appearance:none;background:#203639;border:1px solid #456065;border-radius:2px}
+    .pf-paper-dark meter::-moz-meter-bar {background:#82d8c8;border-radius:1px}
+    .pf-paper-dark .pf-paper-document {
+      padding:18mm 17mm 17mm;
+      box-decoration-break:clone;
+    }
+  }
+}

@@ -1,0 +1,29 @@
+*{box-sizing:border-box}html{background:#0a1720;color:#eaf5f3;color-scheme:dark;font:17px/1.6 system-ui,sans-serif;scroll-padding-block:1.1rem}
+body{margin:0}a{color:#9cebdc;text-underline-offset:.18em}a:focus-visible{outline:2px solid #9cebdc;outline-offset:3px}
+.wrap{max-width:63rem;margin:0 auto;padding:1rem clamp(1rem,4vw,2.4rem)}
+header{border-bottom:1px solid #41616b;background:#10212c}.bar{display:flex;align-items:center;justify-content:space-between;gap:.7rem;flex-wrap:wrap}.brand{display:flex;align-items:center;gap:.65rem;font-weight:750;text-decoration:none}
+.hero{padding:clamp(1.1rem,4vw,2.7rem) 0 .55rem}.tag{color:#9cebdc;font:.78rem/1.3 monospace;letter-spacing:.1em}
+h1{font-size:clamp(2.4rem,8vw,4.5rem);line-height:1.03;margin:.35rem 0 .7rem;letter-spacing:-.045em}h2,h3{line-height:1.2;margin:.4rem 0 .7rem}
+p,dd,li{max-width:74ch}.topics{display:flex;gap:.4rem;flex-wrap:wrap;margin:1rem 0 1.3rem}.topics a{border:1px solid #52757c;border-radius:.4rem;padding:.3rem .65rem;text-decoration:none}
+section{border-top:1px solid #41616b;padding:1.15rem 0}dt{font-weight:750}dd{margin:0 0 .7rem}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:.5rem;list-style:none;padding:0}.steps li{background:#10212c;border:1px solid #52757c;border-radius:.45rem;padding:.65rem}.steps span{display:block;color:#bcd2d5}
+.note{border-inline-start:.2rem solid #79e2d0;background:#10212c;padding:.55rem .75rem}footer{border-top:1px solid #41616b}
+@media(max-width:640px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:350px){.steps{grid-template-columns:1fr}}
+
+.practice-cta {display:inline-flex;align-items:center;min-height:44px;padding:.38rem .8rem;background:#a0ead7;color:#0b2225;border-radius:.4rem;font-weight:750;text-decoration:none}
+.practice-cta:hover {background:#c5f4e7}
+.hero > p {margin-block:.5rem .75rem}
+.practice-route {background:#10212c;border:1px solid #52757c;border-inline-start:3px solid #9cebdc;border-radius:.45rem;padding:.85rem 1rem;margin-block:.4rem 1rem}
+.practice-route h3 {margin-block:0 .3rem}
+.practice-route p {margin-block:.25rem}
+
+.practice-route ol {margin:.15rem 0;padding-inline-start:1.4rem}
+li+li {margin-top:.45rem}
+.steps li+li {margin-top:0}
+.symbol-key {display:grid;grid-template-columns:2rem minmax(0,1fr);gap:.25rem .7rem;max-width:68ch}
+.symbol-key dt {color:#9cebdc;text-align:center}
+.symbol-key dd {margin:0 0 .35rem}
+.glossary {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:0 1.5rem}
+.glossary>div {border-top:1px solid #41616b;padding-top:.55em}
+
+#support dd {overflow-wrap:anywhere}

@@ -1,0 +1,70 @@
+.skip-workspace {position:absolute;inset-block-start:.65rem;inset-inline-start:1rem;z-index:20;padding:.65rem 1rem;background:var(--mint);color:var(--bg);border-radius:.35rem}
+.skip-workspace:not(:focus) {transform:translateY(-160%)}
+.intro {padding-block:clamp(1.3rem,4vw,2.5rem) .5rem}
+.intro h1 {font-size:clamp(2.5rem,6vw,4.35rem)}
+.intro h1 span {display:none}
+.intro p:last-child {font-size:clamp(1rem,2vw,1.2rem)}
+.entry {margin-block:.8rem 1rem;padding:clamp(.9rem,2.8vw,1.5rem)}
+.entry-copy h2 {margin:0;font-size:clamp(1.24rem,2vw,1.6rem)}
+.entry .entry-copy p {margin:.3rem 0 .85rem;max-width:70ch}
+.entry-learning {display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.7rem;padding:.72rem .9rem;margin-bottom:.85rem;border:1px solid #467575;border-inline-start:3px solid #9fead5;border-radius:.5rem;background:#122830}
+.entry .entry-learning p {margin:.15rem 0 0}
+.entry-guide {display:inline-flex;align-items:center;justify-content:space-between;gap:.7rem;min-height:44px;padding:.48rem .7rem;background:#a0ead7;color:#0b2225;font-weight:750;text-decoration:none;border-radius:.35rem;font-size:.91rem}
+.entry-guide:hover {background:#c5f4e7}
+.entry-modes {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.55rem}
+.entry-modes a {display:grid;align-content:start;gap:.22rem;padding:.68rem;border:1px solid #466774;border-radius:.45rem;text-decoration:none;color:var(--text);background:#10212c}
+.entry-modes a b {color:var(--mint)}
+.entry-modes a span {font-size:.88rem;line-height:1.3}
+.entry-modes a:hover {border-color:var(--mint)}
+.entry a:focus-visible,.quick-guide:focus-visible {outline:2px solid var(--gold);outline-offset:3px}
+.entry [role="status"]:empty {display:none}
+#case-overview {margin-block:.7rem}
+@media(max-width:620px){.entry-modes {grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:420px){.entry-guide {flex:1}}
+#case-actions[hidden] {display:none}
+.top > div {flex:1 1 0;min-width:0}
+.top .network {margin-inline-start:0}
+@media(max-width:420px){.top {align-items:center}.top .network {display:none}}
+.quick-guide {display:inline-flex;align-items:center;min-height:38px;padding-inline:.65rem;color:var(--mint);margin-inline-start:auto;white-space:nowrap;text-underline-offset:.2em}
+.context-note {margin-block:.65rem;padding:.75rem}
+.context-note summary {cursor:pointer}
+.context-note a,.plain-guide a {color:var(--mint)}
+.observation-page .intro{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:.55rem 1rem}
+.observation-page .intro h1{margin-block:0 .24em}
+.observation-page .intro p{margin:0}
+.practice-link{display:inline-flex;align-items:center;min-height:44px;color:var(--mint);text-underline-offset:.22em}
+.observation-page .entry{padding:clamp(.65rem,1.5vw,1rem)}
+.observation-page .entry-modes a{padding:.65rem .72rem}
+#replay-dock {position:fixed;z-index:15;inset:auto max(.6rem, env(safe-area-inset-right)) max(.6rem, env(safe-area-inset-bottom)) auto;
+  width:min(32rem,calc(100% - 1.2rem));container:replaydock / inline-size;padding:.55rem .65rem;background:#0e212a;color:#eaf5f3;
+  border:1px solid #608d96;border-top:2px solid #79e2d0;border-radius:.7rem;box-shadow:0 .3rem 1.3rem #0008}
+#replay-dock[hidden],#dock-content[hidden] {display:none}
+.pf-dock-title,.pf-dock-motion {display:flex;align-items:center;gap:.33rem;min-width:0}
+.pf-dock-title {display:grid;grid-template-columns:minmax(9rem,1fr) 13ch repeat(3,max-content)}
+.pf-dock-title strong {font-size:.83rem;line-height:1.2;min-block-size:2.4em;align-content:center;margin-inline-end:auto;min-width:0}
+.pf-dock-summary {font-size:.78rem;justify-self:end;white-space:nowrap;font-variant-numeric:tabular-nums}
+#replay-dock button,#replay-dock select {padding:.35rem .48rem;min-height:44px;font-size:.8rem}
+#replay-dock [data-dock="play-quick"] {color:#092329;background:#9bebd8;font-weight:700;min-width:3.85rem}
+.pf-dock-range {margin:.2rem 0}
+.pf-dock-range input {display:block;width:100%;padding:0;min-height:28px;accent-color:#79e2d0}
+.pf-dock-motion {flex-wrap:wrap}
+.pf-dock-motion select {margin-inline-start:auto}
+html.dock-visible {--dock-reserve:calc(var(--dock-height, 11rem) + max(.6rem, env(safe-area-inset-bottom)) + .55rem);scroll-padding-block-end:var(--dock-reserve)}
+html.dock-visible body {padding-block-end:var(--dock-reserve)}
+@container replaydock (max-width: 26rem) {
+  .pf-dock-title {display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+  .pf-dock-title strong {grid-column:span 2}
+  .pf-dock-summary {justify-self:end}
+  .pf-dock-motion {display:grid;grid-template-columns:repeat(4,minmax(0,1fr)) minmax(3.3rem,auto)}
+  .pf-dock-motion select {margin-inline-start:0}
+  .pf-dock-title button,.pf-dock-motion button,.pf-dock-motion select {padding:.26rem}
+}
+@media(max-width:365px) {
+  #replay-dock .pf-dock-motion button,#replay-dock .pf-dock-motion select {font-size:.72rem}
+}
+/* A wide viewport has enough room to dock beside, rather than over, the reading column. */
+@media(min-width:2050px) {
+  #replay-dock {width:min(21rem,calc((100vw - var(--pf-shell, 1440px))/2 - 1.1rem))}
+}
+/* Flash-free: opening/closing the dock never animates or repositions the workspace. */
+@media print {#replay-dock {display:none!important}html.dock-visible body {padding-block-end:0}}

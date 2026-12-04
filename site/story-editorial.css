@@ -1,0 +1,183 @@
+/* Phaseflow v0.7 / Story-first body — load after report-editorial.css from v0.6.
+   Rules deliberately do not select or alter the approved cover or brand assets. */
+.pf-paper .pf-story {
+  --story-ink:#142835;
+  --story-soft:#48616c;
+  --story-line:#c8d5d8;
+  --story-strong:#0f6157;
+  --story-tint:#edf7f4;
+  --story-paper:#f7faf9;
+  --story-unknown:#616d73;
+  --story-warm:#86532d;
+  --story-warm-bg:#fbf3e8;
+  color:var(--story-ink);
+  min-width:0;
+}
+.pf-paper .pf-story-section {
+  border-top:1px solid var(--story-line);
+  margin:1.28em 0 0;
+  padding-top:.75em;
+  min-width:0;
+}
+.pf-paper .pf-story>.pf-story-section:first-child {
+  border-top:0;
+  margin-top:0;
+  padding-top:0;
+}
+.pf-story .pf-paper-kicker {
+  color:var(--story-strong);
+  margin:0 0 .28em;
+  font-weight:700;
+  letter-spacing:.085em;
+}
+.pf-paper .pf-story :is(h2,h3,h4) {margin:.42em 0 .36em}
+.pf-paper .pf-story p {margin:0 0 .62em}
+.pf-paper .pf-story .pf-story-lede {
+  font-size:1.13em;line-height:1.48;color:var(--story-soft);
+  margin:0 0 .92em;max-width:70ch;
+}
+.pf-story .pf-story-grid {
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:.6em;margin:.72em 0 .86em;
+}
+.pf-story .pf-story-indicator {
+  min-width:0;min-height:4.6em;
+  padding:.58em .74em .65em;border:1px solid var(--story-line);
+  border-top:2px solid var(--story-strong);background:var(--story-paper);
+}
+.pf-story .pf-story-indicator[data-state="unavailable"] {border-top-color:var(--story-unknown)}
+.pf-story .pf-story-indicator[data-state="partial"] {border-top-color:var(--story-warm)}
+.pf-story .pf-story-label,
+.pf-story .pf-story-strip-label {
+  display:block;color:var(--story-soft);font:700 .77em/1.22 Arial,Helvetica,sans-serif;
+  letter-spacing:.035em;text-transform:uppercase;overflow-wrap:anywhere;
+}
+.pf-story .pf-story-value {
+  display:block;font-weight:700;font-size:1.34em;line-height:1.18;
+  font-variant-numeric:tabular-nums;overflow-wrap:anywhere;margin:.2em 0 .12em;
+}
+.pf-story .pf-story-detail {
+  display:block;color:var(--story-soft);font-size:.83em;line-height:1.32;overflow-wrap:anywhere;
+}
+.pf-story .pf-story-figure {
+  display:block;margin:.76em 0 .94em;padding:.6em .68em;
+  border:1px solid var(--story-line);background:var(--story-paper);min-width:0;
+}
+.pf-story .pf-story-figure :is(svg,img) {display:block;max-width:100%;height:auto;margin-inline:auto}
+.pf-story .pf-story-figure figcaption {margin:.34em 0 0;font-size:.83em;color:var(--story-soft);line-height:1.37}
+.pf-story .pf-story-legend {
+  display:flex;gap:.38em .9em;flex-wrap:wrap;align-items:center;
+  list-style:none;margin:.4em 0;padding:0;font-size:.8em;line-height:1.34;color:var(--story-soft);
+}
+.pf-story .pf-story-legend li {margin:0}
+.pf-story .pf-story-series {fill:none;stroke:#197468;stroke-width:2}
+.pf-story .pf-story-axis {fill:none;stroke:#98adb5;stroke-width:1}
+.pf-story .pf-story-bar {fill:#32a48e}
+.pf-story .pf-story-bar[data-state="partial"] {fill:#ad7545}
+.pf-story .pf-story-gap {fill:none;stroke:#825031;stroke-width:1.25;stroke-dasharray:3 3}
+.pf-story .pf-story-strip {
+  display:flex;align-items:stretch;flex-wrap:wrap;gap:3px;margin:.46em 0 .62em;padding:0;list-style:none;
+}
+.pf-story .pf-story-strip-item {
+  flex:1 1 max(28px,6%);min-width:0;margin:0;padding:.34em .25em;
+  border:1px solid #8ab9af;background:var(--story-tint);color:#175a50;
+  text-align:center;font-size:.78em;font-weight:700;line-height:1.25;
+  white-space:normal;overflow-wrap:anywhere;font-variant-numeric:tabular-nums;
+}
+.pf-story .pf-story-strip-item[data-state="partial"] {
+  border-color:#b38b65;background:var(--story-warm-bg);color:#78492d;
+}
+.pf-story .pf-story-strip-item[data-state="unavailable"] {
+  border:1px dashed #819096;background:#f2f4f5;color:#4b5a63;
+}
+.pf-story .pf-story-strip-note {font-size:.81em;color:var(--story-soft)}
+.pf-paper .pf-story-appendix {
+  border-top:2px solid #92abae;margin:1.4em 0 0;padding-top:.8em;min-width:0;
+}
+.pf-paper .pf-story-appendix :is(.pf-paper-table,.pf-story-table) {
+  overflow:auto;max-width:100%;margin:.64em 0 .8em;
+}
+.pf-paper .pf-story-appendix table {font-size:.83em}
+.pf-paper .pf-story-appendix :is(th,td) {padding:.36em .5em}
+.pf-story :is(.pf-paper-table,.pf-story-table) caption {margin:.2em 0 .48em}
+.pf-story .pf-story-method,.pf-story .pf-story-limit {
+  padding:.48em .67em;margin:.65em 0;border-left:2px solid var(--story-strong);
+  background:var(--story-tint);font-size:.88em;line-height:1.38;color:var(--story-soft);
+}
+.pf-story .pf-story-limit {
+  border-left-color:var(--story-warm);background:var(--story-warm-bg);color:var(--story-warm);
+}
+.pf-paper .pf-story :is(.pf-story-limit,.pf-story-method) p:last-child {margin:0}
+@media screen and (max-width:650px) {
+  .pf-story .pf-story-grid {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .pf-paper .pf-story-appendix table {min-width:34rem}
+  .pf-story .pf-story-strip-item {flex-basis:max(26px,10%)}
+}
+@media screen and (max-width:360px) {
+  .pf-story .pf-story-grid {grid-template-columns:minmax(0,1fr)}
+}
+@media print {
+  .pf-paper .pf-story {font-size:10pt;line-height:1.38}
+  .pf-paper .pf-story-section {margin:4.8mm 0 0;padding-top:3.1mm}
+  .pf-paper .pf-story :is(h2,h3,h4,.pf-paper-kicker) {break-after:avoid-page;page-break-after:avoid}
+  .pf-paper .pf-story h2 {font-size:16pt}
+  .pf-paper .pf-story h3 {font-size:12pt}
+  .pf-paper .pf-story h4 {font-size:10pt}
+  .pf-paper .pf-story .pf-story-lede {font-size:11pt;line-height:1.38;max-width:none}
+  .pf-paper .pf-story .pf-story-grid {gap:2mm;margin:2.5mm 0 2.8mm}
+  .pf-paper .pf-story .pf-story-indicator {padding:1.7mm 2mm;min-height:0}
+  .pf-paper .pf-story .pf-story-value {font-size:13pt}
+  .pf-paper .pf-story .pf-story-figure {margin:2.4mm 0 2.8mm;padding:2.3mm}
+  .pf-paper .pf-story .pf-story-figure :is(svg,img) {max-height:75mm}
+  .pf-paper .pf-story :is(.pf-story-figure,.pf-story-grid,.pf-story-indicator,.pf-story-method,.pf-story-limit) {
+    break-inside:avoid-page;page-break-inside:avoid;
+  }
+  .pf-paper .pf-story .pf-story-strip-item {break-inside:avoid-page;page-break-inside:avoid;}
+  .pf-paper .pf-story-appendix {margin:5mm 0 0;padding-top:3mm;break-inside:auto}
+  .pf-paper .pf-story :is(.pf-paper-table,.pf-story-table) {overflow:visible;break-inside:auto}
+  .pf-paper .pf-story-appendix table {font-size:8.3pt;line-height:1.32;width:100%;min-width:0}
+  .pf-paper .pf-story-appendix :is(th,td) {padding:1.33mm 1.5mm}
+  .pf-paper .pf-story-appendix caption {break-after:avoid-page;page-break-after:avoid}
+  .pf-paper .pf-story-appendix thead {display:table-header-group}
+  .pf-paper .pf-story-appendix tr {break-inside:avoid-page;page-break-inside:avoid}
+  .pf-paper .pf-story .pf-story-break {break-before:page;page-break-before:always}
+}
+
+.pf-story .pf-story-findings {
+  list-style:none;padding:0;margin:.6em 0 1em;
+  border-top:1px solid var(--story-line);
+}
+.pf-story .pf-story-findings li {
+  margin:0;padding:.39em 0;
+  border-bottom:1px solid var(--story-line);
+  overflow-wrap:anywhere;
+}
+.pf-story .pf-story-findings strong {color:var(--story-strong)}
+.pf-story .pf-story-figure svg text {fill:var(--story-soft);font:600 12px Arial,Helvetica,sans-serif}
+.pf-story .pf-story-strip-item {flex-basis:calc(100% / 6 - 6px)}
+.pf-story .pf-story-indicator meter {display:block;height:.56em;margin:.2em 0 0}
+@media screen and (max-width:650px) {
+  .pf-story .pf-story-strip-item {flex-basis:calc(100% / 3 - 6px)}
+}
+@media print {
+  .pf-paper .pf-story .pf-story-findings li {break-inside:avoid;orphans:2;widows:2}
+  .pf-paper .pf-story .pf-story-findings {margin:1mm 0 3mm}
+  .pf-paper .pf-story-appendix {border-top:2px solid #92abae}
+  .pf-paper .pf-story-appendix h2:first-child {break-after:avoid-page}
+  .pf-paper .pf-story-appendix .pf-paper-table {overflow:visible;break-inside:auto}
+}
+
+/* The brief uses the same cover and keeps the evidence body on its natural flow. */
+.pf-story-brief .pf-story-findings li {padding:.48em 0}
+@media print {
+  .pf-paper .pf-story-brief .pf-story-section {margin-top:2.5mm;padding-top:1.4mm}
+  .pf-paper .pf-story-brief .pf-story-lede {margin-bottom:2mm}
+  .pf-paper .pf-story-brief .pf-story-findings li {padding:1.2mm 0}
+}
+
+@media print {
+  .pf-paper .pf-story-appendix .pf-paper-table.pf-paper-keep {break-inside:avoid-page;page-break-inside:avoid}
+  .pf-paper .pf-paper-identifier-register table :is(th,td):first-child {width:10%}
+  .pf-paper .pf-paper-identifier-register table :is(th,td):nth-child(2) {width:20%}
+  .pf-paper .pf-paper-identifier-register table :is(th,td):last-child {width:70%}
+}

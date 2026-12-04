@@ -1,0 +1,162 @@
+/* Helyx Phaseflow — document-only editorial layer (A4). */
+.pf-paper {
+  --paper-ink:#142835;
+  --paper-soft:#425967;
+  --paper-rule:#c8d5d8;
+  --paper-mint:#167366;
+  --paper-highlight:#ecf6f3;
+  --paper-night:#0d2632;
+  --paper-accent:#79e2d0;
+  --paper-warn:#75401e;
+  color:var(--paper-ink);
+  background:#eef3f3;
+  margin:0 auto;
+  padding:0 clamp(12px,4vw,48px) 24px;
+  max-width:1040px;
+  font:400 16px/1.56 Arial,Helvetica,sans-serif;
+}
+.pf-paper *, .pf-paper *::before, .pf-paper *::after {box-sizing:border-box}
+.pf-paper h1,.pf-paper h2,.pf-paper h3,.pf-paper h4 {
+  color:var(--paper-ink);line-height:1.16;letter-spacing:-.025em;overflow-wrap:anywhere;
+}
+.pf-paper h1 {font-size:clamp(2.35rem,7vw,4.5rem);margin:.25em 0 .22em}
+.pf-paper h2 {font-size:1.7rem;margin:1.25em 0 .4em}
+.pf-paper h3 {font-size:1.18rem;margin:1em 0 .47em}
+.pf-paper h4 {font-size:1rem;margin:.9em 0 .4em}
+.pf-paper p {margin:0 0 .82em;overflow-wrap:anywhere}
+.pf-paper ul,.pf-paper ol {padding-inline-start:1.35em}
+.pf-paper li {margin:.3em 0;overflow-wrap:anywhere}
+.pf-paper a {color:#155d67;text-underline-offset:2px;overflow-wrap:anywhere}
+.pf-paper code,.pf-paper samp,.pf-paper .pf-paper-mono {
+  font-family:Consolas,'Liberation Mono',monospace;font-size:.92em;overflow-wrap:anywhere;
+}
+.pf-paper pre {white-space:pre-wrap;overflow-wrap:anywhere}
+.pf-paper .pf-paper-running,.pf-paper .pf-paper-footer {
+  display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.45em 1.3em;color:var(--paper-soft);
+  padding:12px 0;font:700 .72rem/1.4 Consolas,'Liberation Mono',monospace;letter-spacing:.06em;text-transform:uppercase;
+}
+.pf-paper .pf-paper-footer {color:#4d636c;text-transform:none}
+.pf-paper-running .pf-paper-brand,.pf-paper-cover .pf-paper-brand {display:flex;align-items:center;gap:.78em}
+.pf-paper-brand>span {font-weight:700}
+.pf-paper-mark {
+  display:inline-grid;place-items:center;vertical-align:middle;flex:none;width:38px;height:38px;padding:6px;
+  border-radius:7px;background:var(--paper-night);color:white;
+}
+.pf-paper-mark :is(img,svg) {display:block;width:100%;height:100%}
+.pf-paper-document {
+  background:#fff;border:1px solid var(--paper-rule);padding:clamp(17px,4.6vw,62px);
+  border-radius:9px;box-shadow:0 14px 30px #173d4320;
+}
+.pf-paper-cover {
+  display:flex;flex-direction:column;align-items:flex-start;min-width:0;min-height:26rem;
+  padding:clamp(22px,5vw,69px) clamp(17px,4.5vw,56px);
+  background:linear-gradient(145deg,#eef7f6,#fff 62%);border-top:6px solid var(--paper-night);
+  border-radius:3px;border-bottom:1px solid var(--paper-rule);
+}
+.pf-paper-cover .pf-paper-brand {
+  font:700 .81rem/1.4 Consolas,'Liberation Mono',monospace;font-variant-numeric:tabular-nums;
+  letter-spacing:.08em;text-transform:uppercase;margin-bottom:clamp(36px,7vw,100px);
+}
+.pf-paper-kicker {
+  font:700 .76rem/1.45 Consolas,'Liberation Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--paper-mint);
+}
+.pf-paper-deck {font-size:clamp(1.1rem,2.6vw,1.47rem);line-height:1.4;color:var(--paper-soft);max-width:34em}
+.pf-paper-meta {
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.75em 1.4em;margin:1.35em 0 .5em;
+  border-top:1px solid var(--paper-rule);padding-top:1.1em;width:100%;
+}
+.pf-paper-meta>div {min-width:0}
+.pf-paper-meta dt {font:700 .72rem/1.4 Consolas,'Liberation Mono',monospace;letter-spacing:.045em;text-transform:uppercase;color:var(--paper-mint)}
+.pf-paper-meta dd {margin:0;color:var(--paper-ink);overflow-wrap:anywhere;font-weight:600}
+.pf-paper-cover>.pf-paper-meta {margin-top:auto}
+.pf-paper-section+.pf-paper-section {margin-top:1.7em;padding-top:.3em;border-top:1px solid var(--paper-rule)}
+.pf-paper-callout,.pf-paper-provenance {
+  background:var(--paper-highlight);padding:.62em .87em;margin:1em 0;border-left:3px solid var(--paper-mint);color:var(--paper-soft);
+}
+.pf-paper-callout p:last-child,.pf-paper-provenance p:last-child {margin-bottom:0}
+.pf-paper-callout[data-tone="limit"] {border-left-color:#a36538;background:#fcf4eb;color:var(--paper-warn)}
+.pf-paper hr {border:0;height:1px;background:var(--paper-rule);margin:1.3em 0}
+.pf-paper .pf-paper-table {max-width:100%;overflow-x:auto;margin:.8em 0 1.35em}
+.pf-paper table {
+  width:100%;border-collapse:collapse;table-layout:auto;font-size:.9em;line-height:1.44;
+  font-variant-numeric:tabular-nums;
+}
+.pf-paper caption {font-weight:700;color:var(--paper-ink);text-align:left;margin:.35em 0 .64em}
+.pf-paper th,.pf-paper td {
+  text-align:left;vertical-align:top;padding:.5em .66em;border-bottom:1px solid var(--paper-rule);overflow-wrap:anywhere;
+}
+.pf-paper th {color:#163b47;border-bottom:1.5px solid #719595;background:var(--paper-highlight);font-weight:700}
+.pf-paper tbody tr:nth-child(even) {background:#f6f9f9}
+.pf-paper td.pf-paper-value,.pf-paper th.pf-paper-value {text-align:right;white-space:nowrap}
+.pf-paper .pf-paper-chart {border:1px solid var(--paper-rule);padding:.85em;margin:1.2em 0;background:#f8fbfb}
+.pf-paper .pf-paper-chart :is(svg,img) {max-width:100%;height:auto;display:block;margin-inline:auto}
+.pf-paper figcaption {font-size:.86em;color:var(--paper-soft);margin-top:.65em;line-height:1.4}
+.pf-paper .pf-paper-muted,.pf-paper .pf-paper-note {color:var(--paper-soft);font-size:.9em}
+.pf-paper .pf-paper-warning {color:var(--paper-warn);font-weight:700}
+.pf-paper .pf-paper-status {font-weight:700;white-space:normal;}
+@media (max-width:640px) {
+  .pf-paper{padding-inline:10px}
+  .pf-paper-cover .pf-paper-brand{margin-bottom:25px}
+  .pf-paper-cover{min-height:19rem}
+  .pf-paper-meta{margin-top:1em}
+  .pf-paper .pf-paper-table table{min-width:28rem}
+}
+@media (max-width:400px) {.pf-paper .pf-paper-meta{grid-template-columns:minmax(0,1fr)}}
+
+@page {
+  size:A4 portrait;
+  margin:18mm 17mm 17mm;
+  @top-left {
+    content:"HELYX / PHASEFLOW"; color:#3d5967;
+    font:700 8pt Arial,sans-serif; letter-spacing:.08em;
+  }
+  @top-right {
+    content:"CONSENSUS OBSERVATORY"; color:#3d5967;
+    font:700 8pt Arial,sans-serif; letter-spacing:.07em;
+  }
+  @bottom-left {
+    content:"LOCAL EVIDENCE REPORT";
+    color:#4b636e;font:700 8pt Arial,sans-serif;letter-spacing:.07em;
+  }
+  @bottom-right {
+    content:"PAGE " counter(page) " / " counter(pages);
+    color:#4b636e;font:700 8pt Arial,sans-serif;letter-spacing:.05em;
+  }
+}
+@page phaseflow-cover {
+  @top-left {content:none}
+  @top-right {content:none}
+  @bottom-left {content:none}
+  @bottom-right {content:none}
+}
+@media print {
+  html:has(.pf-paper) {color-scheme:light;background:white}
+  .pf-paper,.pf-paper * {-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .pf-paper {padding:0;max-width:none;margin:0;color:#111f28;background:#fff;font-size:10.1pt;line-height:1.46}
+  .pf-paper-document {padding:0;max-width:none;box-shadow:none;border:0;border-radius:0}
+  .pf-paper .pf-paper-running,.pf-paper .pf-paper-footer,.pf-paper .pf-paper-screen-only {display:none!important}
+  .pf-paper-cover {
+    page:phaseflow-cover;display:block;min-height:222mm;break-after:page;break-inside:avoid;
+    background:#f5faf8;border-radius:0;border-top:2.4mm solid #0d2632;
+    padding:14mm 11mm 11mm;
+  }
+  .pf-paper-cover .pf-paper-brand {margin-bottom:37mm;font-size:9pt}
+  .pf-paper-cover .pf-paper-meta {margin-top:55mm}
+  .pf-paper h1 {font-size:34pt}
+  .pf-paper h2 {font-size:17pt}
+  .pf-paper h3 {font-size:12pt}
+  .pf-paper h4 {font-size:10pt}
+  .pf-paper-deck {font-size:13pt}
+  .pf-paper-kicker,.pf-paper-meta dt {font-size:8pt}
+  .pf-paper p,.pf-paper li,.pf-paper dd {orphans:3;widows:3}
+  .pf-paper :is(h1,h2,h3,h4,h5,h6,figcaption,caption){break-after:avoid-page;page-break-after:avoid}
+  .pf-paper .pf-paper-break {break-before:page;page-break-before:always}
+  .pf-paper :is(.pf-paper-keep,.pf-paper-chart,.pf-paper-meta,.pf-paper-callout,.pf-paper-provenance){break-inside:avoid-page;page-break-inside:avoid}
+  .pf-paper .pf-paper-table {overflow:visible}
+  .pf-paper .pf-paper-table table,.pf-paper table {width:100%;min-width:0;font-size:8.4pt}
+  .pf-paper thead {display:table-header-group}
+  .pf-paper tfoot {display:table-footer-group}
+  .pf-paper tr {break-inside:avoid-page;page-break-inside:avoid}
+  .pf-paper th,.pf-paper td {padding:2.1mm 2.25mm}
+  .pf-paper a {color:inherit}
+}

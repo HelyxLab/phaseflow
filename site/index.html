@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self' https://1317.genesisl1.org https://26657.genesisl1.org wss://26657.genesisl1.org; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Helyx Phaseflow · Consensus Observatory</title><link rel="icon" href="assets/favicon.svg"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="timeline.css"><link rel="stylesheet" href="density.css"><link rel="stylesheet" href="stability.css"><link rel="stylesheet" href="replay.css"><script src="app.mjs" type="module"></script>
+<link rel="stylesheet" href="entry.css"></head>
+<body class="observation-page"><div class="shell">
+<a class="skip-workspace" href="#live-controls">Skip to the workspace</a><header class="top"><img src="assets/mark.svg" alt="" width="36" height="36"><div><strong>HELYX / PHASEFLOW</strong><span>Observe. Understand. Diagnose.</span></div><a class="quick-guide" href="guide/">Guide</a><b class="network">GENESIS L1</b></header>
+<main>
+<div class="intro"><div><h1>Phaseflow</h1><p>Genesis L1 consensus observatory</p></div><a class="practice-link" href="guide/#practice">Try the offline walkthrough</a></div>
+<section class="card entry" aria-label="Explore consensus">
+<nav aria-label="Investigation modes" class="entry-modes"><a href="#live-controls"><b>Live</b><span>See the votes this browser receives.</span></a><a href="#replay-controls"><b>Replay</b><span>Review a saved recording.</span></a><a href="historical/#case-library"><b>Historical</b><span>Inspect past blocks and commits.</span></a><a href="#reports"><b>Reports</b><span>Summarize and export evidence.</span></a></nav>
+</section>
+<div class="bar toolbar" id="live-controls"><div id="source"><strong id="observation-mode">Idle</strong><span id="connection-status" role="status">Not connected</span></div><div class="buttons"><button id="start" class="primary" aria-label="Connect to Genesis L1">Connect</button><button id="record-live" type="button">Record Live</button><button id="demo">Load practice</button><button id="stop" hidden>Stop</button></div></div>
+<div class="reading-toolbar" aria-label="Dashboard navigation and display preferences">
+<nav class="dashboard-index" aria-label="Dashboard sections"><a href="#observe">Consensus</a><a href="#validator-matrix">Validators</a><a href="#understand">Timeline</a><a href="#diagnose">Analysis</a></nav>
+<label class="density-control">Display density <select id="density"><option value="comfortable">Comfortable</option><option value="compact">Compact</option></select></label>
+</div>
+<section id="replay-controls" aria-label="Session recording and replay"></section>
+<details class="card context-note" id="lesson"><summary>Practice Replay with an offline sample</summary><p>Play or step through an invented consensus session.</p><button id="lesson-replay" type="button">Open synthetic recording</button> <a href="guide/#practice">Full walkthrough</a><p id="lesson-status" role="status"></p></details>
+<section class="workspace" id="observe" tabindex="-1" aria-label="Consensus workspace"><p class="reading-note">Evidence panels marked “Reading snapshot” stay fixed until refreshed.</p><div class="grid">
+<article class="card network-card">
+<h2>Consensus flow</h2>
+<div class="measures"><div><small>Height</small><strong id="height">—</strong></div><div><small>Round</small><strong id="round">—</strong></div><div><small>Step</small><strong id="step">—</strong></div></div>
+<ol id="flow" class="flow"><li>Propose</li><li>Prevote</li><li>Precommit</li><li>Commit</li></ol>
+<p class="plain-guide">A proposer suggests the next block. Validators vote in two stages. Height is the block number, and a round is one attempt at that height.</p>
+<div class="flow-evidence"><p><strong>Proposer:</strong> <span id="proposer">—</span></p><p id="proposer-power"></p></div>
+<details class="context-note" data-reading-snapshot><summary>Source and receipt evidence</summary><p id="observed">No round-step event observed.</p><p id="health"></p><p id="proposer-address"></p><button type="button" data-refresh-evidence>Refresh source evidence</button></details>
+<details data-reading-snapshot><summary>Block inspector</summary><p id="hash-details">Capture a sample for this round to see the proposal, locked and valid block hashes.</p><p id="previous">Previous commit not requested.</p><button id="recorded">Read recorded commit</button> <button type="button" data-refresh-evidence>Refresh block evidence</button></details>
+</article>
+<article class="card quorum-card"><h2>Quorum monitor</h2><p class="plain-guide">A block reaches quorum when more than two thirds of the voting power supports it in this phase. <a href="guide/#quorum">How to read quorum</a></p>
+<section id="prevote" class="lane"><div class="lane-head"><h3>Prevote</h3><span id="prevote-health" tabindex="0"></span></div>
+<label>Compare votes with <select id="prevote-candidate"></select></label>
+<div id="prevote-meter" class="meter" aria-hidden="true"></div>
+<div class="metrics"><span>Observed power <strong id="prevote-weight">—</strong></span><span>Quorum threshold <strong id="prevote-threshold">—</strong></span><span>Still needed <strong id="prevote-remaining">—</strong></span><span>Above threshold <strong id="prevote-surplus">—</strong></span></div><details class="lane-details" data-reading-snapshot><summary>Exact prevote distribution and evidence</summary><p id="prevote-qualification"></p><p id="prevote-summary" aria-label="Prevote voting power distribution"></p><button type="button" data-refresh-evidence>Refresh prevote evidence</button></details></section>
+<section id="precommit" class="lane"><div class="lane-head"><h3>Precommit</h3><span id="precommit-health" tabindex="0"></span></div>
+<label>Compare votes with <select id="precommit-candidate"></select></label>
+<div id="precommit-meter" class="meter" aria-hidden="true"></div>
+<div class="metrics"><span>Observed power <strong id="precommit-weight">—</strong></span><span>Quorum threshold <strong id="precommit-threshold">—</strong></span><span>Still needed <strong id="precommit-remaining">—</strong></span><span>Above threshold <strong id="precommit-surplus">—</strong></span></div><details class="lane-details" data-reading-snapshot><summary>Exact precommit distribution and evidence</summary><p id="precommit-qualification"></p><p id="precommit-summary" aria-label="Precommit voting power distribution"></p><button type="button" data-refresh-evidence>Refresh precommit evidence</button></details></section>
+<div id="conclusion"><strong id="quorum-verdict">No threshold crossing shown</strong><p>The result describes this browser’s observations. Signatures are not independently verified.</p></div><details class="context-note"><summary>When is quorum unavailable?</summary><p>Calculating quorum requires a complete validator set for this height and enough observation coverage. Connection gaps or conflicting evidence can leave the result unknown.</p><a href="guide/#quality">Evidence quality</a></details>
+</article></div>
+<article class="card matrix-card" id="validator-matrix" tabindex="-1" aria-labelledby="validator-matrix-title"><div class="bar"><h2 id="validator-matrix-title">Validator matrix</h2><label class="filter">Find validator <input id="search" type="search" maxlength="64" placeholder="Address or validator name"></label></div>
+<p id="matrix-overview" class="matrix-overview"></p>
+<details class="matrix-status context-note" data-reading-snapshot><summary>Validator set and identity evidence</summary><p id="matrix-note"></p><p id="identity-note"></p><button type="button" data-refresh-evidence>Refresh validator set evidence</button></details><div class="matrix-key"><strong>Prevote on the left, precommit on the right</strong><ul class="vote-key"><li><b>✓</b> Selected block</li><li><b>◇</b> Another block</li><li><b>Ø</b> NIL (vote for no block)</li><li><b>·</b> Not observed</li><li><b>?</b> Coverage unknown</li><li><b>◆</b> Block vote (no block selected)</li><li><b>!</b> Conflicting evidence</li></ul></div>
+<details class="context-note"><summary>What does a missing vote mean?</summary><p>Not observed means this connection did not supply a vote for that address in the selected phase. NIL means the browser received a vote for no block.</p><a href="guide/#patterns">Read the matrix</a></details>
+<details id="validator-focus"><summary>Validator Focus</summary>
+<div id="focus" class="focus" tabindex="-1" role="region" aria-label="Selected validator">
+<p id="focus-position"></p><p id="focus-message"></p>
+<div id="focus-details" hidden>
+<div class="focus-identity"><h3 id="focus-name" dir="auto"></h3><code id="focus-address" dir="ltr"></code></div>
+<dl class="focus-metrics"><div><dt>Membership</dt><dd id="focus-membership"></dd></div><div><dt>Voting power</dt><dd id="focus-power"></dd></div><div><dt>Prevote</dt><dd id="focus-prevote"></dd></div><div><dt>Precommit</dt><dd id="focus-precommit"></dd></div></dl>
+<details id="focus-blocks"><summary>Full BlockIDs and operator metadata</summary><dl><div><dt>Prevote BlockID</dt><dd><code id="focus-prevote-block"></code></dd></div><div><dt>Precommit BlockID</dt><dd><code id="focus-precommit-block"></code></dd></div><div><dt>Operator</dt><dd id="focus-operator"></dd></div></dl></details>
+</div>
+<button type="button" id="return-validator" hidden>Return to validator</button>
+</div></details>
+<div class="matrix-content"><div class="validators" id="rows" role="region" tabindex="0" aria-label="Observed validator votes"></div><p id="matrix-empty" role="status" hidden></p></div>
+</article></section>
+<article class="card timeline-card" id="understand" tabindex="-1" aria-labelledby="timeline-title"><div class="bar"><h2 id="timeline-title">Consensus timeline</h2><button id="export" disabled>Export evidence JSON</button></div><p>Trace observed voting power over browser receipt time. Select a round to review earlier observations.</p>
+<label class="filter">Timeline position <select id="timeline-position"><option value="">Follow latest round</option></select></label>
+<details class="context-note"><summary>What time is plotted here?</summary><p>These are receipt times for this browser, not vote-signing times or network latency. Source or connection gaps limit comparisons.</p><a href="guide/#live">Understand observation time</a></details><div id="timeline"></div><p id="counters"></p>
+</article>
+<article class="card intelligence-card" id="diagnose" tabindex="-1" aria-labelledby="analysis-title"><h2 id="analysis-title">Consensus analysis</h2>
+<details id="intelligence"><summary>Quorum analysis, local simulation and diagnostics</summary>
+<p id="analysis-scope" class="reading-stamp"></p><button id="refresh-analysis" type="button">Refresh analysis and simulation choices</button><p id="intelligence-note"></p><details id="simulation-picks"><summary>Select validators for the local simulation</summary><fieldset id="simulation-input"><legend>Which validators should the simulation treat as unavailable?</legend><div id="simulation-options" class="simulation-options"></div></fieldset></details> <button id="simulate" disabled>Run local simulation</button><p id="simulation-scope" class="simulation-scope">Refresh choices when the position changes.</p>
+<p id="simulation-result"></p><h3>Experimental diagnostics</h3><ul id="diagnostics"></ul></details>
+<p id="roster-metrics"></p><details class="context-note"><summary>What do diagnostics establish?</summary><p>Diagnostics flag observations such as gaps or later rounds. The simulation shows how the quorum calculation would change if selected validators were unavailable.</p><a href="guide/#quality">Evidence quality</a></details></article>
+<article class="card intelligence-card" id="reports"><h2>Reports</h2>
+<p>Create a report from a recording made in Live or opened in Replay.</p>
+<button type="button" id="open-reports" aria-expanded="false" aria-controls="reports-controls">Open report tools</button>
+<div id="reports-controls" hidden></div></article>
+</main><footer><span>Built by Helyx · Private · No analytics</span><small><a href="guide/#support">Support Phaseflow</a></small></footer></div><section id="report-print" aria-label="Printable investigation report"></section><aside id="replay-dock" aria-label="Floating Replay controls" hidden></aside></body></html>

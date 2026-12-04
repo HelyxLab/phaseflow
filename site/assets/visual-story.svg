@@ -1,0 +1,18 @@
+<svg width="440" height="224" viewBox="0 0 440 224" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .gridline{stroke:#395c5e;stroke-width:1;fill:none}
+    .route{stroke:#79e2d0;stroke-width:3;fill:none;stroke-linecap:round}
+    .r2{stroke-dasharray:2 6}.r3{stroke:#98ada8}
+    .node,.block{fill:#173b3d;stroke:#79e2d0;stroke-width:3}
+    .nucleus{fill:#79e2d0}.signal{fill:none;stroke:#113539;stroke-width:2.5}
+    .block-detail{stroke:#79e2d0;stroke-width:2}
+  </style>
+    <path class="gridline" d="M18 40H422M18 88H422M18 136H422M18 184H422M56 18V207M122 18V207M188 18V207M254 18V207M320 18V207M386 18V207"/>
+    <circle class="gridline" cx="246" cy="112" r="75"/><circle class="gridline" cx="246" cy="112" r="49"/>
+    <path class="route r1" d="M55 61h54c54 0 58 51 113 51h103"/>
+    <path class="route r2" d="M55 112h89m18 0h163"/>
+    <path class="route r3" d="M55 164h54c54 0 58-52 113-52h103"/>
+    <circle class="node" cx="55" cy="61" r="8"/><rect class="node" x="48" y="105" width="14" height="14" rx="2"/><path class="node" d="M55 155l9 9-9 9-9-9z"/>
+    <circle class="nucleus" cx="246" cy="112" r="15"/><path class="signal" d="m239 112 5 5 9-11"/>
+    <rect class="block" x="325" y="84" width="61" height="56" rx="8"/><path class="block-detail" d="M342 103h27m-27 10h20m-20 10h15"/>
+  </svg>

@@ -1,0 +1,42 @@
+/* Phaseflow Convergence timeline: no styles escape this component. */
+.pf-tl {
+  --pf-line:#314b59;
+  --pf-sub:#a2bac5;
+  --pf-ink:#dfefee;
+  --pf-cyan:#79e2d0;
+  --pf-mineral:#8cbfd3;
+  --pf-warn:#f2c58c;
+  min-width:0;
+}
+.pf-tl-scroll{overflow:auto;scrollbar-color:#466472 #132732;border-radius:7px}
+.pf-tl-scroll[hidden],.pf-tl-legend[hidden],.pf-tl-details[hidden],.pf-tl-empty[hidden],.pf-tl-note[hidden],.pf-tl-overflow[hidden]{display:none}
+.pf-tl-svg{display:block;min-width:548px;width:100%;height:auto}
+.pf-tl-bg{fill:#0b1922}
+.pf-tl-lane-label{fill:var(--pf-ink);font:700 10px ui-monospace,SFMono-Regular,Consolas,monospace;letter-spacing:.04em}
+.pf-tl-axis,.pf-tl-no-observed{fill:var(--pf-sub);font:10px ui-monospace,SFMono-Regular,Consolas,monospace}
+.pf-tl-grid,.pf-tl-grid-mid,.pf-tl-event-rail,.pf-tl-gap-grid{stroke:var(--pf-line);stroke-width:1}
+.pf-tl-grid-mid{stroke-dasharray:4 5;opacity:.65}
+.pf-tl-gap-grid{stroke:var(--pf-warn);stroke-dasharray:2 4;opacity:.47}
+.pf-tl-event{fill:var(--pf-cyan);stroke:var(--pf-cyan)}
+.pf-tl-vote,.pf-tl-generation{fill:var(--pf-mineral);stroke:var(--pf-mineral)}
+.pf-tl-gap{stroke:var(--pf-warn)}
+.pf-tl-event-line,.pf-tl-track-gap{fill:none;stroke-width:1.6;stroke-linecap:round}
+.pf-tl-cluster-ring{fill:#12303a;stroke-width:1.8}
+.pf-tl-series{color:var(--pf-cyan)}
+.pf-tl-series-1{color:var(--pf-mineral)}
+.pf-tl-step{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round}
+.pf-tl-point{fill:currentColor;stroke:#09202a;stroke-width:1}
+.pf-tl-track-gap{stroke:var(--pf-warn)}
+.pf-tl-legend,.pf-tl-note,.pf-tl-overflow,.pf-tl-empty{font:400 .76rem system-ui,sans-serif;color:var(--pf-sub)}
+.pf-tl-legend{margin:7px 0 3px}
+.pf-tl-legend,.pf-tl-note{line-height:1.45}
+.pf-tl-overflow{color:var(--pf-warn)}
+.pf-tl-details{margin-top:7px}
+.pf-tl-table-wrap{max-height:245px;overflow:auto;margin:7px 0 3px}
+.pf-tl-detail-table{width:100%;table-layout:fixed;font-size:.78rem}
+.pf-tl-detail-table :is(th,td){text-align:left;vertical-align:top;overflow-wrap:anywhere}
+.pf-tl-detail-table th:first-child{width:31%}
+.pf-tl-detail-table th:nth-child(2){width:29%}
+.pf-tl-detail-table th:last-child{width:40%}
+.pf-tl-quorum-guide{stroke:var(--pf-warn);stroke-width:1;stroke-dasharray:4 4;opacity:.75}
+.pf-tl-quorum-point{stroke:var(--pf-warn);stroke-width:2;fill:#0b1922}

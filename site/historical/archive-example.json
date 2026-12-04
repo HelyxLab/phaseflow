@@ -1,0 +1,286 @@
+{
+  "kind": "sanitized_live_raven_archive_observation",
+  "rpc": "https://gl1x-archive.rpc.liveraven.net",
+  "lcd": "https://gl1x-archive.api.liveraven.net",
+  "chain": "genesis_29-2",
+  "comet_version": "0.38.13",
+  "status": {
+    "earliest_block_height": "2000000",
+    "earliest_block_time": "2022-04-16T18:55:00.000000001Z",
+    "latest_block_height": "14129709",
+    "latest_block_time": "2026-12-01T01:48:43.177703239Z",
+    "catching_up": false
+  },
+  "http": {
+    "old_block": {
+      "http": 200,
+      "total_seconds": 3.588034,
+      "bytes": 1293,
+      "headers": {
+        "date": "Tue, 01 Dec 2026 01:49:13 GMT",
+        "access-control-allow-origin": "*,*"
+      }
+    },
+    "old_commit": {
+      "http": 200,
+      "total_seconds": 2.703613,
+      "bytes": 4126,
+      "headers": {
+        "date": "Tue, 01 Dec 2026 01:49:17 GMT",
+        "access-control-allow-origin": "*,*"
+      }
+    },
+    "old_identity": {
+      "http": 404,
+      "total_seconds": 3.57406,
+      "bytes": 82,
+      "headers": {
+        "date": "Tue, 01 Dec 2026 01:49:26 GMT"
+      }
+    },
+    "old_validators": {
+      "http": 200,
+      "total_seconds": 3.217445,
+      "bytes": 4692,
+      "headers": {
+        "date": "Tue, 01 Dec 2026 01:49:21 GMT",
+        "access-control-allow-origin": "*,*"
+      }
+    },
+    "overlap_block": {
+      "http": 200,
+      "total_seconds": 3.168969,
+      "bytes": 11253,
+      "headers": {
+        "date": "Tue, 01 Dec 2026 01:49:30 GMT",
+        "access-control-allow-origin": "*,*"
+      }
+    },
+    "overlap_commit": {
+      "http": null,
+      "total_seconds": 5.003536,
+      "bytes": 0,
+      "headers": {}
+    },
+    "overlap_validators": {
+      "http": null,
+      "total_seconds": 5.003169,
+      "bytes": 0,
+      "headers": {}
+    },
+    "status": {
+      "http": 200,
+      "total_seconds": 5.027006,
+      "bytes": 1106,
+      "headers": {
+        "date": "Tue, 01 Dec 2026 01:49:09 GMT",
+        "access-control-allow-origin": "*,*"
+      }
+    }
+  },
+  "block": {
+    "height": "2000000",
+    "time": "2022-04-16T18:55:00.000000001Z",
+    "proposer_consensus_address": "0EC476E187FADF4F98086829CCF59289A0A5E2FD",
+    "transactions": 0,
+    "last_block_id_empty": true,
+    "last_commit_height": "0",
+    "block_id": {
+      "hash": "F8BB5E0B5CBCABCE4BF7E7F7E25030CE03C0069E4D488BD9362BDC9E8361502C",
+      "parts": {
+        "total": 1,
+        "hash": "717D76818C8F8BF8EBF003FAA89EA57A28B2EB1AE6CD67922E0BB758F81E3618"
+      }
+    }
+  },
+  "commit": {
+    "round": 0,
+    "canonical_reported": true,
+    "matches_header_and_full_block_id": true,
+    "counts": {
+      "absent": 16,
+      "block": 1,
+      "nil": 5
+    },
+    "weights": {
+      "absent": "2280764",
+      "block": "11508060",
+      "nil": "2427086"
+    },
+    "total_power": "16215910",
+    "strict_threshold": "10810607",
+    "row_projection": [
+      {
+        "consensus_address": "0EC476E187FADF4F98086829CCF59289A0A5E2FD",
+        "voting_power": "11508060",
+        "flag": 2,
+        "status": "block",
+        "provider_signature_present": true
+      },
+      {
+        "consensus_address": "056D864A1CBF4504C6AB57582D460335CA7EF303",
+        "voting_power": "1139836",
+        "flag": 3,
+        "status": "nil",
+        "provider_signature_present": true
+      },
+      {
+        "consensus_address": "1D400B46CEDC4DDD33EE5020C0EE3946BFBB8F7B",
+        "voting_power": "512469",
+        "flag": 3,
+        "status": "nil",
+        "provider_signature_present": true
+      },
+      {
+        "consensus_address": "704B4155416B31B0FBD34480656AF58013BAF6BC",
+        "voting_power": "382155",
+        "flag": 1,
+        "status": "absent",
+        "provider_signature_present": false
+      },
+      {
+        "consensus_address": "F323FEB885C5BB72D81674945573C8C59D7E3231",
+        "voting_power": "359007",
+        "flag": 3,
+        "status": "nil",
+        "provider_signature_present": true
+      },
+      {
+        "consensus_address": "8CA999BF13C4C2EA61E3DED0DCEA8C36D0537D20",
+        "voting_power": "326280",
+        "flag": 1,
+        "status": "absent",
+        "provider_signature_present": false
+      },
+      {
+        "consensus_address": "DE383EF12D0F11CC009585E42FC58CE44F29544B",
+        "voting_power": "291090",
+        "flag": 3,
+        "status": "nil",
+        "provider_signature_present": true
+      },
+      {
+        "consensus_address": "8C6DE069BE7784DFC5BEA49768050AFADB6A3DFF",
+        "voting_power": "290036",
+        "flag": 1,
+        "status": "absent",
+        "provider_signature_present": false
+      },
+      {
+        "consensus_address": "B3315CCCC1397B878536FD56DED306968CA745C1",
+        "voting_power": "195000",
+        "flag": 1,
+        "status": "absent",
+        "provider_signature_present": false
+      },
+      {
+        "consensus_address": "68656D3BFA7C564749FF8D0E28980784FAE0ACB4",
+        "voting_power": "174439",
+        "flag": 1,
+        "status": "absent",
+        "provider_signature_present": false
+      },
+      {
+        "consensus_address": "2B21D09165D7DCFD3DC6F4D8205FD0E5B2390D0C",
+        "voting_power": "138000",
+        "flag": 1,
+        "status": "absent",
+        "provider_signature_present": false
+      },
+      {
+        "consensus_address": "E934A78D88A2B52F50ED63EAFDC3CDF11969F870",
+        "voting_power": "133999",
+        "flag": 1,
+        "status": "absent",
+        "provider_signature_present": false
+      },
+      {
+        "consensus_address": "C47B16F39653CA8F6ADA2DC4304F344C3A54C2CE",
+        "voting_power": "130900",
+        "flag": 1,
+        "status": "absent",
+        "provider_signature_present": false
+      },
+      {
+        "consensus_address": "E9B03BFC0AB76CFD7A8175E10A240791668BAC4D",
+        "voting_power": "124684",
+        "flag": 3,
+        "status": "nil",
+        "provider_signature_present": true
+      },
+      {
+        "consensus_address": "74BA234CB8C1FBE8E5BEDD7F57BCF4F923E4A1AA",
+        "voting_power": "108500",
+        "flag": 1,
+        "status": "absent",
+        "provider_signature_present": false
+      },
+      {
+        "consensus_address": "BB6FB15AB64229EFDC13CC90F11ECF492E2C98A5",
+        "voting_power": "106900",
+        "flag": 1,
+        "status": "absent",
+        "provider_signature_present": false
+      },
+      {
+        "consensus_address": "7250498F8875834D643B9D51A9CC4285C54357CC",
+        "voting_power": "84397",
+        "flag": 1,
+        "status": "absent",
+        "provider_signature_present": false
+      },
+      {
+        "consensus_address": "643D04638D4F559E9A08D58BDF41DA62F2D4FBE1",
+        "voting_power": "81063",
+        "flag": 1,
+        "status": "absent",
+        "provider_signature_present": false
+      },
+      {
+        "consensus_address": "954BFCA49DC1D8A492B118A861FF517ABA03649D",
+        "voting_power": "70000",
+        "flag": 1,
+        "status": "absent",
+        "provider_signature_present": false
+      },
+      {
+        "consensus_address": "A10377191AA60C4C9EDFAB48C1BDF32CE3BC8B23",
+        "voting_power": "39071",
+        "flag": 1,
+        "status": "absent",
+        "provider_signature_present": false
+      },
+      {
+        "consensus_address": "CC1A28D63FABE303B2D462A75993BD84E2323EBE",
+        "voting_power": "12750",
+        "flag": 1,
+        "status": "absent",
+        "provider_signature_present": false
+      },
+      {
+        "consensus_address": "0EA414525FD4D0C91F1AA71E5A2728A58170477A",
+        "voting_power": "7274",
+        "flag": 1,
+        "status": "absent",
+        "provider_signature_present": false
+      }
+    ],
+    "signature_verification": "not performed"
+  },
+  "old_historical_info": {
+    "code": 5,
+    "message": "historical info for height 2000000 not found"
+  },
+  "overlap": {
+    "height": "14129532",
+    "matches_frozen_primary_provider": [
+      "network",
+      "height",
+      "full_block_id",
+      "timestamp",
+      "proposer_consensus_address",
+      "transaction_count"
+    ],
+    "commit_and_roster": "not cross-checked; connect timeouts"
+  }
+}

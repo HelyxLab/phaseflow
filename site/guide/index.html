@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>Phaseflow Guide</title>
+  <link rel="icon" href="../assets/favicon.svg">
+  <link rel="stylesheet" href="guide.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="brand" href="../"><img alt="" width="34" height="34" src="../assets/mark.svg"> Helyx Phaseflow</a>
+  <a href="../">Back to observatory</a>
+</div></header>
+<main class="wrap">
+  <div class="hero">
+    <h1>Phaseflow Guide</h1>
+    <p>Read your first votes offline, follow a recorded case, then investigate a block or recording of your own.</p>
+    <a class="practice-cta" href="#practice">Start with offline practice</a>
+  </div>
+  <nav class="topics" aria-label="Guide contents">
+    <a href="#practice">Offline practice</a><a href="#consensus">Consensus basics</a>
+    <a href="#patterns">Matrix and heatmap</a><a href="#historical">Recorded case</a>
+    <a href="#start">Your investigation</a><a href="#reports">Reports</a>
+    <a href="#quality">Evidence states</a><a href="#glossary">Glossary</a>
+  </nav>
+
+  <section id="practice">
+    <h2>Watch a vote in Replay</h2>
+    <div class="practice-route">
+      <ol>
+        <li>Open the <a href="../#lesson">offline sample panel</a> and choose <strong>Open synthetic recording</strong>. This invented session runs offline.</li>
+        <li>Press <strong>Next event</strong> or play briefly and pause. Find the <strong>Validator matrix</strong>. Read the left symbol for the prevote and the right symbol for the precommit.</li>
+        <li>Select a validator to open <strong>Validator Focus</strong>. Find its consensus address and both votes. In the floating player, try changing speed or stepping again. The inline player and dock follow the same position. On a small screen, choose <strong>Expand</strong> to see more controls.</li>
+      </ol>
+    </div>
+    <p>To practice recording, choose <strong>Go Live</strong> to leave Replay, then <strong>Arm recording</strong> and <strong>Load practice</strong>. In the Quorum monitor, 68 of 100 invented prevote power clears the required 67. The precommits stay below quorum. Choose <strong>Review capture</strong> to replay the receipts or <strong>Save recording</strong> to keep them.</p>
+  </section>
+
+  <section id="consensus">
+    <h2>Follow one attempt to agree</h2>
+    <p>A block records the next part of the ledger. Its <strong>height</strong> is its position in that ledger. Validators can make several attempts at the same height. Each attempt is a <strong>round</strong>, starting with round 0.</p>
+    <ol class="steps">
+      <li><strong>Proposal</strong><span>A validator chosen as proposer suggests a block.</span></li>
+      <li><strong>Prevote</strong><span>Validators vote for a block or vote NIL.</span></li>
+      <li><strong>Precommit</strong><span>Validators cast a second vote according to the consensus rules, for a block or NIL.</span></li>
+      <li><strong>Commit</strong><span>More than two thirds of eligible voting power must precommit to the same block in one round.</span></li>
+    </ol>
+    <p><strong>NIL</strong> is a signed vote for no block. A missing receipt leaves the vote unknown. In Consensus flow, <strong>Now</strong> marks the current stage, <strong>Seen</strong> marks a stage observed in this round, and <strong>?</strong> marks a stage without that evidence.</p>
+    <div id="quorum">
+      <h3>Calculate quorum</h3>
+      <p>Each validator has a voting weight. Quorum uses the sum of those weights for one block in one phase. The strict minimum is <code>floor(2 × total power / 3) + 1</code>. For 100 power the minimum is 67. For 99 power it is also 67, because 66 is exactly two thirds.</p>
+      <p>Use <strong>Compare votes with</strong> to select a block. <strong>Still needed</strong> shows the power required to reach the threshold and <strong>Above threshold</strong> shows the excess. A complete validator set for that height supplies the total. If the evidence cannot support a calculation, the quorum result stays unavailable.</p>
+    </div>
+  </section>
+
+  <section id="patterns">
+    <h2>Read the vote symbols</h2>
+    <h3>Live and Replay matrix</h3>
+    <dl class="symbol-key">
+      <dt>✓</dt><dd>Observed vote for the selected block.</dd>
+      <dt>◇</dt><dd>Observed vote for a different block.</dd>
+      <dt>◆</dt><dd>Observed block vote when no block is selected for comparison.</dd>
+      <dt>Ø</dt><dd>Observed NIL vote, a vote for no block.</dd>
+      <dt>·</dt><dd>No vote received for this validator in the displayed phase with the available coverage.</dd>
+      <dt>?</dt><dd>Coverage or the evidence needed to interpret the cell is unknown.</dd>
+      <dt>!</dt><dd>Conflicting observations or an index and address that disagree. Open Validator Focus for details.</dd>
+      <dt>P</dt><dd>Marks the displayed proposer when one is available. It sits next to the vote symbols.</dd>
+    </dl>
+    <p>Search by validator name or consensus address. Open a tile and expand <strong>Full BlockIDs and operator metadata</strong> for the precise identifiers. A reading snapshot holds values in place until you refresh it. During a height change the matrix may show the previous set with its height while it waits for the new one.</p>
+    <h3>Historical heatmap</h3>
+    <dl class="symbol-key">
+      <dt>B</dt><dd>Reported precommit signing the block.</dd>
+      <dt>N</dt><dd>Reported NIL precommit.</dd>
+      <dt>A</dt><dd>Absent flag in the reported commit. This flag cannot establish that the validator was offline.</dd>
+      <dt>?</dt><dd>Commit or validator-set evidence unavailable for that cell.</dd>
+      <dt>–</dt><dd>The address is outside the matched validator set at this height. In the original validator table, a dash marks a missing row.</dd>
+    </dl>
+  </section>
+
+  <section id="historical">
+    <h2>Follow a recorded case</h2>
+    <ol>
+      <li>Open <a href="../historical/#case-library">Historical</a> and choose <strong>Open Genesis L1 activity study</strong>. This bundled public evidence opens offline.</li>
+      <li>Expand <strong>Compact metadata for both study windows</strong>. Look for the reported transaction counts and linked intervals. An interval belongs to the later block and measures the difference from its linked parent’s reported timestamp.</li>
+      <li>Follow <strong>Inspect validator flags</strong>. Compare a header-only height with one that has a matched commit and validator set. The header can support a block interval when its parent links, while the heatmap needs the matched commit and set.</li>
+      <li>Open <strong>Generate reports</strong> and preview the Brief or Visual Story. Check the coverage alongside the findings before describing what changed.</li>
+    </ol>
+    <p class="note">Stored commits give reported precommit flags for the deciding round. Earlier rounds, arrival times and exact downtime remain unknown. Transaction counts include all transaction types, and timing overlap alone cannot establish cause.</p>
+  </section>
+
+  <section id="start">
+    <h2>Ask a question of your own</h2>
+    <div id="live">
+      <h3>What is this browser receiving?</h3>
+      <p>Open <a href="../#live-controls">Live</a> and choose <strong>Connect</strong>. To keep an observation, choose <strong>Record Live</strong>, or arm recording before starting. A recording saves local receipts. <strong>Review capture</strong> opens a fixed copy, and <strong>Save recording</strong> downloads it. In <strong>Replay</strong>, play, pause, seek or step through that recording without reconnecting. <strong>Go Live</strong> returns to the current app state without opening a new connection.</p>
+      <p>On the consensus timeline, the clock measures receipts in this browser. The time a validator signed and the time other nodes received its vote remain unknown. Check the source and coverage before comparing timing.</p>
+    </div>
+    <h3>What does the provider report for an earlier block?</h3>
+    <p>In <a href="../historical/#historical-overview">Historical</a>, start with <strong>Read overview</strong> or <strong>Find a block by UTC time</strong>. Use the header metadata to choose a short range, then <strong>Read public records</strong> for up to three adjacent blocks. To inspect up to nine consecutive heights, open <strong>Progressive exact investigation</strong> and read one height per click. Public providers can return incomplete records or restrict direct browser access.</p>
+    <p>In the timeline and heatmap, select a height and inspect the complete block or validator evidence. When comparing before, during and after a selected range, look at the number of matched heights and measurable intervals in each window. A single block describes one point and gaps supply no interval estimate.</p>
+  </section>
+
+  <section id="reports">
+    <h2>Share the result and keep the evidence</h2>
+    <dl>
+      <dt>Investigation Brief</dt><dd>Read the main observation, its scope and its limits in about a minute.</dd>
+      <dt>Full Investigation Report</dt><dd>Read findings, interpretation, supporting evidence and methods. Use the technical appendix for exact records, denominators and full identifiers.</dd>
+      <dt>Visual Story</dt><dd>Follow the selected evidence through diagrams and short explanations. The figures identify what was measured and where evidence runs out.</dd>
+    </dl>
+    <p>Choose Light or Dark for the report and preview it. In Live or Replay, choose the full recording, one interval or two periods before generating. For the Full report, clear <strong>Include technical appendix in PDF</strong> to print the findings and methods alone. The preview and saved HTML still carry the appendix.</p>
+    <p>Use <strong>Print</strong> or <strong>PDF / Print</strong> and select <strong>Save as PDF</strong> in your browser. Use A4 at default scale. Enable background graphics for Dark, and disable browser-added headers and footers when using Phaseflow page numbers. Firefox has a separate <strong>Numbered pages</strong> option in both report panels.</p>
+    <p>Save evidence JSON to retain machine-readable exact values. Live and Replay also offer CSV and a report evidence ZIP with the source recording and a SHA-256 manifest. For imported recordings, the report evidence ZIP preserves the original capture bytes. Report generation and export run locally.</p>
+  </section>
+
+  <section id="quality">
+    <h2>Understand the evidence states</h2>
+    <dl>
+      <dt>Observed</dt><dd>This browser retained the event from its connection. A recorded crossing describes the browser’s view of quorum for one block and phase.</dd>
+      <dt>Provider-reported</dt><dd>The RPC provider supplied the record or validator set. A commitment match means the calculated roster digest agrees with a reported header. Independent chain trust and signature checks are separate.</dd>
+      <dt>Matched</dt><dd>The Historical report can pair the reported commit with the validator set at the same height. A linked interval also needs the adjacent parent and matching complete identifiers.</dd>
+      <dt>Header only or pending</dt><dd>Header metadata can describe a block without its commit. A pending height has yet to be requested.</dd>
+      <dt>Partial coverage</dt><dd>Some events or records are available. A gap, a missing phase boundary or a reported roster without enough supporting evidence can limit which measurements qualify.</dd>
+      <dt>Unavailable</dt><dd>The needed data or coverage is missing. Distinguish an unavailable measurement from a measured zero.</dd>
+      <dt>Inconsistent</dt><dd>Supplied records disagree or fail a check. Inspect the reason in the evidence and leave the affected conclusion open.</dd>
+      <dt>Independently verified</dt><dd>Independent chain and signature verification would require trusted chain and cryptographic checks. The observations and Historical reports presented here do not perform those checks.</dd>
+      <dt>Synthetic or legacy</dt><dd>Synthetic data is invented for practice. Older recordings may lack original wire fields or details about how the validator set was checked.</dd>
+    </dl>
+  </section>
+
+  <section id="glossary">
+    <h2>Glossary</h2>
+    <dl class="glossary">
+      <div><dt>Block and header</dt><dd>A block is a ledger entry. Its header holds metadata such as height, timestamp and commitments to other data.</dd></div>
+      <div><dt>BlockID</dt><dd>The block hash and its parts header, which includes a part count and parts hash. Phaseflow uses the full identifier to group votes for the same block.</dd></div>
+      <div><dt>Canonical commit</dt><dd>A provider’s record of the precommits for the block it reports as accepted at that height.</dd></div>
+      <div><dt>Candidate</dt><dd>A specific block under consideration. Two candidates at the same height can have different BlockIDs.</dd></div>
+      <div><dt>Consensus address</dt><dd>The identifier used to match a validator to votes and set membership. A moniker is a readable name, and the operator account serves a different role.</dd></div>
+      <div><dt>Height and round</dt><dd>The block’s position and the current attempt at that position. Round 0 is the first attempt.</dd></div>
+      <div><dt>Linked parent interval</dt><dd>The difference between a block’s reported timestamp and its linked parent’s. A change in the reported link or a missing parent can leave it unavailable.</dd></div>
+      <div><dt>Locked and valid block</dt><dd>Values a node reports from its consensus state. A lock constrains later votes. A valid value can be proposed in a later round under the protocol rules.</dd></div>
+      <div><dt>NIL</dt><dd>A vote for no block in the given phase and round.</dd></div>
+      <div><dt>Prevote and precommit</dt><dd>The first and second voting phases within a round. Quorum in the second phase can commit a block.</dd></div>
+      <div><dt>Proposer</dt><dd>The validator chosen to suggest a block for the round.</dd></div>
+      <div><dt>Quorum</dt><dd>Strictly more than two thirds of the total voting power for the same block in a phase.</dd></div>
+      <div><dt>Receipt time</dt><dd>When the observer received an event. Playback uses elapsed receipt time and retains the original recorded UTC labels.</dd></div>
+      <div><dt>RPC provider</dt><dd>A node service that supplies stored records and can relay Live events through a WebSocket connection.</dd></div>
+      <div><dt>SHA-256</dt><dd>A digest of a file’s bytes. Use it to check that a recording or export matches the referenced copy.</dd></div>
+      <div><dt>UTC</dt><dd>The common time reference used for block lookups and the recording’s original calendar timestamps.</dd></div>
+      <div><dt>Validator set and voting power</dt><dd>The eligible validators for a height and the integer weights of their votes.</dd></div>
+    </dl>
+  </section>
+</main>
+<footer>
+  <div class="wrap">
+    <p>Built by Helyx · <a href="../">Return to Phaseflow</a></p>
+    <section id="support" aria-labelledby="support-title">
+      <h2 id="support-title">Support Phaseflow</h2>
+      <p>Share Phaseflow with someone who studies consensus or contribute L1 on Genesis L1 to <code>helyx.gl1</code>.</p>
+      <dl>
+        <dt>EVM</dt><dd><code>0x2700fC08B43736222D2044360E13d1659E4FfA26</code></dd>
+        <dt>Cosmos</dt><dd><code>genesis1yuq0cz95xumzytfqgsmquy73vk0yl73xawj5rk</code></dd>
+      </dl>
+      <p>Both addresses identify the same Genesis L1 destination.</p>
+    </section>
+  </div>
+</footer>
+</body>
+</html>

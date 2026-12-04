@@ -1,0 +1,8 @@
+#report-print{display:none}
+@media print{
+  body:has(#report-print > main) > :not(#report-print){display:none!important}
+  #report-print:has(> main){display:block}
+  #report-print meter{width:100%;height:.8rem;margin-bottom:1rem;accent-color:#167366}
+  #report-print .pf-paper-table table{table-layout:fixed}
+  #report-print .pf-paper-table th,#report-print .pf-paper-table td{overflow-wrap:anywhere}
+}

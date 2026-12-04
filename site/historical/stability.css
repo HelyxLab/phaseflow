@@ -1,0 +1,39 @@
+/* Live values may change; these regions keep their reading geometry.
+   User density, disclosure, and viewport changes may still resize the layout. */
+.reading-toolbar,.dashboard-index{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1rem}
+.reading-toolbar{justify-content:space-between;margin-bottom:var(--pf-gap)}
+.dashboard-index a{color:var(--pf-info);font-size:var(--pf-meta);text-underline-offset:.25em;padding:.5em 0}
+.dashboard-index a:hover{color:var(--mint)}
+:where(#observe,#understand,#diagnose){scroll-margin-top:1rem}
+.plain-guide{max-width:60ch}
+.toolbar .buttons{flex-wrap:wrap}
+#stop[hidden]{display:inline-block!important;visibility:hidden}
+#source{flex:0 1 100%;min-block-size:2.8em;line-height:1.35}
+@media(min-width:1024px){#source{flex:1 1 16rem}}
+.flow-evidence{block-size:7.5rem;overflow:auto;scrollbar-width:thin;overflow-wrap:anywhere}
+.flow-evidence p:first-child{margin-top:0}
+.lane-head{display:grid;grid-template-columns:minmax(5rem,1fr) minmax(0,3fr);align-items:start}
+.lane-head span{min-width:0;line-height:1.35;height:2.75em;overflow:auto;scrollbar-width:thin}
+.lane .metrics strong{height:2.95em;overflow:auto}
+.lane #prevote-summary,.lane #precommit-summary{height:4.6em;overflow:auto;scrollbar-width:thin}
+#conclusion{min-block-size:4.75em}
+.matrix-status{block-size:6rem;overflow:auto;scrollbar-width:thin}
+.matrix-status p:first-child{margin-top:0}
+.matrix-content{position:relative}
+.validators{block-size:clamp(12rem,34vh,20rem);max-height:none;align-content:start;grid-auto-rows:minmax(var(--pf-row),auto);border:1px solid var(--line);border-radius:6px;overflow-anchor:none}
+#matrix-empty{position:absolute;inset:0;margin:0;padding:1rem;pointer-events:none;color:var(--pf-info)}
+#validator-focus{margin-top:var(--pf-space)}
+#focus{block-size:6em;overflow:auto;scrollbar-width:thin}
+#hash-details,#previous{block-size:5em;overflow:auto;overflow-wrap:anywhere;scrollbar-width:thin}
+.pf-tl-plot{display:grid;block-size:clamp(13rem,35vh,24rem);background:#0b1922;border:1px solid var(--line);border-radius:7px;min-width:0}
+.pf-tl-plot > *{grid-area:1 / 1;min-width:0;margin:0;min-height:0}
+.pf-tl-plot .pf-tl-empty{align-self:center;text-align:center;padding:1rem}
+.pf-tl-plot .pf-tl-scroll{overflow:auto;border:none;overflow-anchor:none}
+.pf-tl-overflow{min-block-size:1.5em}
+@media(max-width:620px){
+  .flow-evidence{block-size:9.5rem}
+  #conclusion{min-block-size:5.3em}
+  .measures div {block-size:6.1rem;overflow:auto}
+  .matrix-status{block-size:8rem}
+  .reading-toolbar nav{flex-basis:100%}
+}

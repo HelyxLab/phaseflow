@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self' https://1317.genesisl1.org https://26657.genesisl1.org https://gl1x-archive.rpc.liveraven.net https://gl1x-archive.api.liveraven.net; base-uri 'none'; form-action 'none'">
+<title>Helyx Phaseflow · Historical Investigation</title>
+<link rel="icon" href="assets/favicon.svg"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="density.css"><link rel="stylesheet" href="history.css">
+<link rel="stylesheet" href="visual-080.css"><link rel="stylesheet" href="../entry.css"><script type="module" src="history.mjs"></script></head>
+<body><div class="shell"><header class="top"><img src="assets/mark.svg" width="34" height="34" alt=""><div><strong>HELYX / PHASEFLOW</strong><span>Observe. Understand. Diagnose.</span></div><a class="quick-guide" href="../guide/#historical">Guide</a><b class="network">GENESIS L1</b></header>
+<main><nav class="history-navigation" aria-label="Phaseflow modes"><a href="../#live-controls">Live</a><a href="../#replay-controls">Replay</a><a aria-current="page" href="./">Historical</a><a href="../#reports">Reports</a><label>Display density <select id="density"><option value="comfortable">Comfortable</option><option value="compact">Compact</option></select></label></nav><div class="intro"><p class="kicker">CONSENSUS OBSERVATORY</p><h1>Historical <span>PHASEFLOW</span></h1><p>Investigate stored block and commit records.</p></div>
+<article class="card entry" id="case-library"><div class="entry-copy"><p class="kicker">START HERE · NO PUBLIC REQUESTS</p><h2>Explore a recorded case</h2><p>Open a saved Genesis L1 study offline. Compare blocks with header details only against blocks with matching commit and validator records.</p></div><div class="bar history-controls"><button class="primary" id="mint-case">Open Genesis L1 activity study</button><a href="#historical-overview">Investigate another period</a></div><details id="case-overview" hidden><summary>Compact metadata for both study windows</summary><div id="case-metadata" class="table-wrap" tabindex="0" role="region" aria-label="Study metadata"></div></details><p id="case-status" role="status"></p><nav class="bar history-controls" id="case-actions" aria-label="Recorded case tools" hidden><a href="#visual-exploration">Explore timeline</a><a href="#historical-heatmap">Inspect validator flags</a><a href="#historical-reports">Generate reports</a></nav></article><details class="card"><summary>How Live, Replay and Historical differ</summary><p><b>Live</b> observes a provider now. <b>Replay</b> replays a recording. <b>Historical</b> reads stored block and commit records. It cannot replay past prevotes, unfinished rounds, or vote arrival times.</p></details>
+<article class="card" id="historical-overview"><h2>Historical investigation</h2>
+<p><strong>Overview</strong> reads compact block metadata without transaction bodies. <strong>Investigation</strong> checks commits and exact validator sets. Read up to three blocks at once, or step through a longer range. Select a block or validator to inspect the exact evidence.</p>
+<div class="bar history-controls">
+<label>Overview first height <input id="overview-from" inputmode="numeric" maxlength="19" value="14129531"></label>
+<label>Overview last height <input id="overview-to" inputmode="numeric" maxlength="19" value="14129533"></label>
+<button id="overview-read">Read overview · up to 2 requests</button><button id="overview-resume" disabled>Continue overview</button>
+<button id="overview-example">Open recorded Genesis L1 example</button><button id="overview-clear">Clear saved overviews</button></div>
+<p id="overview-status" role="status">Idle · Genesis L1 public provider only · no network requests yet.</p>
+<div id="overview-output" hidden><p id="overview-plan"></p>
+<p>A ledger interval requires adjacent headers, a complete matching parent BlockID and a matching validator-set transition. Overview displays compact provider metadata.</p>
+<div id="overview-readings" class="table-wrap" role="region" aria-label="Compact metadata by height" tabindex="0"></div>
+<p id="overview-selection" role="status"></p></div></article>
+<article class="card"><h2>Investigate exact blocks</h2><p>Read up to three adjacent stored blocks, or open an invented stress example offline. No data is fetched until you choose.</p>
+<div class="bar history-controls">
+<label>Historical provider <select id="provider"><option value="genesis">Genesis L1 public</option><option value="liveraven">LiveRaveN archive</option></select></label>
+<label>First height <input id="first" value="14129532" inputmode="numeric" maxlength="19"></label><label>Last height <input id="last" value="14129533" inputmode="numeric" maxlength="19"></label>
+<button class="primary" id="lookup">Read public records</button><button id="cancel" disabled>Cancel</button><button id="fixture">Load fictional stress sample</button></div>
+<details id="progressive-controls"><summary>Progressive exact investigation</summary>
+<p>Use the same height fields to investigate up to nine consecutive blocks. Each click checks one height (at most three requests). Cancel stops outstanding work without discarding matched heights. No background retrieval.</p>
+<div class="bar history-controls"><button id="progressive-start">Start progressive read</button><button id="progressive-next" disabled>Read next height</button></div>
+<p id="progressive-status" role="status">No investigation started.</p></details>
+<p id="provider-note">The LiveRaveN archive was reachable over HTTP, but did not permit direct cross-origin browser reads at validation. Open an archive evidence file locally instead.</p>
+<div class="bar history-controls"><label>Open local historical RPC file <input type="file" id="import-history" accept=".json,application/json"></label><button id="archive-sample">Open bundled LiveRaveN archive sample</button><button id="upgrade-case">Open real Genesis L1 upgrade case</button></div>
+<p role="status" id="status">Idle · no public requests.</p>
+</article>
+<article class="card"><h2>Find a block by UTC time</h2>
+<p>Search the selected public provider’s reported block range. One status read and up to eight header reads per click; a wide range may return a bracket, not an exact answer. Header timestamps are not vote times.</p>
+<div class="bar history-controls"><label>UTC date and time <input id="discovery-utc" type="datetime-local" step=".001"></label>
+<button id="run-discovery">Find nearby heights</button><button id="apply-discovery" disabled>Use result in height fields</button>
+<button id="clear-discovery-cache">Clear saved header index</button></div>
+<p id="discovery-status" role="status">No time search yet.</p></article>
+<article class="card"><h2>Block evidence</h2><p id="coverage">No results yet.</p><details id="coverage-gaps" hidden><summary>Inspect header-only heights</summary><p id="coverage-gap-list"></p></details><p>Block timestamps come from reported headers. To assess quorum, Phaseflow needs a matching validator set at the same height. The provider reports canonical status. Independent chain and signature checks remain unavailable.</p>
+<section id="historical-reports" aria-labelledby="historical-reports-title">
+<h3 id="historical-reports-title">Reports</h3>
+<div class="bar history-controls">
+<label>PDF / HTML edition <select id="history-edition"><option value="light">Light Edition</option><option value="dark">Dark Edition</option></select></label>
+<label id="history-numbered-wrap" hidden><input type="checkbox" id="history-numbered"> Numbered pages (Firefox)</label>
+<button id="report-json" disabled>Save evidence JSON</button></div>
+<div class="history-report-types">
+<fieldset><legend>Investigation Brief</legend><p>Main findings and evidence limits in about a minute.</p>
+<div class="bar history-controls"><button id="preview-brief" disabled aria-label="Preview Investigation Brief">Preview</button><button id="report-brief-html" disabled aria-label="Save Investigation Brief (HTML)">Save HTML</button><button id="report-brief-pdf" disabled aria-label="Print Investigation Brief">Print</button></div></fieldset>
+<fieldset><legend>Full Investigation Report</legend><p>Findings, interpretation and methods, followed by exact records in the appendix.</p>
+<div class="bar history-controls"><button id="preview-full" disabled aria-label="Preview Full Investigation Report">Preview</button><button id="report-html" disabled aria-label="Save Full Investigation Report (HTML)">Save HTML</button><button id="report-pdf" disabled aria-label="Print Full Investigation Report">Print</button></div>
+<label><input type="checkbox" id="history-appendix" checked> Include technical appendix in PDF</label></fieldset>
+<fieldset><legend>Visual Story</legend><p>An illustrated explanation of the selected evidence.</p>
+<div class="bar history-controls"><button id="preview-visual-story" disabled aria-label="Preview Visual Story">Preview</button><button id="report-visual-story-html" disabled aria-label="Save Visual Story (HTML)">Save HTML</button><button id="report-visual-story-pdf" disabled aria-label="Print Visual Story">Print</button></div></fieldset>
+</div><p><a href="../guide/#reports">Report guide</a></p></section>
+<section id="history-preview-box" hidden aria-label="Historical document preview"><button id="history-preview-close">Close preview</button><div id="history-preview" class="edition-preview" tabindex="0" role="region" aria-label="Report pages"></div></section><div class="table-wrap" id="blocks" tabindex="0" role="region" aria-label="Block statistics"></div>
+<div class="table-wrap" id="tracks" tabindex="0" role="region" aria-label="Historical participation and activity for the same heights"></div>
+</article>
+<article class="card" id="visual-exploration"><h2>Explore the loaded range</h2>
+<p>Zoom within the loaded records. Choosing dates uses UTC, and does not start network requests. Select an individual height in the heatmap to inspect it.</p>
+<div class="bar history-controls">
+<label>Window units <select id="visual-unit"><option value="height">Height</option><option value="utc">UTC date and time</option></select></label>
+<div id="visual-height-fields"><label>From <input id="visual-start" inputmode="numeric" maxlength="19"></label> <label>To <input id="visual-end" inputmode="numeric" maxlength="19"></label></div>
+<div id="visual-time-fields" hidden><label>From UTC <input type="datetime-local" step=".001" id="visual-utc-start"></label> <label>To UTC <input type="datetime-local" step=".001" id="visual-utc-end"></label></div>
+<button id="visual-slice">Zoom to range</button><button id="visual-reset">Show all</button></div>
+<p id="visual-note" role="status">Load a range to explore.</p>
+<div class="bar history-controls"><label>Chart style <select id="visual-chart-kind"><option value="bars">Aligned bars</option><option value="lines">Height trends</option></select></label><button id="visual-prev" disabled>Previous height</button><button id="visual-next" disabled>Next height</button><button id="visual-next-marker" disabled>Next marker</button></div>
+<p id="visual-cursor" role="status">Select or point to a height in the chart.</p>
+<div class="table-wrap" id="visual-tracks" role="region" tabindex="0" aria-label="Aligned historical evidence charts"></div>
+<p id="visual-inspector"></p><label>Private local marker <input id="visual-marker" maxlength="80" placeholder="e.g. upgrade start" disabled></label> <button id="set-visual-marker" disabled>Set or clear marker</button>
+</article>
+<article class="card"><h2>Before, during and after</h2><details class="context-note"><summary>How should I compare windows?</summary><p>Use the matched counts alongside each metric. A window with one matched commit describes only that block. Treat differences as descriptive and check which records are missing.</p><a href="../guide/#historical">Historical evidence guide</a></details><label>Event first height <input id="focus-height" inputmode="numeric" maxlength="19" disabled></label> <label>Event last height (optional) <input id="focus-end" inputmode="numeric" maxlength="19" disabled></label> <button id="compare" disabled>Compare before, during and after</button> <button id="compare-selection" disabled>Use selected height as event</button>
+<p id="comparison-note"></p><div class="table-wrap" id="comparison" tabindex="0" role="region" aria-label="Stress comparison"></div></article>
+<article class="card" id="historical-heatmap"><h2>Validator history</h2>
+<label>Filter consensus address or a loaded moniker <input id="filter" maxlength="80"></label>
+<label>Inspect block <select id="focus-block" disabled></select></label>
+<button id="names" disabled>Check historical names for this block</button><p id="identity" role="status">Names are optional; consensus addresses remain authoritative.</p><details class="context-note"><summary>Historical name source and timestamp</summary><p id="identity-provenance">No matched historical name source for the selected height.</p></details>
+<h3>Historical validator heatmap</h3><p>Matched monikers appear above consensus addresses. Use the height buttons to inspect a column; each validator keeps its exact address.</p><p><a class="quick-guide" href="../guide/#patterns">How to read participation flags</a></p>
+<p><b>B</b> signed the block · <b>N</b> NIL · <b>A</b> absent flag · <b>?</b> data unavailable · <b>–</b> outside the validator set at this height.</p>
+<div class="table-wrap" id="visual-heatmap" role="region" tabindex="0" aria-label="Historical heatmap"></div>
+<details id="history-patterns"><summary>Participation patterns by consensus address</summary><p>Counts only matched commits across the loaded evidence. Excluded heights do not count as absent. A run breaks across an unknown height; these counts are not validator uptime.</p><div id="history-pattern-table" class="table-wrap" tabindex="0" role="region" aria-label="Participation patterns"></div></details><details><summary>Original validator table</summary><p>B = signed block; N = NIL; A = absent flag; — = no matching row.</p>
+<div class="table-wrap" id="matrix" tabindex="0" role="region" aria-label="Validator commit matrix"></div></details><p id="validator-inspection" tabindex="0"></p>
+</article></main><footer><span>Built by Helyx · Completely free · Local-first</span><small><a href="../guide/#support">Support Phaseflow</a></small></footer></div><section id="report-print" aria-label="Printable historical report"></section></body></html>

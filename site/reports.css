@@ -1,0 +1,107 @@
+/* Convergence Reports: plain language, locally rendered with no external dependencies. */
+.pf-reports{
+  --r-line:var(--line,#335261);--r-paper:#0b1822;--r-subtle:#112733;--r-ink:var(--text,#e7f5f1);
+  --r-accent:var(--mint,#9eead6);--r-soft:var(--muted,#a6bfca);--r-warn:var(--gold,#f3cb93);
+  --r-control:var(--pf-control,42px);--r-body:var(--pf-body,.96rem);--r-meta:var(--pf-meta,.86rem);
+  min-width:0;color:var(--r-ink);
+}
+.pf-reports [hidden]{display:none!important}
+.pf-rpt-head,.pf-rpt-preview-head{
+  display:flex;align-items:center;justify-content:space-between;gap:9px 16px;flex-wrap:wrap;min-width:0;
+}
+.pf-rpt-title h3,.pf-rpt-preview-head h3{margin:0;line-height:1.2}
+.pf-rpt-origin{
+  color:var(--r-accent);background:var(--r-subtle);border:1px solid var(--r-line);border-radius:5px;
+  padding:6px 9px;font:650 var(--r-meta) ui-monospace,monospace;overflow-wrap:anywhere;max-width:100%;
+}
+.pf-reports :is(.pf-rpt-intro,.pf-rpt-source,.pf-rpt-limits,.pf-rpt-status,.pf-rpt-summary,.pf-rpt-validation,.pf-rpt-duration){
+  font-size:var(--r-body);line-height:1.47;overflow-wrap:anywhere;margin:.55rem 0;
+}
+.pf-rpt-source,.pf-rpt-duration,.pf-rpt-summary{color:var(--r-soft)}
+.pf-rpt-limits{
+  padding:8px 11px;border-left:2px solid var(--r-accent);background:var(--r-subtle);color:var(--r-soft);
+}
+.pf-rpt-form{margin-top:13px}
+.pf-rpt-scope-row{display:flex;flex-wrap:wrap;gap:9px 14px;align-items:end}
+.pf-rpt-scope,.pf-rpt-range-inputs label{display:grid;gap:5px;color:var(--r-soft);font-size:var(--r-meta);min-width:0}
+.pf-rpt-duration{flex:1 1 11rem}
+.pf-rpt-submit{display:flex;justify-content:flex-end;align-items:center;flex-wrap:wrap;gap:6px 12px;margin-top:11px}
+.pf-rpt-submit .pf-rpt-validation{flex:1 1 11rem;margin:0}
+.pf-rpt-submit .pf-rpt-generate{flex:none}
+.pf-reports .pf-rpt-scope select,.pf-reports .pf-rpt-range-inputs input,
+.pf-rpt-generate,.pf-rpt-formats button {
+  font:inherit;font-size:var(--r-body);min-height:var(--r-control);
+  color:var(--r-ink);background:#10242f;border:1px solid var(--r-line);border-radius:5px;padding:7px 9px;
+}
+.pf-reports .pf-rpt-generate{color:#0e2a26;background:var(--r-accent);border-color:transparent;font-weight:700}
+.pf-reports :is(button,input,select):focus-visible{outline:2px solid var(--r-warn);outline-offset:2px}
+.pf-reports button:disabled,.pf-reports select:disabled,.pf-reports input:disabled{opacity:.58}
+.pf-rpt-ranges{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin-top:10px}
+.pf-rpt-period{background:var(--r-paper);padding:8px 9px 9px;border:1px solid var(--r-line);border-radius:5px;min-width:0}
+.pf-rpt-period legend{font-size:var(--r-meta);color:var(--r-accent);padding:0 4px}
+.pf-rpt-range-inputs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.pf-reports .pf-rpt-range-inputs input{max-width:100%;min-width:0;width:100%;font-variant-numeric:tabular-nums}
+.pf-rpt-validation,.pf-rpt-warning{color:var(--r-warn)}
+.pf-reports .pf-rpt-status{min-height:1.42em;color:var(--r-soft)}
+.pf-rpt-preview-frame{border-top:1px solid var(--r-line);padding-top:13px;margin-top:7px}
+.pf-rpt-formats{display:flex;flex-wrap:wrap;gap:7px}
+.pf-rpt-formats button:not(:disabled){cursor:pointer}
+.pf-rpt-preview{
+  min-width:0;background:var(--r-paper);padding:clamp(13px,2.2vw,27px);margin-top:10px;
+  border:1px solid var(--r-line);border-radius:7px;
+}
+.pf-rpt-preview :is(h1,h2,h3,h4,h5,h6,p,li,dt,dd,td,th,code){overflow-wrap:anywhere}
+.pf-rpt-preview :is(h1,h2,h3,h4){line-height:1.24;letter-spacing:normal}
+.pf-rpt-preview h1{font-size:1.45rem;margin:.1rem 0 .7rem}
+.pf-rpt-preview h2{font-size:1.23rem;margin:1.1rem 0 .6rem}
+.pf-rpt-preview h3{font-size:1.08rem}
+.pf-rpt-preview :is(p,li,dd,dt){font-size:var(--r-body);line-height:1.54}
+.pf-rpt-preview pre{white-space:pre-wrap;overflow-wrap:anywhere}
+.pf-rpt-paper-section{margin:10px 0 0;padding-top:11px;border-top:1px solid var(--r-line)}
+.pf-rpt-table-wrap{max-width:100%}
+.pf-rpt-table-wrap table{border-collapse:collapse;width:100%}
+.pf-rpt-table-wrap :is(td,th){font-size:var(--r-meta);text-align:left;vertical-align:top;padding:7px 6px;border-bottom:1px solid var(--r-line)}
+@media(max-width:540px){
+  .pf-rpt-ranges{grid-template-columns:minmax(0,1fr)}
+  .pf-rpt-scope{flex:1 1 13rem}
+  .pf-rpt-duration{order:3;margin:2px 0}
+  .pf-rpt-submit .pf-rpt-validation{flex-basis:100%}
+}
+
+.pf-rpt-scope[hidden]{display:none}
+
+/* The embedded preview participates in page flow. Do not apply these rules
+   to the standalone HTML or to the separate print staging tree. */
+@media screen {
+  .pf-reports .pf-rpt-preview.pf-paper :is(.pf-paper-table,.pf-story-table) { overflow:visible }
+  .pf-reports .pf-rpt-preview.pf-paper :is(.pf-paper-table,.pf-story-table) table,
+  .pf-rpt-preview .pf-rpt-table-wrap table {
+    width:100%;min-width:0;table-layout:fixed
+  }
+  .pf-rpt-preview :is(th,td) { position:static;white-space:normal;overflow-wrap:anywhere }
+  .pf-rpt-preview .pf-rpt-cell-label { display:none }
+}
+@media screen and (max-width:600px) {
+  /* Labeled rows preserve every cell at readable size. Its native column
+     header stays in the accessibility tree; the visual repeat is decorative. */
+  .pf-rpt-preview .pf-rpt-labeled-table { display:block;position:relative }
+  .pf-rpt-preview .pf-rpt-labeled-table caption { display:block }
+  .pf-rpt-preview .pf-rpt-labeled-table thead {
+    position:absolute;inline-size:1px;block-size:1px;overflow:hidden;
+    clip-path:inset(50%);white-space:nowrap
+  }
+  .pf-rpt-preview .pf-rpt-labeled-table tbody { display:block }
+  .pf-rpt-preview .pf-rpt-labeled-table tbody tr {
+    display:block;border:1px solid var(--paper-rule,var(--r-line));border-radius:4px;margin-bottom:.55rem
+  }
+  .pf-rpt-preview .pf-rpt-labeled-table tbody td {
+    display:block;padding:.38rem .52rem;line-height:1.43;text-align:start
+  }
+  .pf-rpt-preview .pf-rpt-labeled-table tbody td:last-child { border-bottom:0 }
+  .pf-rpt-preview .pf-rpt-cell-label {
+    display:block;color:var(--paper-soft,var(--r-soft));font:700 .78rem/1.3 system-ui,sans-serif;
+    margin-block-end:.1rem
+  }
+}
+
+.pf-rpt-scope:has(input[type=checkbox]){display:flex;align-items:center;gap:.4rem}

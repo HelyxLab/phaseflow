@@ -1,0 +1,177 @@
+{
+  "kind": "phaseflow_sanitized_public_comet_block_metas",
+  "provider": "https://26657.genesisl1.org",
+  "observations": [
+    {
+      "route": "/blockchain?minHeight=14129531&maxHeight=14129533",
+      "http": 200,
+      "end_to_end_seconds": 5.323027,
+      "body_bytes": 3854,
+      "headers": {
+        "date": "Tue, 01 Dec 2026 03:08:58 GMT",
+        "access-control-allow-origin": "*"
+      }
+    },
+    {
+      "route": "/header?height=14129532",
+      "http": 200,
+      "end_to_end_seconds": 3.518091,
+      "body_bytes": 1078,
+      "headers": {
+        "date": "Tue, 01 Dec 2026 03:09:04 GMT",
+        "access-control-allow-origin": "*"
+      }
+    },
+    {
+      "route": "/block?height=14129531",
+      "http": 200,
+      "end_to_end_seconds": 3.907722,
+      "body_bytes": 11249,
+      "headers": {
+        "date": "Tue, 01 Dec 2026 03:09:10 GMT",
+        "access-control-allow-origin": "*"
+      }
+    },
+    {
+      "route": "/header?height=14129533",
+      "http": 200,
+      "end_to_end_seconds": 2.861543,
+      "body_bytes": 1078,
+      "headers": {
+        "date": "Tue, 01 Dec 2026 03:09:15 GMT",
+        "access-control-allow-origin": "*"
+      }
+    }
+  ],
+  "blockchain": {
+    "last_height": "14130042",
+    "block_metas": [
+      {
+        "block_id": {
+          "hash": "BF9CBFDBBBDDDF95AE1963ACB0740D2B770565970502A49C2B56F77F17A8A17B",
+          "parts": {
+            "total": 1,
+            "hash": "5EA2490D59CEC4B0BBAD57584FC54C2044A3D5C97EBAA3DD5C67212E10170E7C"
+          }
+        },
+        "block_size": "4946",
+        "header": {
+          "version": {
+            "block": "11"
+          },
+          "chain_id": "genesis_29-2",
+          "height": "14129533",
+          "time": "2026-12-01T01:06:18.504379393Z",
+          "last_block_id": {
+            "hash": "8151D5ED9529514D42549D4A316EF56C8E20EDAB748BECCD496469056F1CA91B",
+            "parts": {
+              "total": 1,
+              "hash": "58559C84470F8D03C80ADBD361A3A980A5624ECE6BE46E0C208E670802E6EEFD"
+            }
+          },
+          "last_commit_hash": "72772298525A597EA9AD53E950521B861029031CCA019B52F5BBB5B2A5778CFC",
+          "data_hash": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+          "validators_hash": "955CDBCBAF0C25FB76A36A401CEE9474E113E980365D471C139CD2F575BF1295",
+          "next_validators_hash": "955CDBCBAF0C25FB76A36A401CEE9474E113E980365D471C139CD2F575BF1295",
+          "consensus_hash": "3AB4B0648EC46497FE810009B6AB29A5E18983B0A615BE174305F94968486602",
+          "app_hash": "C49829D16767151DE364AC4326AA417B84B6079A0E7B97325B539A16C3303484",
+          "last_results_hash": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+          "evidence_hash": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+          "proposer_address": "CC1A28D63FABE303B2D462A75993BD84E2323EBE"
+        },
+        "num_txs": "0"
+      },
+      {
+        "block_id": {
+          "hash": "8151D5ED9529514D42549D4A316EF56C8E20EDAB748BECCD496469056F1CA91B",
+          "parts": {
+            "total": 1,
+            "hash": "58559C84470F8D03C80ADBD361A3A980A5624ECE6BE46E0C208E670802E6EEFD"
+          }
+        },
+        "block_size": "4946",
+        "header": {
+          "version": {
+            "block": "11"
+          },
+          "chain_id": "genesis_29-2",
+          "height": "14129532",
+          "time": "2026-12-01T01:06:03.778029713Z",
+          "last_block_id": {
+            "hash": "8DCBDF1F73F16BFE49DE204C060368F81675138532787AFD9328E495EE380012",
+            "parts": {
+              "total": 1,
+              "hash": "82F5EB06473D50F5A40EAE488BE7CE7CDC115C121C15C28AF694C168F357AAAB"
+            }
+          },
+          "last_commit_hash": "1244036981B287F298048E28804D11FAC3B5EDF0C9548C4668B05A5FC7B00128",
+          "data_hash": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+          "validators_hash": "955CDBCBAF0C25FB76A36A401CEE9474E113E980365D471C139CD2F575BF1295",
+          "next_validators_hash": "955CDBCBAF0C25FB76A36A401CEE9474E113E980365D471C139CD2F575BF1295",
+          "consensus_hash": "3AB4B0648EC46497FE810009B6AB29A5E18983B0A615BE174305F94968486602",
+          "app_hash": "F39EFE6AB20163F23821009510C499EB53B56C61B2B71D1FCA965D39E5AD41D0",
+          "last_results_hash": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+          "evidence_hash": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+          "proposer_address": "A23C715A01339D355CD98FD41171413B48F0EFEA"
+        },
+        "num_txs": "0"
+      },
+      {
+        "block_id": {
+          "hash": "8DCBDF1F73F16BFE49DE204C060368F81675138532787AFD9328E495EE380012",
+          "parts": {
+            "total": 1,
+            "hash": "82F5EB06473D50F5A40EAE488BE7CE7CDC115C121C15C28AF694C168F357AAAB"
+          }
+        },
+        "block_size": "4945",
+        "header": {
+          "version": {
+            "block": "11"
+          },
+          "chain_id": "genesis_29-2",
+          "height": "14129531",
+          "time": "2026-12-01T01:05:48.909883672Z",
+          "last_block_id": {
+            "hash": "31005763D07EDCF84089102DF7978DC5C2BA7141338941EA3C389254BDB8EDDD",
+            "parts": {
+              "total": 1,
+              "hash": "02DC1D04CAAEF2B549657F2D1CA94B115FBF69A8E7EE828880650BFE9B84204B"
+            }
+          },
+          "last_commit_hash": "84092FFF54AE7D12A2930B068B9FDFC98D06BF6A1B89DEA1E340D0991A071296",
+          "data_hash": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+          "validators_hash": "955CDBCBAF0C25FB76A36A401CEE9474E113E980365D471C139CD2F575BF1295",
+          "next_validators_hash": "955CDBCBAF0C25FB76A36A401CEE9474E113E980365D471C139CD2F575BF1295",
+          "consensus_hash": "3AB4B0648EC46497FE810009B6AB29A5E18983B0A615BE174305F94968486602",
+          "app_hash": "74D40A872C35EFF63E278BB923B2027D7BE9BAB28EF6EAB9DB56585FCE7AAC64",
+          "last_results_hash": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+          "evidence_hash": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+          "proposer_address": "41945F7166D3CC1BD056B0086B1220737058AA9F"
+        },
+        "num_txs": "0"
+      }
+    ]
+  },
+  "checks": {
+    "exact_header_heights": [
+      "14129532",
+      "14129533"
+    ],
+    "exact_block_height": "14129531",
+    "full_parent_id_links": true,
+    "adjacent_timestamp_intervals": [
+      {
+        "from": "14129531",
+        "to": "14129532",
+        "nanoseconds": "14868146041"
+      },
+      {
+        "from": "14129532",
+        "to": "14129533",
+        "nanoseconds": "14726349680"
+      }
+    ],
+    "signatures_verified": false
+  }
+}

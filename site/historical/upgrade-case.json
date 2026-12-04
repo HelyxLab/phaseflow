@@ -1,0 +1,1095 @@
+{
+  "schema": "helyx.phaseflow.sanitized-upgrade.v1",
+  "provider": "genesis",
+  "capturedDate": "2026-12-01",
+  "overview": {
+    "jsonrpc": "2.0",
+    "id": -1,
+    "result": {
+      "last_height": "14132586",
+      "block_metas": [
+        {
+          "block_id": {
+            "hash": "274F8D1F1F89AF6919B8C2848382B3EB0CFE3661408C3902EAAECA41D0DB88CF",
+            "parts": {
+              "total": 1,
+              "hash": "AC175446D9DA04BEBEB5B351C92B2B7E186DC401050C75E7D3F1A7FEC14F766C"
+            }
+          },
+          "block_size": "3702",
+          "header": {
+            "version": {
+              "block": "11"
+            },
+            "chain_id": "genesis_29-2",
+            "height": "14122002",
+            "time": "2026-11-29T18:40:32.833612774Z",
+            "last_block_id": {
+              "hash": "9E6DD0BE2A560AE165D608861FDC3D9BD80F33B9D7CB0CBF5B777D2194267878",
+              "parts": {
+                "total": 1,
+                "hash": "EC4CD3A447BD271E7F80BB73E8C8CF72569F4D744BA032A687E77DD61F984A30"
+              }
+            },
+            "last_commit_hash": "9402F3A44E552765FF9256FA33DB3BFBED9E270DD8C5EEB232DBAF06E84DA656",
+            "data_hash": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+            "validators_hash": "B1E45D5A6B5A6156547F79D427D5EEEDE4F3230DBBEDC74830E4E0FCD4C9369E",
+            "next_validators_hash": "B1E45D5A6B5A6156547F79D427D5EEEDE4F3230DBBEDC74830E4E0FCD4C9369E",
+            "consensus_hash": "3AB4B0648EC46497FE810009B6AB29A5E18983B0A615BE174305F94968486602",
+            "app_hash": "317DCF08250EE20F70EC81857D9C3EC00FD4FD8DDFE9EC3A65A372FAC642AB36",
+            "last_results_hash": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+            "evidence_hash": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+            "proposer_address": "A8C3EBB79CA56D69105C2D2604B1296A2219EADC"
+          },
+          "num_txs": "0"
+        },
+        {
+          "block_id": {
+            "hash": "9E6DD0BE2A560AE165D608861FDC3D9BD80F33B9D7CB0CBF5B777D2194267878",
+            "parts": {
+              "total": 1,
+              "hash": "EC4CD3A447BD271E7F80BB73E8C8CF72569F4D744BA032A687E77DD61F984A30"
+            }
+          },
+          "block_size": "4056",
+          "header": {
+            "version": {
+              "block": "11"
+            },
+            "chain_id": "genesis_29-2",
+            "height": "14122001",
+            "time": "2026-11-29T18:33:22.432880889Z",
+            "last_block_id": {
+              "hash": "05AFA615ECCA55CA32577BB28995590199CB6338A9C9391BB78D732D71891B45",
+              "parts": {
+                "total": 1,
+                "hash": "ED87A7E7A62812151C18F92DA70B54BF0A3BD4E76C5DD61D24C82348716789DA"
+              }
+            },
+            "last_commit_hash": "712EBA41F9039B5EADE3161F0E2C63CFA1BE60658C21E0D38A406477C2EEA4F7",
+            "data_hash": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+            "validators_hash": "B1E45D5A6B5A6156547F79D427D5EEEDE4F3230DBBEDC74830E4E0FCD4C9369E",
+            "next_validators_hash": "B1E45D5A6B5A6156547F79D427D5EEEDE4F3230DBBEDC74830E4E0FCD4C9369E",
+            "consensus_hash": "3AB4B0648EC46497FE810009B6AB29A5E18983B0A615BE174305F94968486602",
+            "app_hash": "D313A031076E7BA70241FE08B2529E0657A3D1BABCC830B7EDB4D174B0A24A53",
+            "last_results_hash": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+            "evidence_hash": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+            "proposer_address": "A8C3EBB79CA56D69105C2D2604B1296A2219EADC"
+          },
+          "num_txs": "0"
+        },
+        {
+          "block_id": {
+            "hash": "05AFA615ECCA55CA32577BB28995590199CB6338A9C9391BB78D732D71891B45",
+            "parts": {
+              "total": 1,
+              "hash": "ED87A7E7A62812151C18F92DA70B54BF0A3BD4E76C5DD61D24C82348716789DA"
+            }
+          },
+          "block_size": "4946",
+          "header": {
+            "version": {
+              "block": "11"
+            },
+            "chain_id": "genesis_29-2",
+            "height": "14122000",
+            "time": "2026-11-29T18:33:07.582718472Z",
+            "last_block_id": {
+              "hash": "E2EFEF3AD4F03BD33C2F31BAF27E7FA2F6D037AAA9953652709777D1490546C4",
+              "parts": {
+                "total": 1,
+                "hash": "E89862F82F3CE6E91AF76C239C61F794FD4FAA4A824B2E82238EFC30B42C83EC"
+              }
+            },
+            "last_commit_hash": "0F31767B2AAC403636BA1246B33DAADA30F27C41C91A438296F834D8E0822985",
+            "data_hash": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+            "validators_hash": "B1E45D5A6B5A6156547F79D427D5EEEDE4F3230DBBEDC74830E4E0FCD4C9369E",
+            "next_validators_hash": "B1E45D5A6B5A6156547F79D427D5EEEDE4F3230DBBEDC74830E4E0FCD4C9369E",
+            "consensus_hash": "3AB4B0648EC46497FE810009B6AB29A5E18983B0A615BE174305F94968486602",
+            "app_hash": "E978B33ED6897C63B40FF37A790D4BE73CD51907D959D193AE311D16EC27DA7F",
+            "last_results_hash": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+            "evidence_hash": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+            "proposer_address": "8B2EA27845762FFB4FE93741045D963D913D0130"
+          },
+          "num_txs": "0"
+        },
+        {
+          "block_id": {
+            "hash": "E2EFEF3AD4F03BD33C2F31BAF27E7FA2F6D037AAA9953652709777D1490546C4",
+            "parts": {
+              "total": 1,
+              "hash": "E89862F82F3CE6E91AF76C239C61F794FD4FAA4A824B2E82238EFC30B42C83EC"
+            }
+          },
+          "block_size": "4946",
+          "header": {
+            "version": {
+              "block": "11"
+            },
+            "chain_id": "genesis_29-2",
+            "height": "14121999",
+            "time": "2026-11-29T18:32:52.812031317Z",
+            "last_block_id": {
+              "hash": "71D9D1F5936E5687508691E972B93F7511FAE7598E283363596BDCBA971C3FF7",
+              "parts": {
+                "total": 1,
+                "hash": "6DB68F93668FE4C909B5FB6101BC89555CA56783ADE318731F257B291AB93FFF"
+              }
+            },
+            "last_commit_hash": "6D12A9B7A34532C748079B8A5163F49B16991BDFDAF84928DFFC141FBBD660A3",
+            "data_hash": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+            "validators_hash": "B1E45D5A6B5A6156547F79D427D5EEEDE4F3230DBBEDC74830E4E0FCD4C9369E",
+            "next_validators_hash": "B1E45D5A6B5A6156547F79D427D5EEEDE4F3230DBBEDC74830E4E0FCD4C9369E",
+            "consensus_hash": "3AB4B0648EC46497FE810009B6AB29A5E18983B0A615BE174305F94968486602",
+            "app_hash": "11130DF85DC060AB2C3CD705EEA9BB4E6FA6CDB6A00D698205C9479AECA89906",
+            "last_results_hash": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+            "evidence_hash": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+            "proposer_address": "A6B0ACDD76DA846585B73FFB01C1A211B094C668"
+          },
+          "num_txs": "0"
+        },
+        {
+          "block_id": {
+            "hash": "71D9D1F5936E5687508691E972B93F7511FAE7598E283363596BDCBA971C3FF7",
+            "parts": {
+              "total": 1,
+              "hash": "6DB68F93668FE4C909B5FB6101BC89555CA56783ADE318731F257B291AB93FFF"
+            }
+          },
+          "block_size": "4943",
+          "header": {
+            "version": {
+              "block": "11"
+            },
+            "chain_id": "genesis_29-2",
+            "height": "14121998",
+            "time": "2026-11-29T18:32:46.912357439Z",
+            "last_block_id": {
+              "hash": "055FF34CEFDA4E3447A49BB82FED6BFD77DA6AB439CC5159D86E27BCF20D1AA7",
+              "parts": {
+                "total": 1,
+                "hash": "22E027B1ABE442D0B69BA017DD204EADA1848BD4B8614E401AB910B6E4B77E53"
+              }
+            },
+            "last_commit_hash": "C73A51FAE1CD0F6F1AF6E6FB1918C2BA96B58E7A9A6C434862A379B374D81F39",
+            "data_hash": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+            "validators_hash": "B1E45D5A6B5A6156547F79D427D5EEEDE4F3230DBBEDC74830E4E0FCD4C9369E",
+            "next_validators_hash": "B1E45D5A6B5A6156547F79D427D5EEEDE4F3230DBBEDC74830E4E0FCD4C9369E",
+            "consensus_hash": "3AB4B0648EC46497FE810009B6AB29A5E18983B0A615BE174305F94968486602",
+            "app_hash": "F3F561242617BB5A76EC5C5B4DF4F565F08D314F8557A6B24B83FE04E0AD1FE6",
+            "last_results_hash": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+            "evidence_hash": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+            "proposer_address": "CC1A28D63FABE303B2D462A75993BD84E2323EBE"
+          },
+          "num_txs": "0"
+        }
+      ]
+    }
+  },
+  "records": [
+    {
+      "height": "14121999",
+      "round": "0",
+      "canonical": true,
+      "blockID": {
+        "hash": "E2EFEF3AD4F03BD33C2F31BAF27E7FA2F6D037AAA9953652709777D1490546C4",
+        "parts": {
+          "total": 1,
+          "hash": "E89862F82F3CE6E91AF76C239C61F794FD4FAA4A824B2E82238EFC30B42C83EC"
+        }
+      },
+      "total": "25835405",
+      "threshold": "17223604",
+      "rows": [
+        {
+          "address": "8070C4C2806E8B1DE771C8AE1DC491862E6FD026",
+          "power": "2861361",
+          "kind": "block"
+        },
+        {
+          "address": "8B2EA27845762FFB4FE93741045D963D913D0130",
+          "power": "2199845",
+          "kind": "block"
+        },
+        {
+          "address": "4CA8DDA48CA2FF5208C52CCED203344232E3B31E",
+          "power": "1417838",
+          "kind": "block"
+        },
+        {
+          "address": "A6B0ACDD76DA846585B73FFB01C1A211B094C668",
+          "power": "1207747",
+          "kind": "block"
+        },
+        {
+          "address": "E934A78D88A2B52F50ED63EAFDC3CDF11969F870",
+          "power": "1077191",
+          "kind": "block"
+        },
+        {
+          "address": "8C6DE069BE7784DFC5BEA49768050AFADB6A3DFF",
+          "power": "815952",
+          "kind": "block"
+        },
+        {
+          "address": "C47B16F39653CA8F6ADA2DC4304F344C3A54C2CE",
+          "power": "806756",
+          "kind": "block"
+        },
+        {
+          "address": "DC0FBCFEF2786CD618114FA42F214FD739DC795A",
+          "power": "784308",
+          "kind": "block"
+        },
+        {
+          "address": "369BEE8C26C1509D5139776E45062BAD31FB1813",
+          "power": "761560",
+          "kind": "block"
+        },
+        {
+          "address": "A10377191AA60C4C9EDFAB48C1BDF32CE3BC8B23",
+          "power": "753387",
+          "kind": "block"
+        },
+        {
+          "address": "6DA26AD620FF922EEEED9BEEB4D4ADF782E7EBE3",
+          "power": "719458",
+          "kind": "block"
+        },
+        {
+          "address": "88396ABE9030AEBB474548C7645A4944EEFBCDE5",
+          "power": "716775",
+          "kind": "block"
+        },
+        {
+          "address": "63E8155FABF51C2F3E0E55D51650E4C593101B93",
+          "power": "687835",
+          "kind": "block"
+        },
+        {
+          "address": "8196E432B3D0BA9E6FD6B67EAD51FBD3E22594B7",
+          "power": "681135",
+          "kind": "block"
+        },
+        {
+          "address": "FEF3C73BFFC8CEFDDF2028C9FE8FAD2B7C66CD99",
+          "power": "675953",
+          "kind": "block"
+        },
+        {
+          "address": "92C0AA79B9A6E9F2D6472F6F1F7EE470A5EF5135",
+          "power": "675292",
+          "kind": "block"
+        },
+        {
+          "address": "F8173542B77682000AE23238B3752424100CCD50",
+          "power": "666445",
+          "kind": "block"
+        },
+        {
+          "address": "74BA234CB8C1FBE8E5BEDD7F57BCF4F923E4A1AA",
+          "power": "656585",
+          "kind": "block"
+        },
+        {
+          "address": "6F1D15F91144BBB638C48CC76A2702F7960A1CA4",
+          "power": "619177",
+          "kind": "block"
+        },
+        {
+          "address": "CC1A28D63FABE303B2D462A75993BD84E2323EBE",
+          "power": "597209",
+          "kind": "block"
+        },
+        {
+          "address": "49F850E7BCDE01A89D8A8334655EDDE576E1371B",
+          "power": "579895",
+          "kind": "block"
+        },
+        {
+          "address": "BBC105B7AEB2106151C234EF578626E788B9F8C8",
+          "power": "567213",
+          "kind": "block"
+        },
+        {
+          "address": "4107361296537B918105BE7E0D5DF4BFE10C85FC",
+          "power": "548151",
+          "kind": "block"
+        },
+        {
+          "address": "A8C3EBB79CA56D69105C2D2604B1296A2219EADC",
+          "power": "531822",
+          "kind": "block"
+        },
+        {
+          "address": "2F4B8A97CFB5ECA3A95DA290DF5F8141F672663A",
+          "power": "521758",
+          "kind": "block"
+        },
+        {
+          "address": "643D04638D4F559E9A08D58BDF41DA62F2D4FBE1",
+          "power": "424733",
+          "kind": "block"
+        },
+        {
+          "address": "41945F7166D3CC1BD056B0086B1220737058AA9F",
+          "power": "387605",
+          "kind": "block"
+        },
+        {
+          "address": "A23C715A01339D355CD98FD41171413B48F0EFEA",
+          "power": "350190",
+          "kind": "block"
+        },
+        {
+          "address": "3E5C6E68DEF5F7CE9B1446ED6ADFA4411E78FCC1",
+          "power": "349137",
+          "kind": "block"
+        },
+        {
+          "address": "22B7A3C0539290320E8E6DFE803B4424E53C7157",
+          "power": "347615",
+          "kind": "block"
+        },
+        {
+          "address": "161CF49F9439710DFD302D68882BD15A3EC163ED",
+          "power": "346564",
+          "kind": "block"
+        },
+        {
+          "address": "D569BC329CDF470EC7C49B54AB065987A948EA5B",
+          "power": "345042",
+          "kind": "block"
+        },
+        {
+          "address": "A4AD0D1F019953A5DC0D9E523E8D6D2F23339DD0",
+          "power": "343521",
+          "kind": "block"
+        },
+        {
+          "address": "9757ED534330BA52C071ED3E8A37F6639EBA518B",
+          "power": "166113",
+          "kind": "block"
+        },
+        {
+          "address": "7A2AED2594FD7F91E4404B32B722FDC98C25353F",
+          "power": "134145",
+          "kind": "block"
+        },
+        {
+          "address": "ECD242D5B08A0E96A7CDA9388230D512E4DC9586",
+          "power": "128399",
+          "kind": "block"
+        },
+        {
+          "address": "850F3561F296683B2A6634584D143A20B24E998A",
+          "power": "100499",
+          "kind": "block"
+        },
+        {
+          "address": "BFFF39730CC76D31DEEFA45E4BA193FD57793EC7",
+          "power": "86261",
+          "kind": "block"
+        },
+        {
+          "address": "AF5CA76AB948F23E71E61976E3107C108DF0672F",
+          "power": "74444",
+          "kind": "block"
+        },
+        {
+          "address": "705249769E5BCCA4A9B78CECB31C8678931927C3",
+          "power": "52392",
+          "kind": "block"
+        },
+        {
+          "address": "CA857FBC23C83185CC0A77929EC82389C8664EC2",
+          "power": "38095",
+          "kind": "block"
+        },
+        {
+          "address": "FC7E88364F473A0F879B5DCA5CE186473B749CD4",
+          "power": "30002",
+          "kind": "block"
+        }
+      ]
+    },
+    {
+      "height": "14122000",
+      "round": "0",
+      "canonical": true,
+      "blockID": {
+        "hash": "05AFA615ECCA55CA32577BB28995590199CB6338A9C9391BB78D732D71891B45",
+        "parts": {
+          "total": 1,
+          "hash": "ED87A7E7A62812151C18F92DA70B54BF0A3BD4E76C5DD61D24C82348716789DA"
+        }
+      },
+      "total": "25835405",
+      "threshold": "17223604",
+      "rows": [
+        {
+          "address": "8070C4C2806E8B1DE771C8AE1DC491862E6FD026",
+          "power": "2861361",
+          "kind": "block"
+        },
+        {
+          "address": "8B2EA27845762FFB4FE93741045D963D913D0130",
+          "power": "2199845",
+          "kind": "block"
+        },
+        {
+          "address": "4CA8DDA48CA2FF5208C52CCED203344232E3B31E",
+          "power": "1417838",
+          "kind": "absent"
+        },
+        {
+          "address": "A6B0ACDD76DA846585B73FFB01C1A211B094C668",
+          "power": "1207747",
+          "kind": "block"
+        },
+        {
+          "address": "E934A78D88A2B52F50ED63EAFDC3CDF11969F870",
+          "power": "1077191",
+          "kind": "block"
+        },
+        {
+          "address": "8C6DE069BE7784DFC5BEA49768050AFADB6A3DFF",
+          "power": "815952",
+          "kind": "absent"
+        },
+        {
+          "address": "C47B16F39653CA8F6ADA2DC4304F344C3A54C2CE",
+          "power": "806756",
+          "kind": "absent"
+        },
+        {
+          "address": "DC0FBCFEF2786CD618114FA42F214FD739DC795A",
+          "power": "784308",
+          "kind": "block"
+        },
+        {
+          "address": "369BEE8C26C1509D5139776E45062BAD31FB1813",
+          "power": "761560",
+          "kind": "absent"
+        },
+        {
+          "address": "A10377191AA60C4C9EDFAB48C1BDF32CE3BC8B23",
+          "power": "753387",
+          "kind": "absent"
+        },
+        {
+          "address": "6DA26AD620FF922EEEED9BEEB4D4ADF782E7EBE3",
+          "power": "719458",
+          "kind": "absent"
+        },
+        {
+          "address": "88396ABE9030AEBB474548C7645A4944EEFBCDE5",
+          "power": "716775",
+          "kind": "block"
+        },
+        {
+          "address": "63E8155FABF51C2F3E0E55D51650E4C593101B93",
+          "power": "687835",
+          "kind": "block"
+        },
+        {
+          "address": "8196E432B3D0BA9E6FD6B67EAD51FBD3E22594B7",
+          "power": "681135",
+          "kind": "block"
+        },
+        {
+          "address": "FEF3C73BFFC8CEFDDF2028C9FE8FAD2B7C66CD99",
+          "power": "675953",
+          "kind": "block"
+        },
+        {
+          "address": "92C0AA79B9A6E9F2D6472F6F1F7EE470A5EF5135",
+          "power": "675292",
+          "kind": "block"
+        },
+        {
+          "address": "F8173542B77682000AE23238B3752424100CCD50",
+          "power": "666445",
+          "kind": "block"
+        },
+        {
+          "address": "74BA234CB8C1FBE8E5BEDD7F57BCF4F923E4A1AA",
+          "power": "656585",
+          "kind": "absent"
+        },
+        {
+          "address": "6F1D15F91144BBB638C48CC76A2702F7960A1CA4",
+          "power": "619177",
+          "kind": "block"
+        },
+        {
+          "address": "CC1A28D63FABE303B2D462A75993BD84E2323EBE",
+          "power": "597209",
+          "kind": "absent"
+        },
+        {
+          "address": "49F850E7BCDE01A89D8A8334655EDDE576E1371B",
+          "power": "579895",
+          "kind": "block"
+        },
+        {
+          "address": "BBC105B7AEB2106151C234EF578626E788B9F8C8",
+          "power": "567213",
+          "kind": "block"
+        },
+        {
+          "address": "4107361296537B918105BE7E0D5DF4BFE10C85FC",
+          "power": "548151",
+          "kind": "block"
+        },
+        {
+          "address": "A8C3EBB79CA56D69105C2D2604B1296A2219EADC",
+          "power": "531822",
+          "kind": "block"
+        },
+        {
+          "address": "2F4B8A97CFB5ECA3A95DA290DF5F8141F672663A",
+          "power": "521758",
+          "kind": "block"
+        },
+        {
+          "address": "643D04638D4F559E9A08D58BDF41DA62F2D4FBE1",
+          "power": "424733",
+          "kind": "block"
+        },
+        {
+          "address": "41945F7166D3CC1BD056B0086B1220737058AA9F",
+          "power": "387605",
+          "kind": "absent"
+        },
+        {
+          "address": "A23C715A01339D355CD98FD41171413B48F0EFEA",
+          "power": "350190",
+          "kind": "block"
+        },
+        {
+          "address": "3E5C6E68DEF5F7CE9B1446ED6ADFA4411E78FCC1",
+          "power": "349137",
+          "kind": "block"
+        },
+        {
+          "address": "22B7A3C0539290320E8E6DFE803B4424E53C7157",
+          "power": "347615",
+          "kind": "block"
+        },
+        {
+          "address": "161CF49F9439710DFD302D68882BD15A3EC163ED",
+          "power": "346564",
+          "kind": "block"
+        },
+        {
+          "address": "D569BC329CDF470EC7C49B54AB065987A948EA5B",
+          "power": "345042",
+          "kind": "block"
+        },
+        {
+          "address": "A4AD0D1F019953A5DC0D9E523E8D6D2F23339DD0",
+          "power": "343521",
+          "kind": "block"
+        },
+        {
+          "address": "9757ED534330BA52C071ED3E8A37F6639EBA518B",
+          "power": "166113",
+          "kind": "block"
+        },
+        {
+          "address": "7A2AED2594FD7F91E4404B32B722FDC98C25353F",
+          "power": "134145",
+          "kind": "block"
+        },
+        {
+          "address": "ECD242D5B08A0E96A7CDA9388230D512E4DC9586",
+          "power": "128399",
+          "kind": "block"
+        },
+        {
+          "address": "850F3561F296683B2A6634584D143A20B24E998A",
+          "power": "100499",
+          "kind": "block"
+        },
+        {
+          "address": "BFFF39730CC76D31DEEFA45E4BA193FD57793EC7",
+          "power": "86261",
+          "kind": "block"
+        },
+        {
+          "address": "AF5CA76AB948F23E71E61976E3107C108DF0672F",
+          "power": "74444",
+          "kind": "block"
+        },
+        {
+          "address": "705249769E5BCCA4A9B78CECB31C8678931927C3",
+          "power": "52392",
+          "kind": "absent"
+        },
+        {
+          "address": "CA857FBC23C83185CC0A77929EC82389C8664EC2",
+          "power": "38095",
+          "kind": "block"
+        },
+        {
+          "address": "FC7E88364F473A0F879B5DCA5CE186473B749CD4",
+          "power": "30002",
+          "kind": "block"
+        }
+      ]
+    },
+    {
+      "height": "14122001",
+      "round": "1",
+      "canonical": true,
+      "blockID": {
+        "hash": "9E6DD0BE2A560AE165D608861FDC3D9BD80F33B9D7CB0CBF5B777D2194267878",
+        "parts": {
+          "total": 1,
+          "hash": "EC4CD3A447BD271E7F80BB73E8C8CF72569F4D744BA032A687E77DD61F984A30"
+        }
+      },
+      "total": "25835405",
+      "threshold": "17223604",
+      "rows": [
+        {
+          "address": "8070C4C2806E8B1DE771C8AE1DC491862E6FD026",
+          "power": "2861361",
+          "kind": "block"
+        },
+        {
+          "address": "8B2EA27845762FFB4FE93741045D963D913D0130",
+          "power": "2199845",
+          "kind": "block"
+        },
+        {
+          "address": "4CA8DDA48CA2FF5208C52CCED203344232E3B31E",
+          "power": "1417838",
+          "kind": "block"
+        },
+        {
+          "address": "A6B0ACDD76DA846585B73FFB01C1A211B094C668",
+          "power": "1207747",
+          "kind": "block"
+        },
+        {
+          "address": "E934A78D88A2B52F50ED63EAFDC3CDF11969F870",
+          "power": "1077191",
+          "kind": "block"
+        },
+        {
+          "address": "8C6DE069BE7784DFC5BEA49768050AFADB6A3DFF",
+          "power": "815952",
+          "kind": "block"
+        },
+        {
+          "address": "C47B16F39653CA8F6ADA2DC4304F344C3A54C2CE",
+          "power": "806756",
+          "kind": "absent"
+        },
+        {
+          "address": "DC0FBCFEF2786CD618114FA42F214FD739DC795A",
+          "power": "784308",
+          "kind": "block"
+        },
+        {
+          "address": "369BEE8C26C1509D5139776E45062BAD31FB1813",
+          "power": "761560",
+          "kind": "block"
+        },
+        {
+          "address": "A10377191AA60C4C9EDFAB48C1BDF32CE3BC8B23",
+          "power": "753387",
+          "kind": "absent"
+        },
+        {
+          "address": "6DA26AD620FF922EEEED9BEEB4D4ADF782E7EBE3",
+          "power": "719458",
+          "kind": "block"
+        },
+        {
+          "address": "88396ABE9030AEBB474548C7645A4944EEFBCDE5",
+          "power": "716775",
+          "kind": "block"
+        },
+        {
+          "address": "63E8155FABF51C2F3E0E55D51650E4C593101B93",
+          "power": "687835",
+          "kind": "absent"
+        },
+        {
+          "address": "8196E432B3D0BA9E6FD6B67EAD51FBD3E22594B7",
+          "power": "681135",
+          "kind": "block"
+        },
+        {
+          "address": "FEF3C73BFFC8CEFDDF2028C9FE8FAD2B7C66CD99",
+          "power": "675953",
+          "kind": "absent"
+        },
+        {
+          "address": "92C0AA79B9A6E9F2D6472F6F1F7EE470A5EF5135",
+          "power": "675292",
+          "kind": "absent"
+        },
+        {
+          "address": "F8173542B77682000AE23238B3752424100CCD50",
+          "power": "666445",
+          "kind": "block"
+        },
+        {
+          "address": "74BA234CB8C1FBE8E5BEDD7F57BCF4F923E4A1AA",
+          "power": "656585",
+          "kind": "nil"
+        },
+        {
+          "address": "6F1D15F91144BBB638C48CC76A2702F7960A1CA4",
+          "power": "619177",
+          "kind": "absent"
+        },
+        {
+          "address": "CC1A28D63FABE303B2D462A75993BD84E2323EBE",
+          "power": "597209",
+          "kind": "absent"
+        },
+        {
+          "address": "49F850E7BCDE01A89D8A8334655EDDE576E1371B",
+          "power": "579895",
+          "kind": "absent"
+        },
+        {
+          "address": "BBC105B7AEB2106151C234EF578626E788B9F8C8",
+          "power": "567213",
+          "kind": "block"
+        },
+        {
+          "address": "4107361296537B918105BE7E0D5DF4BFE10C85FC",
+          "power": "548151",
+          "kind": "absent"
+        },
+        {
+          "address": "A8C3EBB79CA56D69105C2D2604B1296A2219EADC",
+          "power": "531822",
+          "kind": "block"
+        },
+        {
+          "address": "2F4B8A97CFB5ECA3A95DA290DF5F8141F672663A",
+          "power": "521758",
+          "kind": "block"
+        },
+        {
+          "address": "643D04638D4F559E9A08D58BDF41DA62F2D4FBE1",
+          "power": "424733",
+          "kind": "nil"
+        },
+        {
+          "address": "41945F7166D3CC1BD056B0086B1220737058AA9F",
+          "power": "387605",
+          "kind": "block"
+        },
+        {
+          "address": "A23C715A01339D355CD98FD41171413B48F0EFEA",
+          "power": "350190",
+          "kind": "block"
+        },
+        {
+          "address": "3E5C6E68DEF5F7CE9B1446ED6ADFA4411E78FCC1",
+          "power": "349137",
+          "kind": "block"
+        },
+        {
+          "address": "22B7A3C0539290320E8E6DFE803B4424E53C7157",
+          "power": "347615",
+          "kind": "absent"
+        },
+        {
+          "address": "161CF49F9439710DFD302D68882BD15A3EC163ED",
+          "power": "346564",
+          "kind": "block"
+        },
+        {
+          "address": "D569BC329CDF470EC7C49B54AB065987A948EA5B",
+          "power": "345042",
+          "kind": "block"
+        },
+        {
+          "address": "A4AD0D1F019953A5DC0D9E523E8D6D2F23339DD0",
+          "power": "343521",
+          "kind": "absent"
+        },
+        {
+          "address": "9757ED534330BA52C071ED3E8A37F6639EBA518B",
+          "power": "166113",
+          "kind": "absent"
+        },
+        {
+          "address": "7A2AED2594FD7F91E4404B32B722FDC98C25353F",
+          "power": "134145",
+          "kind": "block"
+        },
+        {
+          "address": "ECD242D5B08A0E96A7CDA9388230D512E4DC9586",
+          "power": "128399",
+          "kind": "block"
+        },
+        {
+          "address": "850F3561F296683B2A6634584D143A20B24E998A",
+          "power": "100499",
+          "kind": "block"
+        },
+        {
+          "address": "BFFF39730CC76D31DEEFA45E4BA193FD57793EC7",
+          "power": "86261",
+          "kind": "block"
+        },
+        {
+          "address": "AF5CA76AB948F23E71E61976E3107C108DF0672F",
+          "power": "74444",
+          "kind": "block"
+        },
+        {
+          "address": "705249769E5BCCA4A9B78CECB31C8678931927C3",
+          "power": "52392",
+          "kind": "absent"
+        },
+        {
+          "address": "CA857FBC23C83185CC0A77929EC82389C8664EC2",
+          "power": "38095",
+          "kind": "absent"
+        },
+        {
+          "address": "FC7E88364F473A0F879B5DCA5CE186473B749CD4",
+          "power": "30002",
+          "kind": "nil"
+        }
+      ]
+    },
+    {
+      "height": "14122002",
+      "round": "0",
+      "canonical": true,
+      "blockID": {
+        "hash": "274F8D1F1F89AF6919B8C2848382B3EB0CFE3661408C3902EAAECA41D0DB88CF",
+        "parts": {
+          "total": 1,
+          "hash": "AC175446D9DA04BEBEB5B351C92B2B7E186DC401050C75E7D3F1A7FEC14F766C"
+        }
+      },
+      "total": "25835405",
+      "threshold": "17223604",
+      "rows": [
+        {
+          "address": "8070C4C2806E8B1DE771C8AE1DC491862E6FD026",
+          "power": "2861361",
+          "kind": "block"
+        },
+        {
+          "address": "8B2EA27845762FFB4FE93741045D963D913D0130",
+          "power": "2199845",
+          "kind": "block"
+        },
+        {
+          "address": "4CA8DDA48CA2FF5208C52CCED203344232E3B31E",
+          "power": "1417838",
+          "kind": "block"
+        },
+        {
+          "address": "A6B0ACDD76DA846585B73FFB01C1A211B094C668",
+          "power": "1207747",
+          "kind": "block"
+        },
+        {
+          "address": "E934A78D88A2B52F50ED63EAFDC3CDF11969F870",
+          "power": "1077191",
+          "kind": "block"
+        },
+        {
+          "address": "8C6DE069BE7784DFC5BEA49768050AFADB6A3DFF",
+          "power": "815952",
+          "kind": "block"
+        },
+        {
+          "address": "C47B16F39653CA8F6ADA2DC4304F344C3A54C2CE",
+          "power": "806756",
+          "kind": "absent"
+        },
+        {
+          "address": "DC0FBCFEF2786CD618114FA42F214FD739DC795A",
+          "power": "784308",
+          "kind": "block"
+        },
+        {
+          "address": "369BEE8C26C1509D5139776E45062BAD31FB1813",
+          "power": "761560",
+          "kind": "block"
+        },
+        {
+          "address": "A10377191AA60C4C9EDFAB48C1BDF32CE3BC8B23",
+          "power": "753387",
+          "kind": "nil"
+        },
+        {
+          "address": "6DA26AD620FF922EEEED9BEEB4D4ADF782E7EBE3",
+          "power": "719458",
+          "kind": "block"
+        },
+        {
+          "address": "88396ABE9030AEBB474548C7645A4944EEFBCDE5",
+          "power": "716775",
+          "kind": "block"
+        },
+        {
+          "address": "63E8155FABF51C2F3E0E55D51650E4C593101B93",
+          "power": "687835",
+          "kind": "absent"
+        },
+        {
+          "address": "8196E432B3D0BA9E6FD6B67EAD51FBD3E22594B7",
+          "power": "681135",
+          "kind": "block"
+        },
+        {
+          "address": "FEF3C73BFFC8CEFDDF2028C9FE8FAD2B7C66CD99",
+          "power": "675953",
+          "kind": "absent"
+        },
+        {
+          "address": "92C0AA79B9A6E9F2D6472F6F1F7EE470A5EF5135",
+          "power": "675292",
+          "kind": "absent"
+        },
+        {
+          "address": "F8173542B77682000AE23238B3752424100CCD50",
+          "power": "666445",
+          "kind": "block"
+        },
+        {
+          "address": "74BA234CB8C1FBE8E5BEDD7F57BCF4F923E4A1AA",
+          "power": "656585",
+          "kind": "block"
+        },
+        {
+          "address": "6F1D15F91144BBB638C48CC76A2702F7960A1CA4",
+          "power": "619177",
+          "kind": "block"
+        },
+        {
+          "address": "CC1A28D63FABE303B2D462A75993BD84E2323EBE",
+          "power": "597209",
+          "kind": "absent"
+        },
+        {
+          "address": "49F850E7BCDE01A89D8A8334655EDDE576E1371B",
+          "power": "579895",
+          "kind": "absent"
+        },
+        {
+          "address": "BBC105B7AEB2106151C234EF578626E788B9F8C8",
+          "power": "567213",
+          "kind": "block"
+        },
+        {
+          "address": "4107361296537B918105BE7E0D5DF4BFE10C85FC",
+          "power": "548151",
+          "kind": "absent"
+        },
+        {
+          "address": "A8C3EBB79CA56D69105C2D2604B1296A2219EADC",
+          "power": "531822",
+          "kind": "block"
+        },
+        {
+          "address": "2F4B8A97CFB5ECA3A95DA290DF5F8141F672663A",
+          "power": "521758",
+          "kind": "block"
+        },
+        {
+          "address": "643D04638D4F559E9A08D58BDF41DA62F2D4FBE1",
+          "power": "424733",
+          "kind": "block"
+        },
+        {
+          "address": "41945F7166D3CC1BD056B0086B1220737058AA9F",
+          "power": "387605",
+          "kind": "block"
+        },
+        {
+          "address": "A23C715A01339D355CD98FD41171413B48F0EFEA",
+          "power": "350190",
+          "kind": "block"
+        },
+        {
+          "address": "3E5C6E68DEF5F7CE9B1446ED6ADFA4411E78FCC1",
+          "power": "349137",
+          "kind": "block"
+        },
+        {
+          "address": "22B7A3C0539290320E8E6DFE803B4424E53C7157",
+          "power": "347615",
+          "kind": "absent"
+        },
+        {
+          "address": "161CF49F9439710DFD302D68882BD15A3EC163ED",
+          "power": "346564",
+          "kind": "block"
+        },
+        {
+          "address": "D569BC329CDF470EC7C49B54AB065987A948EA5B",
+          "power": "345042",
+          "kind": "block"
+        },
+        {
+          "address": "A4AD0D1F019953A5DC0D9E523E8D6D2F23339DD0",
+          "power": "343521",
+          "kind": "absent"
+        },
+        {
+          "address": "9757ED534330BA52C071ED3E8A37F6639EBA518B",
+          "power": "166113",
+          "kind": "absent"
+        },
+        {
+          "address": "7A2AED2594FD7F91E4404B32B722FDC98C25353F",
+          "power": "134145",
+          "kind": "block"
+        },
+        {
+          "address": "ECD242D5B08A0E96A7CDA9388230D512E4DC9586",
+          "power": "128399",
+          "kind": "block"
+        },
+        {
+          "address": "850F3561F296683B2A6634584D143A20B24E998A",
+          "power": "100499",
+          "kind": "block"
+        },
+        {
+          "address": "BFFF39730CC76D31DEEFA45E4BA193FD57793EC7",
+          "power": "86261",
+          "kind": "block"
+        },
+        {
+          "address": "AF5CA76AB948F23E71E61976E3107C108DF0672F",
+          "power": "74444",
+          "kind": "block"
+        },
+        {
+          "address": "705249769E5BCCA4A9B78CECB31C8678931927C3",
+          "power": "52392",
+          "kind": "absent"
+        },
+        {
+          "address": "CA857FBC23C83185CC0A77929EC82389C8664EC2",
+          "power": "38095",
+          "kind": "absent"
+        },
+        {
+          "address": "FC7E88364F473A0F879B5DCA5CE186473B749CD4",
+          "power": "30002",
+          "kind": "block"
+        }
+      ]
+    }
+  ]
+}
