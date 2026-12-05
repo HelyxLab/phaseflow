@@ -19,7 +19,7 @@ cc9254c4ec499c428589d36d750a20242c9394eab5296ddd21b9874cbedfc67f  ./site/app.mjs
 1577604621c30517acd78ee3a8b0b447130b6eeb568c2083b968860bc5a77880  ./site/entry.css
 70752efcab66c7aa1db803b6ee335b20c127454be731f52d1ff4edc5f0d55ce5  ./site/evidence-admission.mjs
 4670562c54ac1c4d8e8c696c3ee6c3c9a5a7cfd0baa3d6619152e141738d91df  ./site/guide/guide.css
-bd4b4d49be420cf099da543a6a9a2e1e4ed82d70f92da6e402faf1c00bbbfceb  ./site/guide/index.html
+c1df83d89a2dc54d994049a0ef19849b4057e93c6137809036fe02086d7bdb2c  ./site/guide/index.html
 1808f5508bced21ca13de9240482d16517d72fe0c215d30a850f474fc6da7d6e  ./site/guide/synthetic-session.json
 383b6e7d0e22042ba51d94315e91f4cbdf754fc1d5f3d0ac1663e7174ebe23b7  ./site/historical/archive-example.json
 3fd1eda9ee37ef0701948968854d4bf22b6350b1ac416bdad079f3d8db23667d  ./site/historical/assets/favicon.svg
@@ -37,7 +37,7 @@ f55b99e24629291a366a020fb651c8e426af4300a982ba0a12eb7395fc28ad7c  ./site/histori
 ad5f6686102187679f34742e6c29c5677604271b4d6fe4fdaa712bd6b5e47b6a  ./site/historical/history.css
 8a8ed20a2be15b83f6a8d1ed58295a6c5f3b82e948020fc410b1a8af974e68aa  ./site/historical/history.mjs
 27a8aca989ecd393893e1b30c8188b6950cfb78e128e98f45243ea6f48387709  ./site/historical/identity.mjs
-90b7b9aaf50c749b8644ce159710724a58915c17fd8ac16b32334fb7430731a2  ./site/historical/index.html
+e60ad673e12b428a271f8005a4f32a92e2e42800c442278fb3d4a4af35417f2b  ./site/historical/index.html
 26b52b37ba864ee68025b7fcee9b1e3d472225eb9d2740f480436aaeb06a96ac  ./site/historical/overview-ui.mjs
 0357c7614d15bdac23aabf1e732213bb69510d0c66dd7235bc56c51e50021280  ./site/historical/overview.mjs
 df95dad325d6c164f99c8973f9edd30a7c2be988adf5b66961993c62b3a0c91a  ./site/historical/participation-patterns.mjs
@@ -49,7 +49,7 @@ bf64d635e8f1b07676ffbcf31baf85bb903dae3bbb6f20272e48163880d330ba  ./site/histori
 c40c23861add90e656d214ecd3c984a02f2f556e08cd0455adfee7ee156f30ac  ./site/historical/upgrade-case.mjs
 cd254fd842310c994029d7e18f42ac39b2ee8f404a5881b309e8f49366e9ffec  ./site/historical/visual-080.css
 07ff77cff3a0e59ddba746f75db06502fa6872e4c4afa7c00621757ef109a14f  ./site/identity.mjs
-9fe5c10883375fba3f7c7a746eb721845b8df3fe416c83fcdcce596532b63e31  ./site/index.html
+c45528f70e3c68d2c56109253c60ac10bd88dc286c5cad39fa3975e4d530589f  ./site/index.html
 1a05e3f0dc40efb2f55b05c858d3724431dd795e23d4266134c86a722fcda578  ./site/intelligence.mjs
 911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad  ./site/licenses/Go-BSD-3-Clause.txt
 a5145dd7f5ad5a2b9c3e647ac3d538c4426199586d0bf8a2cc461e81751e29fb  ./site/live-core.mjs
