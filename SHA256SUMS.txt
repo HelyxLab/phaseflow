@@ -138,3 +138,4 @@ a966dbe2c2a7904be8c182a79068d502d76c3b374324d5953338951017b6fbd8  ./tests/visual
 11af6e40fcd83cdc80fe9006cd3598d0eb3770594283ecdfc582f094bb83be3b  ./tests/visual-090.test.mjs
 7a668a8931cfcf1676bbc148fc94ba4607cc1be98e8be40a08fdb5016e1554ba  ./tests/visual-story.test.mjs
 be9e975eca283f863d55b105a3a6e4fd54b2c20d7dba362a9b9e4e2dbbe5483e  ./tools/serve.py
+b2cb10b410c9ad734e2e6a4f75db7b04a5f4a790850ec20c3fba48d4bd294739  .github/FUNDING.yml
