@@ -1,6 +1,12 @@
-# Helyx Phaseflow
+<p align="center">
+  <img src="site/assets/mark.svg" width="96" alt="Phaseflow Convergence">
+</p>
 
-![Phaseflow Convergence mark](site/assets/mark.svg)
+<h1 align="center">HELYX / PHASEFLOW</h1>
+
+<p align="center">
+  <em>Observe. Understand. Diagnose.</em>
+</p>
 
 Phaseflow is a local-first consensus observatory for Genesis L1. Follow votes as
 they reach your browser, replay a recording, or investigate records for earlier
