@@ -2,7 +2,7 @@
 
 ## v1.0.0
 
-First public release candidate.
+First public release.
 
 - **Live.** Observe Genesis L1 votes, voting power and local receipt timing.
   Record a session and review a fixed copy while observation continues.

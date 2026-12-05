@@ -1,106 +1,40 @@
-# Phaseflow user guide
+# A guide to Phaseflow
 
-Start the local server with `python3 tools/serve.py` (`py -3 tools/serve.py`
-on Windows) and open <http://127.0.0.1:8804/>. The **Guide** in the header
-includes an offline walkthrough, a vote legend and a glossary.
+Start with the [web guide](https://phaseflow.helyxlab.workers.dev/guide/). It walks through a practice recording, explains the validator matrix and introduces consensus in plain language. The same guide is bundled with the app at `site/guide/` for offline use.
 
-## Read your first votes offline
+## Choose how to explore
 
-1. Open **Practice Replay with an offline sample** and choose **Open synthetic
-   recording**. It contains invented votes and opens without a public connection.
-2. Step or play, then inspect the **Validator matrix**. The left symbol is the
-   prevote, and the right symbol is the precommit. Select a validator to see both
-   votes and the full consensus address. Expand **Full BlockIDs and operator
-   metadata** to inspect exact identifiers.
-3. Try **Next event** in the floating player. The dock shares a position with
-   the inline player. On a small screen, choose **Expand** for more controls.
-4. For a practice capture, choose **Go Live**, then **Arm recording** and
-   **Load practice**. The 68 units of invented prevote power clear the required
-   67. The precommits stay below quorum. Choose **Review capture** or
-   **Save recording**.
-
-Quorum requires strictly more than two thirds of eligible voting power for
-one block in a phase. The matrix distinguishes a received NIL vote, which is a
-vote for no block, from a vote the observer did not receive. In **Validator
-Focus**, a validator name helps recognition and the consensus address identifies
-the evidence. Use **Return to validator** to return to the tile or filter.
-
-## Follow a recorded Historical case
-
-Choose **Historical**, then **Open Genesis L1 activity study**. Open **Compact
-metadata for both study windows**, and follow the links to the timeline or
-heatmap. A header can support an interval when it links to its parent. The
-heatmap needs a matched commit and validator set from the same height.
-
-| Heatmap | Meaning |
+| Mode | What you can do |
 | --- | --- |
-| B | The reported precommit signed the block |
-| N | The reported precommit voted NIL |
-| A | The reported commit has an absent flag |
-| ? | Evidence unavailable |
-| – | The validator is outside the matched set at that height |
+| [Live](https://phaseflow.helyxlab.workers.dev/#live-controls) | Connect to a public RPC, observe votes and record a session. |
+| [Replay](https://phaseflow.helyxlab.workers.dev/#replay-controls) | Open a recording offline, play, pause, change speed, seek or step through the events. |
+| [Historical](https://phaseflow.helyxlab.workers.dev/historical/) | Explore recorded cases or investigate stored block and commit records. |
 
-A linked interval belongs to the later block. It needs adjacent headers with
-matching complete parent identifiers and measures the difference between
-their reported timestamps. Transaction counts include all transaction types.
-An absent flag describes the reported commit entry. Validator uptime and
-earlier-round votes remain unknown from that entry.
+In the validator matrix, the left symbol is the prevote and the right is the precommit. A NIL vote means a vote for no block; a dot means no vote was received in the displayed phase with the available coverage. See the [full symbol legend](https://phaseflow.helyxlab.workers.dev/guide/#patterns).
 
-## Investigate your own question
+## Historical investigation
 
-**Live and Replay.** Choose **Connect** to observe the public source, or
-**Record Live** to connect and capture. Choose **Review capture** to replay a
-fixed copy, including while recording continues. **Go Live** returns to the
-current app state without opening a new connection. The timeline uses local
-receipt time. Look for gaps or changes of source before comparing timings.
+- **Overview:** Genesis L1 public provider only. Up to 20 contiguous heights, or four sampled windows of three heights for wider ranges. Up to two requests per click; use Continue overview for the remaining windows. A sample is not a complete scan.
+- **Exact investigation:** up to three adjacent blocks, or up to nine consecutive heights in progressive mode (one height per click, at most three requests).
+- **UTC search:** one status read and up to eight header reads per click. A wide search may return a bracket rather than an exact height.
+- **Archive:** LiveRaveN direct browser reads were restricted by CORS during validation. Use the bundled archive sample or a compatible local historical RPC file when direct access is unavailable.
 
-Recordings with round proposer context use the v1 Replay format and require
-Phaseflow v1.0.0 or another reader that supports that context. Some earlier v1
-readers reject those recordings.
+Stored commits cannot reconstruct earlier-round votes or vote arrival times. An absent flag does not establish that a validator was offline. See [evidence states](https://phaseflow.helyxlab.workers.dev/guide/#quality) before interpreting a finding.
 
-**Historical.** Start from known heights, **Read overview**, or **Find a block
-by UTC time**. The overview returns compact header metadata, and a time search
-can return a bracket. Use **Read public records** to check up to three adjacent
-blocks, or use **Progressive exact investigation** to check up to nine consecutive
-heights one per click. If the provider restricts browser access, use the bundled
-archive sample or open a compatible local historical RPC file. Compare windows
-using their matched and measured counts. A matched commit uses the reported
-validator set from that height. A validator commitment match means the
-calculated digest agrees with a reported header. Independent chain trust and
-signature verification require separate evidence. Inconsistent or unavailable
-records limit what the comparison can support.
+## Share what you find
 
-Panels marked **Reading snapshot** hold their values while open. Refresh to
-read newer evidence. The validator matrix can retain the previous set while it
-waits for the next one. Check its displayed height when inspecting power. If
-you run a local simulation, refresh its validator choices after changing position.
-The simulation calculates a hypothetical quorum result.
+Choose the report that suits your reader:
 
-## Choose a report
+- **Investigation Brief:** the main finding, scope and limits.
+- **Full Investigation Report:** findings, methods and a technical appendix with exact evidence.
+- **Visual Story:** an illustrated explanation for readers without technical knowledge.
 
-- **Investigation Brief** gives the main observation, scope and limits in about
-  one minute.
-- **Full Investigation Report** explains the findings, their interpretation,
-  supporting evidence and methodology. The technical appendix keeps individual
-  records, exact denominators and complete identifiers.
-- **Visual Story** uses diagrams and plain-language explanations throughout,
-  with linked timestamps and reported commits in Historical and original
-  receipt timing in Live or Replay.
+Choose Light or Dark, preview, then Print and Save as PDF. The Full report can omit the appendix from the PDF; its preview and HTML retain it. Follow the [report guide](https://phaseflow.helyxlab.workers.dev/guide/#reports) for A4 settings and Firefox page numbering. Keep evidence JSON alongside the report. Live and Replay also export CSV and an evidence ZIP with the recording and SHA-256 manifest. Imported capture bytes are preserved in that ZIP.
 
-Choose **Light Edition** or **Dark Edition**. In Live or Replay, select the
-full session, one interval or two periods before generating the preview. In
-Historical, choose the preview for your format. For the Full report, clear
-**Include technical appendix in PDF** to print only the main report. The
-preview and HTML export keep the appendix.
+## Offline use and compatibility
 
-Choose **Print** or **PDF / Print**, then **Save as PDF** in the browser. Use
-A4 and default scale. Enable background graphics for Dark, and turn off
-browser-added headers and footers when using Phaseflow’s page numbers.
-**Numbered pages (Firefox)** applies to print from the app. If a numbered
-layout cannot fit, Phaseflow opens the standard print layout.
+Run `python3 tools/serve.py` from the repository root (`py -3 tools/serve.py` on Windows) and open <http://127.0.0.1:8804/guide/>. The bundled practice session is synthetic; the bundled historical studies use attributed public records. Recordings with round proposer context require Phaseflow v1.0.0 or a compatible reader; some earlier v1 readers reject them.
 
-Keep evidence JSON with the report for exact data. Live and Replay also offer
-CSV and a report evidence ZIP containing the complete source recording and a
-SHA-256 manifest. When the source is an imported recording, the report
-evidence ZIP preserves the original capture bytes and the report identifies
-those bytes by SHA-256. Reports and exports are generated on your device.
+Reading snapshots stay fixed until refreshed. Check the matrix height while validator sets change; refresh simulation validator choices after moving to a new position. If numbered Firefox output cannot fit, the app opens the standard print layout.
+
+The [glossary](https://phaseflow.helyxlab.workers.dev/guide/#glossary) is there whenever a term is unfamiliar.

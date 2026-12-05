@@ -8,10 +8,13 @@
   <em>Observe. Understand. Diagnose.</em>
 </p>
 
-Phaseflow is a local-first consensus observatory for Genesis L1. Follow votes as
-they reach your browser, replay a recording, or investigate records for earlier
-blocks. Phaseflow runs in the browser without an account, wallet or application
-backend.
+A free, open-source consensus observatory for Genesis L1.
+
+Consensus is more than the final block. Phaseflow lets you watch votes reach your browser, record what you observe, and return to the evidence at your own pace.
+
+**[Open Phaseflow](https://phaseflow.helyxlab.workers.dev/)** · [Learn with the Guide](https://phaseflow.helyxlab.workers.dev/guide/) · [Historical investigations](https://phaseflow.helyxlab.workers.dev/historical/)
+
+Local-first. No account, wallet connection or application backend.
 
 [Phaseflow website](https://phaseflow.helyxlab.workers.dev) ·
 [Phaseflow on GitHub](https://github.com/HelyxLab/phaseflow)
@@ -28,41 +31,34 @@ Explore the validator matrix, Validator Focus and floating Replay controls using
 
 https://github.com/user-attachments/assets/9f9be229-c94b-4c9c-a96a-756bfa171bb5
 
+## Explore Phaseflow
+
+New to consensus? Start with the [offline practice](https://phaseflow.helyxlab.workers.dev/guide/#practice). No live connection is needed.
+
+- **Live** — Watch the validator matrix, follow votes and quorum, and record an observation session.
+- **Replay** — Open a recording offline. Play, pause, change speed, seek or step through events using their original receipt timing.
+- **Historical** — Explore stored block metadata, linked intervals and reported commit participation. Start with a recorded case, known heights or a UTC time.
+- **Reports** — Turn an investigation into a concise brief, a full technical report or an illustrated Visual Story, in Light or Dark. Save HTML, print to PDF or keep the evidence JSON. Live and Replay also offer CSV and a report evidence ZIP.
+
+## Evidence and limits
+
+A good investigation makes clear what is known and what is not.
+
+Live and Replay reflect the receipts of a single observer, not a complete view of the network. A NIL vote is different from a vote that was not observed. Quorum requires strictly more than two thirds of eligible voting power for the same block in a phase.
+
+Historical uses provider-reported records, matched to the validator set at the same height. Linked intervals measure differences between reported header timestamps, not exact downtime. Commitment matches are not independent chain or signature verification.
+
+For workflows and evidence interpretation, see the [user guide](USER_GUIDE.md). For release scope, see the [changelog](CHANGELOG.md).
+
 ## Run locally
 
-With Python 3 installed, run this command from the distribution root:
+With Python 3 installed, run this from the repository root:
 
 ```sh
 python3 tools/serve.py
 ```
 
-On Windows, use `py -3 tools/serve.py`. Open <http://127.0.0.1:8804/> in a
-browser and choose **Guide**. Start with an offline synthetic Replay recording
-or the bundled Genesis L1 activity study.
-
-- **Live** connects to the public Genesis L1 endpoint on request. Inspect
-  observed voting power, the validator matrix and the local receipt timeline.
-- **Replay** opens a local recording offline. Play, seek or step through events
-  using the original receipt timing.
-- **Historical** explores provider-reported block metadata, linked intervals and
-  commit participation. Start with a bundled case, known heights or a UTC time.
-- **Reports** turn selected evidence into an Investigation Brief, a Full
-  Investigation Report or a Visual Story. Save HTML locally or use the browser
-  to print to PDF in Light or Dark. Keep the evidence JSON for exact values.
-  When a report uses an imported recording, its evidence ZIP preserves the
-  original capture bytes.
-
-## Evidence and limits
-
-Live and Replay describe receipts from one observer. Quorum requires strictly
-more than two thirds of eligible voting power for the same block in a phase.
-Gaps can leave a conclusion unknown. Historical uses the reported validator set
-from the same height to evaluate a reported commit. A linked interval measures
-the difference between reported header timestamps. Commitment matches,
-independent chain verification and signature verification are distinct checks.
-
-See the [user guide](USER_GUIDE.md) for workflows and evidence interpretation.
-See the [changelog](CHANGELOG.md) for the release scope.
+On Windows, use `py -3 tools/serve.py`. Open <http://127.0.0.1:8804/guide/>.
 
 ## Source and assets
 
