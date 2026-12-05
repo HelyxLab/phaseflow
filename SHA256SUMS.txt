@@ -1,7 +1,7 @@
 c4994e13951850e5464155d4e82f9118fca12a194f9474877a08ebbb7d069aef  ./CHANGELOG.md
 6eabd3398c333ecb9adbb2758b960f9e9c2c7b77f927e5d01c4c99ebb33c0603  ./LICENSE
 4e8c5a4703a94d5de40fbb74b74c8a8d967819b2d0c810dfa3b34fc7ed95680b  ./NOTICE.md
-315ee66378905eaa91c7e4c394fa744baec4ffd2b7ace235408d5280f94868e7  ./README.md
+fe1d4876ce2499b2cf62f98ef30cfde6cb258a873d656c9efe861949dd9131f6  ./README.md
 b6568f9930c8885694204c3265f5b2e4f50515ef646ff3354110e2f54fb6b772  ./USER_GUIDE.md
 d4735ed60c20b32a054d34d02f0e9d259b93cbd98ee1dc0c9099753bb3703410  ./docs/media/01-overview.png
 c14c7020962de01da40d41543cb77049c6db35ecae46a32a90f6489b93657dcb  ./docs/media/02-offline-replay.png
@@ -139,3 +139,9 @@ a966dbe2c2a7904be8c182a79068d502d76c3b374324d5953338951017b6fbd8  ./tests/visual
 7a668a8931cfcf1676bbc148fc94ba4607cc1be98e8be40a08fdb5016e1554ba  ./tests/visual-story.test.mjs
 be9e975eca283f863d55b105a3a6e4fd54b2c20d7dba362a9b9e4e2dbbe5483e  ./tools/serve.py
 b2cb10b410c9ad734e2e6a4f75db7b04a5f4a790850ec20c3fba48d4bd294739  .github/FUNDING.yml
+ab5f9f257050970e927f900bba71a91c4fcb77ecfdb89b6d4130fa4439645154  docs/case-studies/genesis-activity-brief.pdf
+dac4743cfdc49438797bb148258d4263edabf2e98b3f3249290bd9e59c891efb  docs/case-studies/genesis-activity-full.pdf
+220250b8fe3d4d7afb8c17110670e9f01dafb5021e75852370f2e4541ab6910a  docs/case-studies/genesis-activity-visual-story.pdf
+d019dc875e4f6ea64f4a6969da3472dc48fb8437940dbe7e7fea7214dd484d0c  docs/case-studies/genesis-upgrade-brief.pdf
+86600a0fc87a3012e3f0f6765d023cfa31399a34bb1026ea838745f788159d45  docs/case-studies/genesis-upgrade-full.pdf
+79e8d03916ecac9da5dab3163d1632a07e1d35b7768d30d9a0c1b2ef2f83e123  docs/case-studies/genesis-upgrade-visual-story.pdf
