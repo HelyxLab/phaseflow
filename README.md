@@ -22,6 +22,12 @@ Start with the Guide's offline walkthrough. The
 [Replay validator matrix](docs/media/02-offline-replay.png) shows a paused
 practice recording with invented votes.
 
+## Consensus in motion
+
+Explore the validator matrix, Validator Focus and floating Replay controls using an authentic consensus recording.
+
+https://github.com/user-attachments/assets/9f9be229-c94b-4c9c-a96a-756bfa171bb5
+
 ## Run locally
 
 With Python 3 installed, run this command from the distribution root:
