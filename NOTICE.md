@@ -58,3 +58,13 @@ permission for provider responses or third-party material.
 
 A redistribution basis for the bundled Genesis L1 and LiveRaveN records and
 provider-derived test fixtures remains to be confirmed before publication.
+
+## Release decision
+
+Phaseflow includes small, attributed samples of publicly accessible
+blockchain records for scientific research, education and reproducibility.
+The maintainer has approved their inclusion in v1.0.0.
+
+Specific provider redistribution terms have not been independently
+confirmed. This decision does not imply provider endorsement or
+grant additional rights over third-party materials.
