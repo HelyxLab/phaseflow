@@ -2,8 +2,28 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self' https://1317.genesisl1.org https://26657.genesisl1.org https://gl1x-archive.rpc.liveraven.net https://gl1x-archive.api.liveraven.net; base-uri 'none'; form-action 'none'">
 <title>Helyx Phaseflow · Historical Investigation</title>
-<link rel="icon" href="assets/favicon.svg"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="density.css"><link rel="stylesheet" href="history.css">
-<link rel="stylesheet" href="visual-080.css"><link rel="stylesheet" href="../entry.css"><script type="module" src="history.mjs"></script></head>
+<link rel="icon" href="assets/favicon.svg"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="density.css">
+<link rel="stylesheet" href="../footer.css"><link rel="stylesheet" href="history.css">
+<link rel="stylesheet" href="visual-080.css"><link rel="stylesheet" href="../entry.css"><script type="module" src="history.mjs"></script>
+  <meta name="description" content="Investigate blockchain consensus through historical blocks, validator participation, and observed voting power.">
+  <link rel="canonical" href="https://phaseflow.helyxlab.workers.dev/historical/">
+  <meta property="og:title" content="Phaseflow | Historical Consensus Investigations">
+  <meta property="og:description" content="Investigate blockchain consensus through historical blocks, validator participation, and observed voting power.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://phaseflow.helyxlab.workers.dev/historical/">
+  <meta property="og:site_name" content="Phaseflow">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://phaseflow.helyxlab.workers.dev/assets/social/phaseflow-og.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Phaseflow’s Convergence mark and its validator matrix in an offline Replay using synthetic practice data.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Phaseflow | Historical Consensus Investigations">
+  <meta name="twitter:description" content="Investigate blockchain consensus through historical blocks, validator participation, and observed voting power.">
+  <meta name="twitter:image" content="https://phaseflow.helyxlab.workers.dev/assets/social/phaseflow-og.jpg">
+  <meta name="twitter:image:alt" content="Phaseflow’s Convergence mark and its validator matrix in an offline Replay using synthetic practice data.">
+</head>
 <body><div class="shell"><header class="top"><img src="assets/mark.svg" width="34" height="34" alt=""><div><strong>HELYX / PHASEFLOW</strong><span>Observe. Understand. Diagnose.</span></div><a class="quick-guide" href="../guide/#historical">Guide</a><b class="network">GENESIS L1</b></header>
 <main><nav class="history-navigation" aria-label="Phaseflow modes"><a href="../#live-controls">Live</a><a href="../#replay-controls">Replay</a><a aria-current="page" href="./">Historical</a><a href="../#reports">Reports</a><label>Display density <select id="density"><option value="comfortable">Comfortable</option><option value="compact">Compact</option></select></label></nav><div class="intro"><p class="kicker">CONSENSUS OBSERVATORY</p><h1>Historical <span>PHASEFLOW</span></h1><p>Investigate stored block and commit records.</p></div>
 <article class="card entry" id="case-library"><div class="entry-copy"><p class="kicker">START HERE · NO PUBLIC REQUESTS</p><h2>Explore a recorded case</h2><p>Open a saved Genesis L1 study offline. Compare blocks with header details only against blocks with matching commit and validator records.</p></div><div class="bar history-controls"><button class="primary" id="mint-case">Open Genesis L1 activity study</button><a href="#historical-overview">Investigate another period</a></div><details id="case-overview" hidden><summary>Compact metadata for both study windows</summary><div id="case-metadata" class="table-wrap" tabindex="0" role="region" aria-label="Study metadata"></div></details><p id="case-status" role="status"></p><nav class="bar history-controls" id="case-actions" aria-label="Recorded case tools" hidden><a href="#visual-exploration">Explore timeline</a><a href="#historical-heatmap">Inspect validator flags</a><a href="#historical-reports">Generate reports</a></nav></article><details class="card"><summary>How Live, Replay and Historical differ</summary><p><b>Live</b> observes a provider now. <b>Replay</b> replays a recording. <b>Historical</b> reads stored block and commit records. It cannot replay past prevotes, unfinished rounds, or vote arrival times.</p></details>
@@ -81,4 +101,8 @@
 <div class="table-wrap" id="visual-heatmap" role="region" tabindex="0" aria-label="Historical heatmap"></div>
 <details id="history-patterns"><summary>Participation patterns by consensus address</summary><p>Counts only matched commits across the loaded evidence. Excluded heights do not count as absent. A run breaks across an unknown height; these counts are not validator uptime.</p><div id="history-pattern-table" class="table-wrap" tabindex="0" role="region" aria-label="Participation patterns"></div></details><details><summary>Original validator table</summary><p>B = signed block; N = NIL; A = absent flag; — = no matching row.</p>
 <div class="table-wrap" id="matrix" tabindex="0" role="region" aria-label="Validator commit matrix"></div></details><p id="validator-inspection" tabindex="0"></p>
-</article></main><footer><span>Built by <a href="https://helyx.helyxlab.workers.dev/">Helyx</a> · Completely free · Local-first</span><small><a href="../guide/#support">Support Phaseflow</a></small></footer></div><section id="report-print" aria-label="Printable historical report"></section></body></html>
+</article></main><footer class="site-footer">
+  <span>Completely free · Local-first</span>
+  <a href="../guide/#support">Support Phaseflow</a>
+  <span class="lab-signature">© 2026 <a href="https://helyx.helyxlab.workers.dev/">HelyxLab</a></span>
+</footer></div><section id="report-print" aria-label="Printable historical report"></section></body></html>

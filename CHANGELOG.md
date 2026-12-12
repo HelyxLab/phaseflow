@@ -1,5 +1,11 @@
 # Phaseflow changelog
 
+## v1.0.1
+
+- Standardize the HelyxLab signature on the home, guide and historical pages.
+- Add page descriptions, canonical and social metadata, sitemap, crawler rules and Search Console proof.
+- Include the documentation and website links added after v1.0.0.
+
 ## v1.0.0
 
 First public release.

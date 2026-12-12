@@ -27,3 +27,9 @@ li+li {margin-top:.45rem}
 .glossary>div {border-top:1px solid #41616b;padding-top:.55em}
 
 #support dd {overflow-wrap:anywhere}
+
+footer .lab-signature { display: block; margin-block-start: .5rem; text-align: end; }
+footer a { display: inline-flex; align-items: center; min-width: 24px; min-height: 24px; }
+@media (max-width: 600px) {
+  footer .lab-signature { text-align: start; }
+}
