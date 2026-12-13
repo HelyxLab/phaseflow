@@ -29,7 +29,7 @@ practice recording with invented votes.
 
 Explore the validator matrix, Validator Focus and floating Replay controls using an authentic consensus recording.
 
-https://github.com/user-attachments/assets/9f9be229-c94b-4c9c-a96a-756bfa171bb5
+[Watch the Validator Matrix Replay (40 seconds)](https://helyxlab.github.io/phaseflow/) | [Download the original MP4](https://helyxlab.github.io/phaseflow/Phaseflow-Validator-Matrix-Replay.mp4)
 
 ## Explore Phaseflow
 
