@@ -10,6 +10,10 @@ const $=id=>document.getElementById(id);
 const put=(id,value)=>{$(id).textContent=String(value);};
 const fmt=value=>value==null?"Unavailable":typeof value==="bigint"?value.toLocaleString("en-US"):String(value);
 const elapsed=ns=>ns==null?"Unavailable":(ns/1000000000n)+"."+String(ns%1000000000n).padStart(9,"0")+" s";
+// File provenance only. Do not register LCserve for online requests or name lookups.
+const IMPORT_PROVIDERS=Object.freeze({...PROVIDERS,lcserve:Object.freeze({
+  name:"LCserve archive",rpc:"https://rpc.lcserve.net",
+})});
 const namesByProvider=Object.fromEntries(Object.entries(PROVIDERS).map(([k,p])=>[k,createIdentityResolver({origin:p.lcd})]));
 const esc=x=>String(x??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 let active=null,namesActive=null,rows=[],missing=[],selected=null,chosenProvider=null,labels=new Map(),identityCheckedAt=null,sequence=0,lastNameRequest=-Infinity,localBundle=null;
@@ -293,7 +297,7 @@ $("cancel").addEventListener("click",cancel);
 async function ingestHistoricalFile(text,token){
   if(new TextEncoder().encode(text).length>3*1024*1024)throw Error("Historical file exceeds 3 MiB.");
   const data=parseEvidenceJSON(text);
-  if(data?.schema!=="helyx.phaseflow.historical-rpc.v1"||!Object.hasOwn(PROVIDERS,data.provider)||
+  if(data?.schema!=="helyx.phaseflow.historical-rpc.v1"||!Object.hasOwn(IMPORT_PROVIDERS,data.provider)||
     typeof data.capturedAt!=="string"||!/^\d{4}-\d\d-\d\dT\d\d:\d\d:\d\d(?:\.\d{1,9})?Z$/.test(data.capturedAt)||
     !Number.isFinite(Date.parse(data.capturedAt))||!Array.isArray(data.records)||!data.records.length||data.records.length>3)
     throw Error("Unsupported historical evidence file.");
@@ -307,6 +311,11 @@ async function ingestHistoricalFile(text,token){
     if(lastHeight!==null&&current<=lastHeight)throw Error("Historical heights must be unique and sorted.");
     lastHeight=current;
     const {height,block,commit,validators,blockMeta}=item;
+    if(data.provider==="lcserve"&&!block?.error&&block?.result?.block===null){
+      const noBlock=new EvidenceAdmissionError("unavailable","archive-block-null","Provider returned no block at this height.");
+      gaps.push(historicalGap(height,noBlock,{block,commit,validators,blockMeta}));prior=null;
+      continue;
+    }
     try{
       const sample=await readHistoricalHeight({height,block,commit,validators,blockMeta,provenance,previousHeader:prior?.headerLink});
       rows.push(sample);
@@ -319,7 +328,7 @@ async function ingestHistoricalFile(text,token){
     }
   }
   if(token!==sequence)return;
-  applyResult({rows,missing:gaps,provider:PROVIDERS[data.provider]},null,data.records.length,null,{provider:data.provider,capturedAt:data.capturedAt});
+  applyResult({rows,missing:gaps,provider:IMPORT_PROVIDERS[data.provider]},null,data.records.length,null,{provider:data.provider,capturedAt:data.capturedAt});
   put("status","Historical file opened locally. Provider provenance is attributed to the file. Independent verification unavailable.");
 }
 $("import-history").addEventListener("change",async e=>{

@@ -1,5 +1,10 @@
 # Phaseflow changelog
 
+## v1.0.2
+
+- Import LCserve Historical evidence files offline. Preserve unavailable heights as gaps and label the file’s provider claim as unauthenticated.
+- Link the public Phaseflow replay and original MP4 from the project documentation.
+
 ## v1.0.1
 
 - Standardize the HelyxLab signature on the home, guide and historical pages.
