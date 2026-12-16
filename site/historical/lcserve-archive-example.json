@@ -1,0 +1,732 @@
+{
+  "schema": "helyx.phaseflow.historical-rpc.v1",
+  "provider": "lcserve",
+  "capturedAt": "2026-12-16T17:43:08.706Z",
+  "records": [
+    {
+      "height": "7400217",
+      "block": {
+        "jsonrpc": "2.0",
+        "id": -1,
+        "result": {
+          "block_id": {
+            "hash": "",
+            "parts": {
+              "total": 0,
+              "hash": ""
+            }
+          },
+          "block": null
+        }
+      },
+      "commit": {
+        "jsonrpc": "2.0",
+        "id": -1,
+        "result": null
+      },
+      "validators": [
+        {
+          "jsonrpc": "2.0",
+          "id": -1,
+          "result": {
+            "block_height": "7400217",
+            "validators": [
+              {
+                "address": "4CA8DDA48CA2FF5208C52CCED203344232E3B31E",
+                "pub_key": {
+                  "type": "tendermint/PubKeyEd25519",
+                  "value": "14bnE1fd9AgghBJFQrjWzEqfDv9CfNdEfpuegpQHeiQ="
+                },
+                "voting_power": "1802527",
+                "proposer_priority": "-1076750"
+              },
+              {
+                "address": "8C6DE069BE7784DFC5BEA49768050AFADB6A3DFF",
+                "pub_key": {
+                  "type": "tendermint/PubKeyEd25519",
+                  "value": "KuqkZUftROHRo+AZ2hrOjIqAX5g9ttb0rklcZHNpIa8="
+                },
+                "voting_power": "1117380",
+                "proposer_priority": "2670536"
+              },
+              {
+                "address": "A8C3EBB79CA56D69105C2D2604B1296A2219EADC",
+                "pub_key": {
+                  "type": "tendermint/PubKeyEd25519",
+                  "value": "U6Ea8DWKliIJeIlk5M697xGgrHHWESo5iDHuDd9ew2M="
+                },
+                "voting_power": "1085003",
+                "proposer_priority": "-4510058"
+              },
+              {
+                "address": "DC0FBCFEF2786CD618114FA42F214FD739DC795A",
+                "pub_key": {
+                  "type": "tendermint/PubKeyEd25519",
+                  "value": "e4U/EW8WIvdByLNungYaUsxp/u+36NtboRRwj2AUjqE="
+                },
+                "voting_power": "829263",
+                "proposer_priority": "3243146"
+              },
+              {
+                "address": "056D864A1CBF4504C6AB57582D460335CA7EF303",
+                "pub_key": {
+                  "type": "tendermint/PubKeyEd25519",
+                  "value": "59zxeRETLjBs774quwwcHa0roPNDtW83u90GH3v4yLw="
+                },
+                "voting_power": "779863",
+                "proposer_priority": "2484772"
+              },
+              {
+                "address": "49F850E7BCDE01A89D8A8334655EDDE576E1371B",
+                "pub_key": {
+                  "type": "tendermint/PubKeyEd25519",
+                  "value": "J/VhQMUcFlO7KEkffymwDgx4rN95nxsxoo6MwmNun4c="
+                },
+                "voting_power": "699616",
+                "proposer_priority": "-3462302"
+              },
+              {
+                "address": "F323FEB885C5BB72D81674945573C8C59D7E3231",
+                "pub_key": {
+                  "type": "tendermint/PubKeyEd25519",
+                  "value": "N440sp1OeV60AFmgLVrnOUHU45mS6P3zS4jC6vUVWV4="
+                },
+                "voting_power": "666429",
+                "proposer_priority": "-2030710"
+              },
+              {
+                "address": "5C0CF5B074F94587E0C8C7229EA81D0D3BB26363",
+                "pub_key": {
+                  "type": "tendermint/PubKeyEd25519",
+                  "value": "E5bV3F9lk9I4Goh/K2fHtqfCa+tT0a5EZrX6jrVoNWc="
+                },
+                "voting_power": "615695",
+                "proposer_priority": "-1005161"
+              },
+              {
+                "address": "206F1D327F3A3493DBDB4A7A0D107F6B1ED0A885",
+                "pub_key": {
+                  "type": "tendermint/PubKeyEd25519",
+                  "value": "Bz7TeobiuuoyO99/+YDKOMPMUEsNt4ox1AQYwf7tbfo="
+                },
+                "voting_power": "601509",
+                "proposer_priority": "-3195820"
+              },
+              {
+                "address": "74BA234CB8C1FBE8E5BEDD7F57BCF4F923E4A1AA",
+                "pub_key": {
+                  "type": "tendermint/PubKeyEd25519",
+                  "value": "kZ6IDjAck7zaHZULSxO8GEMyntYGsrEmWpTTQwMpTyw="
+                },
+                "voting_power": "444347",
+                "proposer_priority": "-716685"
+              },
+              {
+                "address": "643D04638D4F559E9A08D58BDF41DA62F2D4FBE1",
+                "pub_key": {
+                  "type": "tendermint/PubKeyEd25519",
+                  "value": "cpi3htlwvGVZncjGFPInBUINi0JHvBE04cfGY3Is63k="
+                },
+                "voting_power": "410904",
+                "proposer_priority": "3124773"
+              },
+              {
+                "address": "A10377191AA60C4C9EDFAB48C1BDF32CE3BC8B23",
+                "pub_key": {
+                  "type": "tendermint/PubKeyEd25519",
+                  "value": "lcaOUPMkkbku1m8f34uUaAPU3QkS8pCuNON05iWesRw="
+                },
+                "voting_power": "372863",
+                "proposer_priority": "-1129934"
+              },
+              {
+                "address": "B3315CCCC1397B878536FD56DED306968CA745C1",
+                "pub_key": {
+                  "type": "tendermint/PubKeyEd25519",
+                  "value": "cy+zsnQ4MI3Z8fnTuQeQilqK1hrrXthYCZMkIvNpytY="
+                },
+                "voting_power": "287401",
+                "proposer_priority": "5985973"
+              },
+              {
+                "address": "D569BC329CDF470EC7C49B54AB065987A948EA5B",
+                "pub_key": {
+                  "type": "tendermint/PubKeyEd25519",
+                  "value": "OgSNy2Aqu9EgmG3DrzMpYCPfvwfQh9VAAf4ezrvTNO8="
+                },
+                "voting_power": "224181",
+                "proposer_priority": "619149"
+              },
+              {
+                "address": "E934A78D88A2B52F50ED63EAFDC3CDF11969F870",
+                "pub_key": {
+                  "type": "tendermint/PubKeyEd25519",
+                  "value": "88GoVooIWEAr4gW7zLjjmL2heHSnW0mUoc146TpXkBg="
+                },
+                "voting_power": "222131",
+                "proposer_priority": "5903804"
+              },
+              {
+                "address": "AF5CA76AB948F23E71E61976E3107C108DF0672F",
+                "pub_key": {
+                  "type": "tendermint/PubKeyEd25519",
+                  "value": "hQweDcxwOQiZxdaOn3JR0eHPuimADzxZTnO/hEK50m4="
+                },
+                "voting_power": "160377",
+                "proposer_priority": "-393343"
+              },
+              {
+                "address": "FC7E88364F473A0F879B5DCA5CE186473B749CD4",
+                "pub_key": {
+                  "type": "tendermint/PubKeyEd25519",
+                  "value": "XRv1dl6dAFP3QLi5wdVs9vcPWyF0zaz0SOHwbQ8QQ8c="
+                },
+                "voting_power": "126039",
+                "proposer_priority": "-4368520"
+              },
+              {
+                "address": "A23C715A01339D355CD98FD41171413B48F0EFEA",
+                "pub_key": {
+                  "type": "tendermint/PubKeyEd25519",
+                  "value": "XXckqzHHmpzU4udw7cWC/jVsbKfD8ODqlV6/VxE2tno="
+                },
+                "voting_power": "92676",
+                "proposer_priority": "-3786045"
+              },
+              {
+                "address": "1CCAE34A89A4C6CC16C7F4C797631E7E75D5CAF7",
+                "pub_key": {
+                  "type": "tendermint/PubKeyEd25519",
+                  "value": "mFk+kF47UKv7IFs42ewZVPvTVcCQxa/xvb1n1nvpO/U="
+                },
+                "voting_power": "89868",
+                "proposer_priority": "1643192"
+              }
+            ],
+            "count": "19",
+            "total": "19"
+          }
+        }
+      ]
+    },
+    {
+      "height": "7400218",
+      "block": {
+        "jsonrpc": "2.0",
+        "id": -1,
+        "result": {
+          "block_id": {
+            "hash": "EAA9CB048A849C61A50763ED1AAFE2FD2270D9B684A4DA2F445C526D56E74C04",
+            "parts": {
+              "total": 1,
+              "hash": "F5DA416FB26B38B4D6C70F408F00F5A31A8FCC63952B2F222F707CB1A5CD8CBA"
+            }
+          },
+          "block": {
+            "header": {
+              "version": {
+                "block": "11"
+              },
+              "chain_id": "genesis_29-2",
+              "height": "7400218",
+              "time": "2024-02-18T02:26:32.680955355Z",
+              "last_block_id": {
+                "hash": "693720FD0A4D0AAFF38F0193B00E77023769EE758A506E62FBC769D038A3FE33",
+                "parts": {
+                  "total": 1,
+                  "hash": "A0EDC2ADF6734F5BB054C8B7DE54478060B40FF81A954B12599A1B29022CD7C2"
+                }
+              },
+              "last_commit_hash": "C302D70F1CCF8F43DD5D664146C48128A68C62A8791190F4781401D9B7DD8E2B",
+              "data_hash": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+              "validators_hash": "43914443591366CFC897D99778C547632619A84CF8676F3BC9551D7BB2D3D851",
+              "next_validators_hash": "43914443591366CFC897D99778C547632619A84CF8676F3BC9551D7BB2D3D851",
+              "consensus_hash": "BA5D00E5732C904EF8817A2F850812E8941CB28F708D77D9141EA012349A7E56",
+              "app_hash": "9D206995C1AC28A3F8C106664321CAEF66A3D100627D3D33C3313EC06AD242C4",
+              "last_results_hash": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+              "evidence_hash": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+              "proposer_address": "8C6DE069BE7784DFC5BEA49768050AFADB6A3DFF"
+            },
+            "data": {
+              "txs": []
+            },
+            "evidence": {
+              "evidence": []
+            },
+            "last_commit": {
+              "height": "7400217",
+              "round": 0,
+              "block_id": {
+                "hash": "693720FD0A4D0AAFF38F0193B00E77023769EE758A506E62FBC769D038A3FE33",
+                "parts": {
+                  "total": 1,
+                  "hash": "A0EDC2ADF6734F5BB054C8B7DE54478060B40FF81A954B12599A1B29022CD7C2"
+                }
+              },
+              "signatures": [
+                {
+                  "block_id_flag": 2,
+                  "validator_address": "4CA8DDA48CA2FF5208C52CCED203344232E3B31E",
+                  "timestamp": "2024-02-18T02:26:32.677481079Z",
+                  "signature": "ooTa8AXTuOmrefpmMEZkwZAFRxhx1Au3K8vDqQynIi2HvLDZZV+yi0c1cPhEANNq1+EtqJn/f+wCniap+sJMCg=="
+                },
+                {
+                  "block_id_flag": 2,
+                  "validator_address": "8C6DE069BE7784DFC5BEA49768050AFADB6A3DFF",
+                  "timestamp": "2024-02-18T02:26:32.75099722Z",
+                  "signature": "OcecH6eKid9ZPhTX6oi+pFR3eKRYwBr/5LurdrLi5VifbpmBv+17bHfx+K+1UWUWyFWnrfW1EyOF0cKF0jImBQ=="
+                },
+                {
+                  "block_id_flag": 2,
+                  "validator_address": "A8C3EBB79CA56D69105C2D2604B1296A2219EADC",
+                  "timestamp": "2024-02-18T02:26:32.789654011Z",
+                  "signature": "ewBWTOHZQTFaz10nI1R2UmKiOwiU/ufI/cGnjgq+qn9Z8XNX0V2PxR3sjWpr8xWEhntchm2Y4UqV+obMe8UzCQ=="
+                },
+                {
+                  "block_id_flag": 1,
+                  "validator_address": "",
+                  "timestamp": "0001-01-01T00:00:00Z",
+                  "signature": null
+                },
+                {
+                  "block_id_flag": 1,
+                  "validator_address": "",
+                  "timestamp": "0001-01-01T00:00:00Z",
+                  "signature": null
+                },
+                {
+                  "block_id_flag": 2,
+                  "validator_address": "49F850E7BCDE01A89D8A8334655EDDE576E1371B",
+                  "timestamp": "2024-02-18T02:26:32.680955355Z",
+                  "signature": "1SzUh/8sPVf0AD4pEYZuNvTEMESBS0Ihhj12dGER3Rv3cuWt3rgKsrjPecJwd/Y/kvU3qmXweHqKqbT59m9wCg=="
+                },
+                {
+                  "block_id_flag": 2,
+                  "validator_address": "F323FEB885C5BB72D81674945573C8C59D7E3231",
+                  "timestamp": "2024-02-18T02:26:32.666707055Z",
+                  "signature": "eTXjKikrl91bjIfXJIEyQrvTAP+naQrdje6QDkiM3Jf0WRJ12+G4Qsg74kwCnqVKtMSq5tRGtsOfBC5FkOU6Ag=="
+                },
+                {
+                  "block_id_flag": 2,
+                  "validator_address": "5C0CF5B074F94587E0C8C7229EA81D0D3BB26363",
+                  "timestamp": "2024-02-18T02:26:32.649199009Z",
+                  "signature": "HkiXQjLFjoXiJXcfsDzMj5/tJXlugbSaMWtJiIazgII4qYX90VTw04phe+rr2PsMzWihyVF28uaCNz0h14FfDw=="
+                },
+                {
+                  "block_id_flag": 1,
+                  "validator_address": "",
+                  "timestamp": "0001-01-01T00:00:00Z",
+                  "signature": null
+                },
+                {
+                  "block_id_flag": 2,
+                  "validator_address": "74BA234CB8C1FBE8E5BEDD7F57BCF4F923E4A1AA",
+                  "timestamp": "2024-02-18T02:26:32.757117974Z",
+                  "signature": "wpEZQkaQkhWZedhtWOmhgb1eBlYoUVvVks0e1k44qel9OQxe8XNp3mkDeSy45oQOI5tcjSsr0Kef1JlwHiHNCw=="
+                },
+                {
+                  "block_id_flag": 2,
+                  "validator_address": "643D04638D4F559E9A08D58BDF41DA62F2D4FBE1",
+                  "timestamp": "2024-02-18T02:26:32.715480992Z",
+                  "signature": "0vXdOdj5yrJw4o4awT/Jt0GATPPKtXnCr+0V/2H9KeqvWq4H6sAuia1v+MbllQhUPP8zTK+S9j/xg58IElrcDg=="
+                },
+                {
+                  "block_id_flag": 1,
+                  "validator_address": "",
+                  "timestamp": "0001-01-01T00:00:00Z",
+                  "signature": null
+                },
+                {
+                  "block_id_flag": 1,
+                  "validator_address": "",
+                  "timestamp": "0001-01-01T00:00:00Z",
+                  "signature": null
+                },
+                {
+                  "block_id_flag": 2,
+                  "validator_address": "D569BC329CDF470EC7C49B54AB065987A948EA5B",
+                  "timestamp": "2024-02-18T02:26:32.661332951Z",
+                  "signature": "ns8S1lnB7Lo1cY5YbfFHHoM5cytA2gTdPAX74pb+mJ39nAEMyyQUqYeVweFI8xiDeV2GTggqjiB1028pKUmxAQ=="
+                },
+                {
+                  "block_id_flag": 1,
+                  "validator_address": "",
+                  "timestamp": "0001-01-01T00:00:00Z",
+                  "signature": null
+                },
+                {
+                  "block_id_flag": 1,
+                  "validator_address": "",
+                  "timestamp": "0001-01-01T00:00:00Z",
+                  "signature": null
+                },
+                {
+                  "block_id_flag": 1,
+                  "validator_address": "",
+                  "timestamp": "0001-01-01T00:00:00Z",
+                  "signature": null
+                },
+                {
+                  "block_id_flag": 2,
+                  "validator_address": "A23C715A01339D355CD98FD41171413B48F0EFEA",
+                  "timestamp": "2024-02-18T02:26:32.665589821Z",
+                  "signature": "bdaH3R/odZRS3Vdhyj+ShLqBdhcbtN1cQu4qOZ2daKWan5N3S3PiehIxnDnCa9xh92c1IsNbVjJytUzpkd+eAw=="
+                },
+                {
+                  "block_id_flag": 1,
+                  "validator_address": "",
+                  "timestamp": "0001-01-01T00:00:00Z",
+                  "signature": null
+                }
+              ]
+            }
+          }
+        }
+      },
+      "commit": {
+        "jsonrpc": "2.0",
+        "id": -1,
+        "result": {
+          "signed_header": {
+            "header": {
+              "version": {
+                "block": "11"
+              },
+              "chain_id": "genesis_29-2",
+              "height": "7400218",
+              "time": "2024-02-18T02:26:32.680955355Z",
+              "last_block_id": {
+                "hash": "693720FD0A4D0AAFF38F0193B00E77023769EE758A506E62FBC769D038A3FE33",
+                "parts": {
+                  "total": 1,
+                  "hash": "A0EDC2ADF6734F5BB054C8B7DE54478060B40FF81A954B12599A1B29022CD7C2"
+                }
+              },
+              "last_commit_hash": "C302D70F1CCF8F43DD5D664146C48128A68C62A8791190F4781401D9B7DD8E2B",
+              "data_hash": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+              "validators_hash": "43914443591366CFC897D99778C547632619A84CF8676F3BC9551D7BB2D3D851",
+              "next_validators_hash": "43914443591366CFC897D99778C547632619A84CF8676F3BC9551D7BB2D3D851",
+              "consensus_hash": "BA5D00E5732C904EF8817A2F850812E8941CB28F708D77D9141EA012349A7E56",
+              "app_hash": "9D206995C1AC28A3F8C106664321CAEF66A3D100627D3D33C3313EC06AD242C4",
+              "last_results_hash": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+              "evidence_hash": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+              "proposer_address": "8C6DE069BE7784DFC5BEA49768050AFADB6A3DFF"
+            },
+            "commit": {
+              "height": "7400218",
+              "round": 2,
+              "block_id": {
+                "hash": "EAA9CB048A849C61A50763ED1AAFE2FD2270D9B684A4DA2F445C526D56E74C04",
+                "parts": {
+                  "total": 1,
+                  "hash": "F5DA416FB26B38B4D6C70F408F00F5A31A8FCC63952B2F222F707CB1A5CD8CBA"
+                }
+              },
+              "signatures": [
+                {
+                  "block_id_flag": 2,
+                  "validator_address": "4CA8DDA48CA2FF5208C52CCED203344232E3B31E",
+                  "timestamp": "2024-02-18T02:26:54.235046498Z",
+                  "signature": "w5MSG2t6ALpbt5hnF4pQ65pk2gk1EbnKo4jh3Wr0rgpr4cEGuOW+neahZw7iHg0hUnH2gZtQSwxn/eRa+NePDQ=="
+                },
+                {
+                  "block_id_flag": 2,
+                  "validator_address": "8C6DE069BE7784DFC5BEA49768050AFADB6A3DFF",
+                  "timestamp": "2024-02-18T02:26:54.255356134Z",
+                  "signature": "M3X4lr6htW5w1iHlUwzKPysEIXt7l9ZvP9UqJYubaSfUD7Ojta9QlDeqf9Iqi6aRRwJwDzhKrhxT06vFuPo0AA=="
+                },
+                {
+                  "block_id_flag": 2,
+                  "validator_address": "A8C3EBB79CA56D69105C2D2604B1296A2219EADC",
+                  "timestamp": "2024-02-18T02:26:54.19528941Z",
+                  "signature": "KIcvu6ulxsojx/dciU3MQcQONK8iKhxXEE5jy5cCJbC/DtTSzY1yv0ZvRwtk8QIB1mbyB+Ue7GUINtTXh4PdDQ=="
+                },
+                {
+                  "block_id_flag": 1,
+                  "validator_address": "",
+                  "timestamp": "0001-01-01T00:00:00Z",
+                  "signature": null
+                },
+                {
+                  "block_id_flag": 1,
+                  "validator_address": "",
+                  "timestamp": "0001-01-01T00:00:00Z",
+                  "signature": null
+                },
+                {
+                  "block_id_flag": 2,
+                  "validator_address": "49F850E7BCDE01A89D8A8334655EDDE576E1371B",
+                  "timestamp": "2024-02-18T02:26:54.266694429Z",
+                  "signature": "vVX51OSI+Bzrk2c1o2Pe/1Wkq3684buLBPIOQ1v2tcjL3ese1hzIBlTPZ4HOVBUpBjfGyiOo0f+BbHBf7g4SDA=="
+                },
+                {
+                  "block_id_flag": 2,
+                  "validator_address": "F323FEB885C5BB72D81674945573C8C59D7E3231",
+                  "timestamp": "2024-02-18T02:26:54.254525183Z",
+                  "signature": "+Qzrhc0zYMosDy2XKSjcXabubCdH4gZTs8x5hJFLZPnVlCvn603KSPIXTQKjDcHlLQT0FkZEG9ZjEng0Ba0DBA=="
+                },
+                {
+                  "block_id_flag": 2,
+                  "validator_address": "5C0CF5B074F94587E0C8C7229EA81D0D3BB26363",
+                  "timestamp": "2024-02-18T02:26:54.241790505Z",
+                  "signature": "KRllGZrRg0mWC0eOJ1tQIt8+zwVaGYWp0SE2pJhS5JqqOoZ2WrM5VHTI+EjiA50RG6/xiThNFvHfdCSvk9EKCg=="
+                },
+                {
+                  "block_id_flag": 1,
+                  "validator_address": "",
+                  "timestamp": "0001-01-01T00:00:00Z",
+                  "signature": null
+                },
+                {
+                  "block_id_flag": 2,
+                  "validator_address": "74BA234CB8C1FBE8E5BEDD7F57BCF4F923E4A1AA",
+                  "timestamp": "2024-02-18T02:26:54.261652011Z",
+                  "signature": "V6E5dGDHrwPm/1E++wpH1wLgvW18RQ6yWGXG3CnV8DfhzcJO6trtKwoBYSkpcBhoXx8voaqhl3U37rF0YImbBw=="
+                },
+                {
+                  "block_id_flag": 2,
+                  "validator_address": "643D04638D4F559E9A08D58BDF41DA62F2D4FBE1",
+                  "timestamp": "2024-02-18T02:26:54.252934156Z",
+                  "signature": "j45jhk4DIiQi1ZFsycQZOTKLTJepcSZSQb0Ywo49lUOUTXhcc7mmwFQxSfPnBCl6S/6xNA01iAc7n+HszvSOAw=="
+                },
+                {
+                  "block_id_flag": 1,
+                  "validator_address": "",
+                  "timestamp": "0001-01-01T00:00:00Z",
+                  "signature": null
+                },
+                {
+                  "block_id_flag": 1,
+                  "validator_address": "",
+                  "timestamp": "0001-01-01T00:00:00Z",
+                  "signature": null
+                },
+                {
+                  "block_id_flag": 2,
+                  "validator_address": "D569BC329CDF470EC7C49B54AB065987A948EA5B",
+                  "timestamp": "2024-02-18T02:26:54.32797269Z",
+                  "signature": "pl3kGOqvFRaE6INCHjIpV3bKKIENFKwGHrQu1h9y+DBLipXFV84+HT37ePQZ8kAfot0dU+xi31qNtBFFQy2oCw=="
+                },
+                {
+                  "block_id_flag": 1,
+                  "validator_address": "",
+                  "timestamp": "0001-01-01T00:00:00Z",
+                  "signature": null
+                },
+                {
+                  "block_id_flag": 1,
+                  "validator_address": "",
+                  "timestamp": "0001-01-01T00:00:00Z",
+                  "signature": null
+                },
+                {
+                  "block_id_flag": 1,
+                  "validator_address": "",
+                  "timestamp": "0001-01-01T00:00:00Z",
+                  "signature": null
+                },
+                {
+                  "block_id_flag": 2,
+                  "validator_address": "A23C715A01339D355CD98FD41171413B48F0EFEA",
+                  "timestamp": "2024-02-18T02:26:54.276667875Z",
+                  "signature": "xXqe/pZbbw/Z+62BPtJUCn875hAxGv/lMXHGiEj2xdOwQ8d6g4IicYTuwv7Tf6PbVpx8Ln4qDEoVAQmpT1+JAw=="
+                },
+                {
+                  "block_id_flag": 1,
+                  "validator_address": "",
+                  "timestamp": "0001-01-01T00:00:00Z",
+                  "signature": null
+                }
+              ]
+            }
+          },
+          "canonical": true
+        }
+      },
+      "validators": [
+        {
+          "jsonrpc": "2.0",
+          "id": -1,
+          "result": {
+            "block_height": "7400218",
+            "validators": [
+              {
+                "address": "4CA8DDA48CA2FF5208C52CCED203344232E3B31E",
+                "pub_key": {
+                  "type": "tendermint/PubKeyEd25519",
+                  "value": "14bnE1fd9AgghBJFQrjWzEqfDv9CfNdEfpuegpQHeiQ="
+                },
+                "voting_power": "1802527",
+                "proposer_priority": "725777"
+              },
+              {
+                "address": "8C6DE069BE7784DFC5BEA49768050AFADB6A3DFF",
+                "pub_key": {
+                  "type": "tendermint/PubKeyEd25519",
+                  "value": "KuqkZUftROHRo+AZ2hrOjIqAX5g9ttb0rklcZHNpIa8="
+                },
+                "voting_power": "1117380",
+                "proposer_priority": "3787916"
+              },
+              {
+                "address": "A8C3EBB79CA56D69105C2D2604B1296A2219EADC",
+                "pub_key": {
+                  "type": "tendermint/PubKeyEd25519",
+                  "value": "U6Ea8DWKliIJeIlk5M697xGgrHHWESo5iDHuDd9ew2M="
+                },
+                "voting_power": "1085003",
+                "proposer_priority": "-3425055"
+              },
+              {
+                "address": "DC0FBCFEF2786CD618114FA42F214FD739DC795A",
+                "pub_key": {
+                  "type": "tendermint/PubKeyEd25519",
+                  "value": "e4U/EW8WIvdByLNungYaUsxp/u+36NtboRRwj2AUjqE="
+                },
+                "voting_power": "829263",
+                "proposer_priority": "4072409"
+              },
+              {
+                "address": "056D864A1CBF4504C6AB57582D460335CA7EF303",
+                "pub_key": {
+                  "type": "tendermint/PubKeyEd25519",
+                  "value": "59zxeRETLjBs774quwwcHa0roPNDtW83u90GH3v4yLw="
+                },
+                "voting_power": "779863",
+                "proposer_priority": "3264635"
+              },
+              {
+                "address": "49F850E7BCDE01A89D8A8334655EDDE576E1371B",
+                "pub_key": {
+                  "type": "tendermint/PubKeyEd25519",
+                  "value": "J/VhQMUcFlO7KEkffymwDgx4rN95nxsxoo6MwmNun4c="
+                },
+                "voting_power": "699616",
+                "proposer_priority": "-2762686"
+              },
+              {
+                "address": "F323FEB885C5BB72D81674945573C8C59D7E3231",
+                "pub_key": {
+                  "type": "tendermint/PubKeyEd25519",
+                  "value": "N440sp1OeV60AFmgLVrnOUHU45mS6P3zS4jC6vUVWV4="
+                },
+                "voting_power": "666429",
+                "proposer_priority": "-1364281"
+              },
+              {
+                "address": "5C0CF5B074F94587E0C8C7229EA81D0D3BB26363",
+                "pub_key": {
+                  "type": "tendermint/PubKeyEd25519",
+                  "value": "E5bV3F9lk9I4Goh/K2fHtqfCa+tT0a5EZrX6jrVoNWc="
+                },
+                "voting_power": "615695",
+                "proposer_priority": "-389466"
+              },
+              {
+                "address": "206F1D327F3A3493DBDB4A7A0D107F6B1ED0A885",
+                "pub_key": {
+                  "type": "tendermint/PubKeyEd25519",
+                  "value": "Bz7TeobiuuoyO99/+YDKOMPMUEsNt4ox1AQYwf7tbfo="
+                },
+                "voting_power": "601509",
+                "proposer_priority": "-2594311"
+              },
+              {
+                "address": "74BA234CB8C1FBE8E5BEDD7F57BCF4F923E4A1AA",
+                "pub_key": {
+                  "type": "tendermint/PubKeyEd25519",
+                  "value": "kZ6IDjAck7zaHZULSxO8GEMyntYGsrEmWpTTQwMpTyw="
+                },
+                "voting_power": "444347",
+                "proposer_priority": "-272338"
+              },
+              {
+                "address": "643D04638D4F559E9A08D58BDF41DA62F2D4FBE1",
+                "pub_key": {
+                  "type": "tendermint/PubKeyEd25519",
+                  "value": "cpi3htlwvGVZncjGFPInBUINi0JHvBE04cfGY3Is63k="
+                },
+                "voting_power": "410904",
+                "proposer_priority": "3535677"
+              },
+              {
+                "address": "A10377191AA60C4C9EDFAB48C1BDF32CE3BC8B23",
+                "pub_key": {
+                  "type": "tendermint/PubKeyEd25519",
+                  "value": "lcaOUPMkkbku1m8f34uUaAPU3QkS8pCuNON05iWesRw="
+                },
+                "voting_power": "372863",
+                "proposer_priority": "-757071"
+              },
+              {
+                "address": "B3315CCCC1397B878536FD56DED306968CA745C1",
+                "pub_key": {
+                  "type": "tendermint/PubKeyEd25519",
+                  "value": "cy+zsnQ4MI3Z8fnTuQeQilqK1hrrXthYCZMkIvNpytY="
+                },
+                "voting_power": "287401",
+                "proposer_priority": "-4354698"
+              },
+              {
+                "address": "D569BC329CDF470EC7C49B54AB065987A948EA5B",
+                "pub_key": {
+                  "type": "tendermint/PubKeyEd25519",
+                  "value": "OgSNy2Aqu9EgmG3DrzMpYCPfvwfQh9VAAf4ezrvTNO8="
+                },
+                "voting_power": "224181",
+                "proposer_priority": "843330"
+              },
+              {
+                "address": "E934A78D88A2B52F50ED63EAFDC3CDF11969F870",
+                "pub_key": {
+                  "type": "tendermint/PubKeyEd25519",
+                  "value": "88GoVooIWEAr4gW7zLjjmL2heHSnW0mUoc146TpXkBg="
+                },
+                "voting_power": "222131",
+                "proposer_priority": "6125935"
+              },
+              {
+                "address": "AF5CA76AB948F23E71E61976E3107C108DF0672F",
+                "pub_key": {
+                  "type": "tendermint/PubKeyEd25519",
+                  "value": "hQweDcxwOQiZxdaOn3JR0eHPuimADzxZTnO/hEK50m4="
+                },
+                "voting_power": "160377",
+                "proposer_priority": "-232966"
+              },
+              {
+                "address": "FC7E88364F473A0F879B5DCA5CE186473B749CD4",
+                "pub_key": {
+                  "type": "tendermint/PubKeyEd25519",
+                  "value": "XRv1dl6dAFP3QLi5wdVs9vcPWyF0zaz0SOHwbQ8QQ8c="
+                },
+                "voting_power": "126039",
+                "proposer_priority": "-4242481"
+              },
+              {
+                "address": "A23C715A01339D355CD98FD41171413B48F0EFEA",
+                "pub_key": {
+                  "type": "tendermint/PubKeyEd25519",
+                  "value": "XXckqzHHmpzU4udw7cWC/jVsbKfD8ODqlV6/VxE2tno="
+                },
+                "voting_power": "92676",
+                "proposer_priority": "-3693369"
+              },
+              {
+                "address": "1CCAE34A89A4C6CC16C7F4C797631E7E75D5CAF7",
+                "pub_key": {
+                  "type": "tendermint/PubKeyEd25519",
+                  "value": "mFk+kF47UKv7IFs42ewZVPvTVcCQxa/xvb1n1nvpO/U="
+                },
+                "voting_power": "89868",
+                "proposer_priority": "1733060"
+              }
+            ],
+            "count": "19",
+            "total": "19"
+          }
+        }
+      ]
+    }
+  ]
+}

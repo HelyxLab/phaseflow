@@ -340,6 +340,17 @@ $("import-history").addEventListener("change",async e=>{
     if(token===sequence)await ingestHistoricalFile(text,token);
   }catch(e){if(token===sequence)put("status","File not opened: "+evidenceReason(e,e.message));}
 });
+$("lcserve-archive-sample").addEventListener("click",async()=>{
+  cancel();const token=++sequence;
+  try{
+    const answer=await fetch("lcserve-archive-example.json",{credentials:"omit"});
+    if(!answer.ok)throw Error("Bundled sample unavailable.");
+    const evidence=await answer.text();
+    if(token!==sequence)return;
+    await ingestHistoricalFile(evidence,token);
+    if(token===sequence)put("status","LCserve bundled archive sample · no live lookup. Provider provenance is attributed to the file. Independent verification unavailable.");
+  }catch(e){if(token===sequence)put("status","LCserve example not opened: "+evidenceReason(e,e.message));}
+});
 $("archive-sample").addEventListener("click",async()=>{
   cancel();const token=++sequence;
   try{

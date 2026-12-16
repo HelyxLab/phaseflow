@@ -39,7 +39,7 @@
 <p>A ledger interval requires adjacent headers, a complete matching parent BlockID and a matching validator-set transition. Overview displays compact provider metadata.</p>
 <div id="overview-readings" class="table-wrap" role="region" aria-label="Compact metadata by height" tabindex="0"></div>
 <p id="overview-selection" role="status"></p></div></article>
-<article class="card"><h2>Investigate exact blocks</h2><p>Read up to three adjacent stored blocks, or open an invented stress example offline. No data is fetched until you choose.</p>
+<article class="card"><h2>Investigate exact blocks</h2><p>Read up to three adjacent stored blocks, or open the fictional stress example without a live lookup. No data is fetched until you choose.</p>
 <div class="bar history-controls">
 <label>Historical provider <select id="provider"><option value="genesis">Genesis L1 public</option><option value="liveraven">LiveRaveN archive</option></select></label>
 <label>First height <input id="first" value="14129532" inputmode="numeric" maxlength="19"></label><label>Last height <input id="last" value="14129533" inputmode="numeric" maxlength="19"></label>
@@ -48,8 +48,8 @@
 <p>Use the same height fields to investigate up to nine consecutive blocks. Each click checks one height (at most three requests). Cancel stops outstanding work without discarding matched heights. No background retrieval.</p>
 <div class="bar history-controls"><button id="progressive-start">Start progressive read</button><button id="progressive-next" disabled>Read next height</button></div>
 <p id="progressive-status" role="status">No investigation started.</p></details>
-<p id="provider-note">The LiveRaveN archive was reachable over HTTP, but did not permit direct cross-origin browser reads at validation. Open an archive evidence file locally instead.</p>
-<div class="bar history-controls"><label>Open local historical RPC file <input type="file" id="import-history" accept=".json,application/json"></label><button id="archive-sample">Open bundled LiveRaveN archive sample</button><button id="upgrade-case">Open real Genesis L1 upgrade case</button></div>
+<p id="provider-note">Open a local evidence file or choose a bundled offline sample from LiveRaveN or LCserve. The samples are recorded evidence, not live lookups. LiveRaveN did not allow direct browser reads at validation; LCserve is available here as offline evidence only.</p>
+<div class="bar history-controls"><label>Open local historical RPC file <input type="file" id="import-history" accept=".json,application/json"></label><button id="archive-sample">Open bundled LiveRaveN archive sample</button><button id="lcserve-archive-sample">Open bundled LCserve archive sample</button><button id="upgrade-case">Open real Genesis L1 upgrade case</button></div>
 <p role="status" id="status">Idle · no public requests.</p>
 </article>
 <article class="card"><h2>Find a block by UTC time</h2>

@@ -1,5 +1,10 @@
 # Phaseflow changelog
 
+## v1.0.3
+
+- Open the bundled LCserve archive sample directly from Historical, alongside LiveRaveN.
+- Label both samples as recorded offline evidence, separate from live providers.
+
 ## v1.0.2
 
 - Import LCserve Historical evidence files offline. Preserve unavailable heights as gaps and label the file’s provider claim as unauthenticated.
